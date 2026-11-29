@@ -1,37 +1,37 @@
 {
-  "updated": "2026-11-29T11:29+00:00",
-  "summary": "Global currency markets are experiencing a holiday-thinned lull, with the U.S. dollar drifting lower from recent peaks following an earlier AI-driven market correction and shifting Fed rate expectations. Sticky PCE inflation data has solidified expectations for a December Federal Reserve rate hike, creating cross-currents alongside geopolitical tensions and volatile semiconductor stock movements. Meanwhile, sterling and other major currencies are holding their respective ranges amid thin liquidity during the U.S. Thanksgiving holiday.",
+  "updated": "2026-11-29T19:54+00:00",
+  "summary": "The US dollar drifted lower in holiday-thinned trading, stepping back from recent peaks as Treasury yields paused their rally. Meanwhile, broader market sentiment was influenced by a tentative stabilization in tech stocks following leadership changes at Nvidia and sticky PCE inflation data locking in expectations for a December Federal Reserve rate hike. Forex markets experienced relatively contained moves amid Thanksgiving holidays, though upcoming labor market data and central bank commentary remain in focus.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bullish",
-      "reason": "Oversold conditions with a low RSI suggest potential for recovery toward multi-week projections."
+      "reason": "Oversold RSI conditions suggest potential for recovery toward year-end forecasts despite current downtrend momentum."
     },
     {
       "pair": "GBP/USD",
-      "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend despite recent mild risk-rebound trimming."
+      "bias": "Bullish",
+      "reason": "The pair shows extreme oversold levels on the RSI, offering scope for a corrective bounce despite prevailing downward pressure."
     },
     {
       "pair": "USD/JPY",
-      "bias": "Bullish",
-      "reason": "The pair maintains a solid upward trend supported by wider yield differentials."
+      "bias": "Bearish",
+      "reason": "Upward momentum is stalling near key resistance ahead of upcoming Bank of Governor Ueda commentary."
     },
     {
       "pair": "XAU/USD",
       "bias": "Bullish",
-      "reason": "Strong net long positioning highlights underlying safe-haven demand amidst broader market corrections."
+      "reason": "Net long positioning remains exceptionally strong despite recent long liquidations in the latest COT report."
     }
   ],
   "watch": [
     "BOJ Gov Ueda Speaks",
-    "Canada GDP m/m",
-    "U.S. Non-Farm Employment Change",
-    "U.S. Unemployment Rate"
+    "US Non-Farm Employment Change",
+    "US Unemployment Rate",
+    "Canada Employment Change"
   ],
-  "fundamentals": "Macroeconomic sentiment continues to be heavily dictated by sticky U.S. inflation readings, which have all but locked in a December Federal Reserve interest rate hike despite ongoing market corrections in the tech sector. Geopolitical tensions, including sanctions on Iran and escalating energy concerns in Europe ahead of winter, are further influencing global risk appetite. Traders are also weighing shifting trade narratives and upcoming labor market prints from North America to gauge the health of the broader global economy.",
-  "technical_view": "Both EUR/USD and GBP/USD are currently exhibiting deeply oversold RSI readings below 30 within prevailing downtrends, indicating potential for short-term mean reversion. Conversely, USD/JPY and USD/CHF remain entrenched in firm uptrends with elevated RSI levels approaching overbought territory, reflecting continued dollar strength resilience.",
-  "cot_view": "",
+  "fundamentals": "Macro drivers are heavily influenced by sticky PCE inflation readings reinforcing expectations of a December Federal Reserve interest rate hike, while Treasury yields pause after a notable rally. Global growth concerns persist alongside geopolitical tensions and sanctions, such as those weighing on the Iranian rial. Meanwhile, equity market corrections in the tech sector continue to inject volatility into broader risk sentiment.",
+  "technical_view": "Both EUR/USD and GBP/USD are trading within established downtrends with extremely oversold RSI readings below 25, indicating potential exhaustion of current selling pressure. USD/JPY maintains an uptrend near resistance around the 160.0 handle with an RSI of 63.8.",
+  "cot_view": "Gold retains a dominant net long positioning at over 166,000 contracts despite a reduction in longs, highlighting sustained structural interest. Conversely, EUR and AUD continue to hold sizable net short positions, whereas JPY maintains a solid net long bias.",
   "market": {
     "strength": {
       "1": {
@@ -282,6 +282,11 @@
   "headlines": [
     {
       "source": "Investing.com",
+      "title": "Emerging markets will overtake developed economies by 2034, report says",
+      "link": "https://www.investing.com/news/forex-news/emerging-markets-will-overtake-developed-economies-by-2034-report-says-5054533"
+    },
+    {
+      "source": "Investing.com",
       "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
       "link": "https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375"
     },
@@ -314,11 +319,6 @@
       "source": "Investing.com",
       "title": "Dollar takes Thanksgiving breather below 2026 peaks; Euro dips",
       "link": "https://www.investing.com/news/forex-news/asia-fx-won-muted-after-bok-hikes-rates-dollar-steady-5052015"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Sterling today: Pound steady as dollar holds range on U.S. holiday",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-holds-range-on-us-holiday-5052307"
     }
   ],
   "articles": [
