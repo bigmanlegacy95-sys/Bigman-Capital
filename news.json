@@ -1,37 +1,37 @@
 {
-  "updated": "2026-11-28T19:33+00:00",
-  "summary": "Global markets are navigating a mix of macroeconomic pressures and tech sector volatility as a correction in the S&P 500 and Nvidia-led swings create cross-asset ripples. The U.S. dollar is drifting lower in holiday-thinned trade, looking to snap a four-week winning streak despite sticky PCE data locking in expectations for a December Federal Reserve rate hike. Meanwhile, geopolitical concerns such as the ongoing economic pressure on Iran and shifting trade dynamics continue to influence investor sentiment.",
+  "updated": "2026-11-29T01:51+00:00",
+  "summary": "Global markets are navigating a mix of holiday-thinned trading conditions and volatility stemming from the tech sector, particularly Nvidia-driven swings that pushed the S&P 500 into a correction. Meanwhile, the U.S. dollar is drifting lower and poised to snap a four-week winning streak, even as sticky PCE inflation data locks in expectations for a December Federal Reserve rate hike. Elsewhere, sterling edges higher on risk rebounds and geopolitical trade rerouting developments.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bullish",
-      "reason": "Oversold conditions and a weaker dollar support a potential recovery toward year-end targets."
+      "reason": "Oversold technical conditions and long-term recovery projections offset current consolidation."
     },
     {
       "pair": "GBP/USD",
       "bias": "Neutral",
-      "reason": "Risk rebounds offset Fed repricing, keeping the pound steady in a narrow range."
+      "reason": "Risk rebounds support the pound, but heavy short positioning limits aggressive upside."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Persistent upward momentum and divergent monetary policy expectations underpin the pair."
+      "reason": "Persistent uptrend momentum and strong long JPY positioning keep the pair elevated."
     },
     {
       "pair": "XAU/USD",
       "bias": "Bullish",
-      "reason": "Strong net long positioning highlights underlying safe-haven demand despite recent long liquidations."
+      "reason": "Overwhelming net-long institutional positioning supports the yellow metal despite broader market pullbacks."
     }
   ],
   "watch": [
-    "December Federal Reserve rate hike expectations",
-    "U.S. PCE inflation data releases",
+    "December Federal Reserve rate hike expectations and PCE inflation updates",
     "Nvidia stock volatility and broader AI sector sentiment",
-    "Holiday-thinned trading liquidity conditions"
+    "U.S. Treasury yield movements",
+    "Holiday-thinned liquidity conditions affecting major currency pairs"
   ],
-  "fundamentals": "Macro drivers are dominated by sticky U.S. inflation data that has all but locked in a December Federal Reserve rate hike, even as markets contend with an AI-driven tech correction. Treasury yields have paused their recent rally, offering the U.S. dollar a breather after weeks of solid gains. Globally, central bank rate paths and trade adjustments to potential tariffs continue to dictate currency valuations amid shifting investor risk appetite.",
-  "technical_view": "EUR/USD and GBP/USD are both showing extremely oversold RSI levels near 19-24 within broader downtrends, suggesting potential for mean reversion near key supports. Conversely, USD/JPY remains in a steady uptrend with a moderately high RSI of 63.8, pressing against resistance near the 160.0 handle.",
-  "cot_view": "Commitments of Traders data shows extreme net short positioning in major currencies like the EUR and AUD, alongside a heavily net long bias in Gold (82.7% long) and JPY. The US Dollar Index retains a solid net long positioning of over 13,000 contracts, reflecting sustained institutional demand despite recent spot weakness.",
+  "fundamentals": "Macro drivers are dominated by sticky U.S. PCE inflation data, which has all but locked in a December Federal Reserve rate hike while central bank officials signal higher interest rates over time. Tech sector turbulence, led by Nvidia volatility and a correction in the S&P 500, has introduced cross-asset risk aversion and tested market signals. Meanwhile, global trade adjustments and sanctions continue to shape secondary currency pressures, with the US dollar pulling back from recent peaks in holiday-thinned trade.",
+  "technical_view": "EUR/USD and GBP/USD are currently exhibiting deeply oversold RSI readings near 24.0 and 19.3 respectively, pointing to potential mean-reversion despite existing downtrends. Conversely, USD/JPY and USD/CAD maintain firm uptrends with elevated RSI values reflecting ongoing dollar resilience against those crosses.",
+  "cot_view": "Commitments of Traders data shows extreme net-long positioning in Gold with 82.7% long bias, indicating strong institutional conviction despite weekly reductions. The Euro and Australian Dollar remain heavily net-short, while the Japanese Yen retains a solid net-long positioning profile.",
   "market": {
     "strength": {
       "1": {
@@ -250,6 +250,29 @@
     }
   ],
   "articles": [
+    {
+      "date": "2026-11-29",
+      "title": "Dollar Takes Thanksgiving Breather as Bond Markets Pause",
+      "intro": "Major currency pairs drift lower in holiday-thinned trade as the U.S. dollar pauses its recent rally. Meanwhile, global bond markets steady following sticky personal consumption expenditures data.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "Market sentiment remains cautious yet subdued as traders navigate a holiday-thinned session. The U.S. dollar is drifting lower and is currently set to snap its four-week winning streak, taking a breather below recent 2026 peaks while a risk rebound offers some offset to earlier repricing."
+        },
+        {
+          "h": "Key drivers",
+          "p": "The broader macroeconomic landscape is heavily influenced by recent U.S. data releases and shifting central bank expectations. A global bond rally eased somewhat as sticky PCE data locked in expectations for a December Federal Reserve rate hike. Concurrently, the Loonie weakened amid the Thanksgiving holiday lull and domestic Canadian labor market releases, while the pound edged higher as risk appetite stabilized."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "Looking at the technical landscape, several major pairs are displaying extreme momentum readings. EUR/USD trades at 1.0957 in a downtrend with an RSI of 24.0, holding support near 1.09351 and resistance at 1.1267, while Goldman Sachs forecasts a recovery toward 1.12 by year-end. GBP/USD sits at 1.31215 with an RSI of 19.3. USD/JPY maintains an uptrend at 159.54 with an RSI of 63.8. Commitment of Traders data shows net short positions remain dominant in EUR at -142,710 contracts and AUD at -182,060 contracts, whereas JPY maintains a net long posture of 116,317 contracts."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Traders should monitor incoming labor and inflation releases for further clues on central bank policy paths as liquidity returns following the holiday lull. Key technical support and resistance levels across major pairs will dictate whether current downtrends accelerate or experience meaningful mean-reversion bounces."
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "title": "Dollar Takes Thanksgiving Breather as Bond Markets Pause",
@@ -914,29 +937,6 @@
         {
           "h": "What to watch next",
           "p": "Market participants should keep an eye on upcoming US economic data releases and further commentary regarding central bank monetary policy paths. Monitoring key support and resistance levels across major pairs will be essential for managing risk in the upcoming sessions."
-        }
-      ]
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Major Currencies Shift as Central Bank Decisions and Economic Data Take Center Stage",
-      "intro": "Foreign exchange markets see notable movement as the dollar dips and the euro rises following recent Federal Reserve and European Central Bank rate decisions. Meanwhile, sterling extends its gains, hitting a 17-month high against the euro as the ECB holds rates steady.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "The broader financial landscape reflects cautious sentiment with the US dollar dipping and the euro rising after recent central bank rate decisions. Sterling has extended its gains, while the Canadian dollar holds onto gains after the Bank of Canada delivered a rate hike, even as traders assess incoming data and navigate developments across global markets."
-        },
-        {
-          "h": "Key drivers",
-          "p": "Monetary policy remains the primary catalyst for currency fluctuations. Recent central bank decisions from the Federal Reserve, the European Central Bank, and the Bank of Canada are steering trader focus. Additionally, steady U.S. yields following in-line PCE data and the upcoming Bank of Japan policy rate, monetary policy statement, outlook report, and press conference are keeping market participants alert."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "Looking at current technical metrics, EUR/USD trades at 1.113 in a downtrend with an RSI of 35.3, finding support at 1.113 and resistance at 1.1269. GBP/USD sits at 1.33168 in a sideways trend with an RSI of 62.9, supported at 1.32008 and capped at 1.34018. USD/JPY tracks an uptrend at 158.06 with an RSI of 47.9, supported at 156.8 and facing resistance at 158.6. USD/CAD is sideways at 1.3996 with an oversold RSI of 22.4, near support at 1.3995 and resistance at 1.4262. Commitment of Traders data shows net short positions remain prominent for several major currencies, while the USD Index holds a net long position of 15,044."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should closely monitor upcoming high-impact economic events, particularly the Bank of Japan Policy Rate, Monetary Policy Statement, BOJ Outlook Report, and subsequent BOJ Press Conference scheduled for October 30, 2026. Keeping an eye on ongoing U.S. data releases and shifting Treasury yields will also be crucial for managing risk in the upcoming sessions."
         }
       ]
     }
