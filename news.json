@@ -1,37 +1,37 @@
 {
-  "updated": "2026-11-29T01:51+00:00",
-  "summary": "Global markets are navigating a mix of holiday-thinned trading conditions and volatility stemming from the tech sector, particularly Nvidia-driven swings that pushed the S&P 500 into a correction. Meanwhile, the U.S. dollar is drifting lower and poised to snap a four-week winning streak, even as sticky PCE inflation data locks in expectations for a December Federal Reserve rate hike. Elsewhere, sterling edges higher on risk rebounds and geopolitical trade rerouting developments.",
+  "updated": "2026-11-29T11:29+00:00",
+  "summary": "Global currency markets are experiencing a holiday-thinned lull, with the U.S. dollar drifting lower from recent peaks following an earlier AI-driven market correction and shifting Fed rate expectations. Sticky PCE inflation data has solidified expectations for a December Federal Reserve rate hike, creating cross-currents alongside geopolitical tensions and volatile semiconductor stock movements. Meanwhile, sterling and other major currencies are holding their respective ranges amid thin liquidity during the U.S. Thanksgiving holiday.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bullish",
-      "reason": "Oversold technical conditions and long-term recovery projections offset current consolidation."
+      "reason": "Oversold conditions with a low RSI suggest potential for recovery toward multi-week projections."
     },
     {
       "pair": "GBP/USD",
-      "bias": "Neutral",
-      "reason": "Risk rebounds support the pound, but heavy short positioning limits aggressive upside."
+      "bias": "Bearish",
+      "reason": "The pair remains in a clear downtrend despite recent mild risk-rebound trimming."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Persistent uptrend momentum and strong long JPY positioning keep the pair elevated."
+      "reason": "The pair maintains a solid upward trend supported by wider yield differentials."
     },
     {
       "pair": "XAU/USD",
       "bias": "Bullish",
-      "reason": "Overwhelming net-long institutional positioning supports the yellow metal despite broader market pullbacks."
+      "reason": "Strong net long positioning highlights underlying safe-haven demand amidst broader market corrections."
     }
   ],
   "watch": [
-    "December Federal Reserve rate hike expectations and PCE inflation updates",
-    "Nvidia stock volatility and broader AI sector sentiment",
-    "U.S. Treasury yield movements",
-    "Holiday-thinned liquidity conditions affecting major currency pairs"
+    "BOJ Gov Ueda Speaks",
+    "Canada GDP m/m",
+    "U.S. Non-Farm Employment Change",
+    "U.S. Unemployment Rate"
   ],
-  "fundamentals": "Macro drivers are dominated by sticky U.S. PCE inflation data, which has all but locked in a December Federal Reserve rate hike while central bank officials signal higher interest rates over time. Tech sector turbulence, led by Nvidia volatility and a correction in the S&P 500, has introduced cross-asset risk aversion and tested market signals. Meanwhile, global trade adjustments and sanctions continue to shape secondary currency pressures, with the US dollar pulling back from recent peaks in holiday-thinned trade.",
-  "technical_view": "EUR/USD and GBP/USD are currently exhibiting deeply oversold RSI readings near 24.0 and 19.3 respectively, pointing to potential mean-reversion despite existing downtrends. Conversely, USD/JPY and USD/CAD maintain firm uptrends with elevated RSI values reflecting ongoing dollar resilience against those crosses.",
-  "cot_view": "Commitments of Traders data shows extreme net-long positioning in Gold with 82.7% long bias, indicating strong institutional conviction despite weekly reductions. The Euro and Australian Dollar remain heavily net-short, while the Japanese Yen retains a solid net-long positioning profile.",
+  "fundamentals": "Macroeconomic sentiment continues to be heavily dictated by sticky U.S. inflation readings, which have all but locked in a December Federal Reserve interest rate hike despite ongoing market corrections in the tech sector. Geopolitical tensions, including sanctions on Iran and escalating energy concerns in Europe ahead of winter, are further influencing global risk appetite. Traders are also weighing shifting trade narratives and upcoming labor market prints from North America to gauge the health of the broader global economy.",
+  "technical_view": "Both EUR/USD and GBP/USD are currently exhibiting deeply oversold RSI readings below 30 within prevailing downtrends, indicating potential for short-term mean reversion. Conversely, USD/JPY and USD/CHF remain entrenched in firm uptrends with elevated RSI levels approaching overbought territory, reflecting continued dollar strength resilience.",
+  "cot_view": "",
   "market": {
     "strength": {
       "1": {
@@ -204,6 +204,78 @@
         "net": 166132,
         "change": -23975,
         "pct_long": 82.7
+      }
+    ],
+    "calendar": [
+      {
+        "date": "2026-11-30T01:05+00:00",
+        "country": "JPY",
+        "title": "BOJ Gov Ueda Speaks",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-11-30T13:30+00:00",
+        "country": "CAD",
+        "title": "GDP m/m",
+        "forecast": "-0.1%",
+        "previous": "0.0%"
+      },
+      {
+        "date": "2026-12-01T08:15+00:00",
+        "country": "AUD",
+        "title": "RBA Gov Bullock Speaks",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-12-02T00:30+00:00",
+        "country": "AUD",
+        "title": "GDP q/q",
+        "forecast": "0.5%",
+        "previous": "0.4%"
+      },
+      {
+        "date": "2026-12-02T07:30+00:00",
+        "country": "CHF",
+        "title": "CPI m/m",
+        "forecast": "-0.3%",
+        "previous": "0.2%"
+      },
+      {
+        "date": "2026-12-04T13:30+00:00",
+        "country": "CAD",
+        "title": "Employment Change",
+        "forecast": "20.3K",
+        "previous": "-4.7K"
+      },
+      {
+        "date": "2026-12-04T13:30+00:00",
+        "country": "CAD",
+        "title": "Unemployment Rate",
+        "forecast": "6.7%",
+        "previous": "6.7%"
+      },
+      {
+        "date": "2026-12-04T13:30+00:00",
+        "country": "USD",
+        "title": "Average Hourly Earnings m/m",
+        "forecast": "0.3%",
+        "previous": "0.4%"
+      },
+      {
+        "date": "2026-12-04T13:30+00:00",
+        "country": "USD",
+        "title": "Non-Farm Employment Change",
+        "forecast": "92K",
+        "previous": "165K"
+      },
+      {
+        "date": "2026-12-04T13:30+00:00",
+        "country": "USD",
+        "title": "Unemployment Rate",
+        "forecast": "4.1%",
+        "previous": "4.1%"
       }
     ]
   },
