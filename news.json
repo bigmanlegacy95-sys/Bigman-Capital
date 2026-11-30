@@ -1,37 +1,37 @@
 {
-  "updated": "2026-11-30T02:26+00:00",
-  "summary": "Markets are currently navigating a holiday-thinned trade environment as the U.S. dollar drifts lower from recent peaks, though sticky PCE data continues to lock in expectations for a December Federal Reserve rate hike. Meanwhile, equity markets have experienced a sharp correction led by volatile tech and semiconductor movements, prompting questions about broader economic growth and central bank signaling. Geopolitical tensions, sanctions, and varying global growth reports are keeping traders cautious as we approach the final month of the year.",
+  "updated": "2026-11-30T12:55+00:00",
+  "summary": "Global markets are balancing hawkish Federal Reserve expectations and fluctuating U.S. Treasury yields against ongoing equity corrections led by tech sector volatility. While the U.S. dollar is eyeing a third straight monthly gain, it has faced short-term pauses due to holiday-thinned trade and shifting risk sentiments. Meanwhile, broader macroeconomic concerns persist around rising global energy prices and upcoming employment data releases.",
   "outlook": [
     {
       "pair": "EUR/USD",
-      "bias": "Bullish",
-      "reason": "Despite current downtrend action, extreme oversold RSI levels and long-term recovery projections favor a potential bounce."
+      "bias": "Bearish",
+      "reason": "The pair remains in a clear downtrend under heavy net short positioning and deeply oversold RSI conditions."
     },
     {
       "pair": "GBP/USD",
-      "bias": "Neutral",
-      "reason": "Pound is stabilizing as risk rebounds offset Fed repricing, keeping the pair rangebound."
+      "bias": "Bearish",
+      "reason": "Pound momentum stays weak amid broad dollar strength and sustained technical downtrends."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Persistent uptrend and strong bullish momentum support further upside toward resistance levels."
+      "reason": "Uptrend momentum remains intact as resilient yields and dollar resilience keep upward pressure on the pair."
     },
     {
       "pair": "XAU/USD",
-      "bias": "Bullish",
-      "reason": "Net long institutional positioning remains overwhelmingly high despite a minor pullback in long contracts."
+      "bias": "Neutral",
+      "reason": "Gold holds strong net long speculative backing despite weekly long liquidations amid shifting Fed expectations."
     }
   ],
   "watch": [
-    "BOJ Gov Ueda Speaks",
-    "CAD GDP m/m",
-    "US Non-Farm Employment Change",
-    "US Unemployment Rate"
+    "U.S. Non-Farm Employment Change",
+    "U.S. Unemployment Rate",
+    "RBA Gov Bullock Speaks",
+    "Swiss CPI m/m"
   ],
-  "fundamentals": "Macro drivers are heavily influenced by sticky inflation prints locking in expected Fed monetary policy paths alongside shifting global trade dynamics. Sovereign bond yields have experienced volatility as the market balances strong tech sector performance against rising interest rate expectations over time. Ongoing sanctions, energy price risks in Europe, and shifting employment data continue to shape regional currency valuations.",
-  "technical_view": "Both EUR/USD and GBP/USD are sitting in pronounced downtrends with deeply oversold RSI levels below 25, suggesting potential mean reversion risks. Conversely, USD/JPY remains firmly in an uptrend with an RSI of 63.8, pressing against key psychological resistance near the 160.0 handle.",
-  "cot_view": "Commitments of Traders data shows net short positioning remains heavy across major currencies like the EUR, AUD, and GBP, reflecting broader dollar strength expectations. In contrast, Japanese Yen and Gold maintain substantial net long institutional backing, underscoring safe-haven demand and long-term positioning biases.",
+  "fundamentals": "Macro drivers are dominated by expectations of persistent Federal Reserve rate hikes to address inflation, influencing U.S. Treasury yields and keeping the dollar supported. At the same time, geopolitical and seasonal energy price pressures in Europe are adding caution to major economies. Traders are looking ahead to upcoming labor market releases to gauge the next steps for U.S. monetary policy.",
+  "technical_view": "EUR/USD and GBP/USD are trading in established downtrends with extremely low RSI readings near oversold levels, pointing to potential exhaustion or consolidation. Conversely, USD/JPY remains anchored in a firm uptrend supported by healthy bullish momentum.",
+  "cot_view": "Commitments of Traders data shows substantial net short positions in major currencies like the euro and Australian dollar, while the U.S. Dollar Index and Gold maintain strong net long stances. Recent position changes reflect profit-taking and long liquidation across several asset classes.",
   "market": {
     "strength": {
       "1": {
@@ -208,13 +208,6 @@
     ],
     "calendar": [
       {
-        "date": "2026-11-30T01:05+00:00",
-        "country": "JPY",
-        "title": "BOJ Gov Ueda Speaks",
-        "forecast": "",
-        "previous": ""
-      },
-      {
         "date": "2026-11-30T13:30+00:00",
         "country": "CAD",
         "title": "GDP m/m",
@@ -282,6 +275,26 @@
   "headlines": [
     {
       "source": "Investing.com",
+      "title": "U.S. yields pause near 1-week highs as markets lock in Fed hike",
+      "link": "https://www.investing.com/news/forex-news/german-bunds-eye-second-monthly-rally-as-hawkish-ecb-bets-pressure-front-end-5055141"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Sterling today: Pound slips as strong U.S. jobs outlook buoys dollar",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-strong-us-jobs-outlook-buoys-dollar-5055301"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Dollar eyes third straight monthly gain as hawkish Fed risks loom",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Australian dollar set for worst month since 2013 on trade-weighted basis",
+      "link": "https://www.investing.com/news/forex-news/australian-dollar-set-for-worst-month-since-2013-on-tradeweighted-basis-5054934"
+    },
+    {
+      "source": "Investing.com",
       "title": "Emerging markets will overtake developed economies by 2034, report says",
       "link": "https://www.investing.com/news/forex-news/emerging-markets-will-overtake-developed-economies-by-2034-report-says-5054533"
     },
@@ -299,26 +312,6 @@
       "source": "Investing.com",
       "title": "Sterling today: Pound edges higher as risk rebound offsets Fed repricing",
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-higher-as-risk-rebound-offsets-fed-repricing-5053272"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Dollar drifts lower in holiday-thinned trade, set to snap 4-wk winning streak",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-high-oil-prices-weigh-dollar-edges-lower-in-holiday-trade-5052845"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Goldman Sachs sees EUR/USD recovering toward 1.12 by year-end",
-      "link": "https://www.investing.com/news/forex-news/goldman-sachs-sees-eurusd-recovering-toward-112-by-yearend-93CH-5053234"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Loonie weakens amid Thanksgiving holiday lull, Canadian labor market data",
-      "link": "https://www.investing.com/news/forex-news/loonie-weakens-amid-thanksgiving-holiday-lull-canadian-labor-market-data-5052729"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Dollar takes Thanksgiving breather below 2026 peaks; Euro dips",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-won-muted-after-bok-hikes-rates-dollar-steady-5052015"
     }
   ],
   "articles": [
