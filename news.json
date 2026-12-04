@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-04T03:53+00:00",
-  "summary": "Global markets are being driven by a surging US dollar, which has hit a near 21-month high supported by firm U.S. Treasury yields holding above 5% and hot economic data. Meanwhile, USD/JPY has pushed past the 160 level into intervention territory, prompting close watching from officials alongside safe-haven demand benefiting assets like gold amid tech sector fatigue and encryption security panics. Sterling has concurrently fallen to its lowest level since April 2025 under the weight of broad dollar strength.",
+  "updated": "2026-12-04T14:19+00:00",
+  "summary": "Global markets are reacting to a mix of risk-off sentiment driven by tech sector fatigue, encryption security concerns, and a shock contraction in U.S. payrolls that has dented rate hike bets. The U.S. dollar has retreated from recent multi-month highs following the weak jobs data, while safe-haven assets like gold have rallied. Meanwhile, sterling remains under pressure near multi-month lows, and the yen is holding in intervention territory.",
   "outlook": [
     {
       "pair": "EUR/USD",
-      "bias": "Bearish",
-      "reason": "The pair faces intense downward pressure as a surging US dollar drives a clear downtrend."
+      "bias": "Neutral",
+      "reason": "Weighed by broader dollar dynamics and oversold technical conditions near support."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling has slipped to multi-month lows pressured by robust U.S. rates and general dollar momentum."
+      "reason": "Pressured near multi-month lows amid risk-off sentiment and persistent UK inflation risks."
     },
     {
       "pair": "USD/JPY",
-      "bias": "Bullish",
-      "reason": "The pair continues an uptrend above 160, trading firmly in intervention territory with high momentum."
+      "bias": "Neutral",
+      "reason": "Consolidating near intervention levels as market participants watch for official commentary."
     },
     {
       "pair": "XAU/USD",
       "bias": "Bullish",
-      "reason": "Gold has rallied nearly 3% as safe-haven bids increase following tech sector volatility and encryption concerns."
+      "reason": "Supported by safe-haven inflows following crypto encryption fears and falling Treasury yields."
     }
   ],
   "watch": [
-    "U.S. Non-Farm Employment Change",
-    "U.S. Unemployment Rate",
+    "U.S. Non-Farm Employment Change and Unemployment Rate",
     "U.S. Average Hourly Earnings m/m",
-    "Canadian Employment Change & Unemployment Rate"
+    "Upcoming Federal Reserve and SNB policy decisions",
+    "CAD Employment Change and Unemployment Rate"
   ],
-  "fundamentals": "The macroeconomic landscape is heavily shaped by persistent U.S. rate strength, with Treasury yields holding above 5% following hot economic data and a broader S&P 500 correction. Broad dollar demand has dominated foreign exchange markets, pushing major pairs like EUR/USD and GBP/USD down while forcing USD/JPY past psychological intervention thresholds. Simultaneously, safe-haven flows are supporting gold as tech equity fatigue and rising security concerns regarding encryption systems prompt a reallocation of capital.",
-  "technical_view": "EUR/USD and GBP/USD are both locked in clear downtrends with severely oversold RSI readings near 21-23, sitting directly on key support levels. Conversely, USD/JPY remains in an established uptrend above 157.95 support with a neutral RSI of 52.7.",
-  "cot_view": "Commitments of Traders data shows net short positioning persisting across EUR and GBP, reinforcing the broader bearish bias against a net-long U.S. Dollar Index. Meanwhile, JPY maintains a large net-long position despite the spot price breaking well above the 160 intervention threshold.",
+  "fundamentals": "The macroeconomic landscape is currently shaped by shifting monetary policy expectations following an unexpected contraction in U.S. payrolls, which has cooled aggressive rate hike bets and pulled Treasury yields off their peaks. Safe-haven demand has been amplified by broader equity market corrections, tech sector fatigue, and security concerns surrounding encryption systems. Currency-specific drivers include lingering UK growth and inflation anxieties alongside persistent intervention risks for the Japanese yen.",
+  "technical_view": "EUR/USD and GBP/USD remain in established downtrends with extremely oversold RSI readings near 23.7 and 21.7 respectively, highlighting potential exhaustion risks. USD/JPY holds an uptrend near 160.35 with neutral momentum, testing notable boundaries.",
+  "cot_view": "COT positioning shows net-short biases remain heavy for EUR and GBP, while JPY maintains a substantial net-long stance at nearly 67.2% of open interest. Gold continues to exhibit a dominant net-long positioning reflecting persistent safe-haven accumulation.",
   "market": {
     "strength": {
       "1": {
@@ -247,6 +247,31 @@
   "headlines": [
     {
       "source": "Investing.com",
+      "title": "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
+      "link": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151"
+    },
+    {
+      "source": "Investing.com",
+      "title": "U.S. Treasury yields fall after shock payrolls contraction",
+      "link": "https://www.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5066502"
+    },
+    {
+      "source": "Investing.com",
+      "title": "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
+      "link": "https://www.investing.com/news/forex-news/what-should-forex-traders-watch-as-fed-and-snb-decisions-loom-ubs-weighs-in-5067348"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Forex option expiries for the NY cut on Dec. 4, 2026",
+      "link": "https://www.investing.com/news/forex-news/forex-option-expiries-for-the-ny-cut-on-dec-4-2026-93CH-5067260"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-5066644"
+    },
+    {
+      "source": "Investing.com",
       "title": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
       "link": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
     },
@@ -259,31 +284,6 @@
       "source": "Investing.com",
       "title": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Dollar pinned at near 21-month high, yen consolidates in intervention territory",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Canadian dollar edges higher as oil gains offset broad U.S. dollar strength",
-      "link": "https://www.investing.com/news/forex-news/canadian-dollar-edges-higher-as-oil-gains-offset-broad-us-dollar-strength-5061679"
-    },
-    {
-      "source": "Investing.com",
-      "title": "U.S. yields pause above 5% after sharpest jump in nearly three weeks",
-      "link": "https://www.investing.com/news/forex-news/german-bund-yields-pause-after-sharpest-jump-in-over-two-months-5060456"
-    },
-    {
-      "source": "Investing.com",
-      "title": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger",
-      "link": "https://www.investing.com/news/forex-news/usdjpy-tops-160-with-no-intervention-citi-eyes-164-trigger-93CH-5061352"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821"
     }
   ],
   "articles": [
