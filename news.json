@@ -1,125 +1,125 @@
 {
-  "updated": "2026-12-03T01:36+00:00",
-  "summary": "Global foreign exchange markets are currently driven by sustained U.S. dollar strength, supported by elevated Treasury yields above 5% and persistent Federal Reserve rate hike expectations. Meanwhile, the Japanese yen remains under heavy pressure near intervention levels, and broader equity market corrections have fueled volatility across risk assets. Traders are closely monitoring incoming U.S. employment data and upcoming central bank signals for further direction.",
+  "updated": "2026-12-04T03:53+00:00",
+  "summary": "Global markets are being driven by a surging US dollar, which has hit a near 21-month high supported by firm U.S. Treasury yields holding above 5% and hot economic data. Meanwhile, USD/JPY has pushed past the 160 level into intervention territory, prompting close watching from officials alongside safe-haven demand benefiting assets like gold amid tech sector fatigue and encryption security panics. Sterling has concurrently fallen to its lowest level since April 2025 under the weight of broad dollar strength.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend with oversold RSI levels as the US dollar dominates."
+      "reason": "The pair faces intense downward pressure as a surging US dollar drives a clear downtrend."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling faces persistent downward pressure while firm U.S. interest rates keep the dollar heavily bid."
+      "reason": "Sterling has slipped to multi-month lows pressured by robust U.S. rates and general dollar momentum."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Strong upside momentum persists as the pair trades near ¥160 amid ongoing intervention concerns."
+      "reason": "The pair continues an uptrend above 160, trading firmly in intervention territory with high momentum."
     },
     {
       "pair": "XAU/USD",
-      "bias": "Neutral",
-      "reason": "Gold consolidates as high U.S. yields counteract safe-haven demand amidst equity market corrections."
+      "bias": "Bullish",
+      "reason": "Gold has rallied nearly 3% as safe-haven bids increase following tech sector volatility and encryption concerns."
     }
   ],
   "watch": [
     "U.S. Non-Farm Employment Change",
     "U.S. Unemployment Rate",
-    "Canada Employment Change and Unemployment Rate",
-    "Upcoming Federal Reserve Rate Decision"
+    "U.S. Average Hourly Earnings m/m",
+    "Canadian Employment Change & Unemployment Rate"
   ],
-  "fundamentals": "Macro drivers are heavily anchored by hot U.S. economic data and robust Treasury yields staying firm above the 5% threshold, keeping Fed rate hike bets alive. The strong dollar environment continues to pressure major peers like the euro and British pound while testing official tolerance thresholds for the Japanese yen. Additionally, broader market corrections in equities and volatile technology sectors are keeping risk sentiment fragile.",
-  "technical_view": "Technical indicators reflect strong bearish momentum for EUR/USD and GBP/USD, both registering deeply oversold RSI readings near 22-23 while sitting near their respective supports. Conversely, USD/JPY remains firmly entrenched in an uptrend with an RSI of 64.2, pressing against resistance near the 161.36 level.",
-  "cot_view": "",
+  "fundamentals": "The macroeconomic landscape is heavily shaped by persistent U.S. rate strength, with Treasury yields holding above 5% following hot economic data and a broader S&P 500 correction. Broad dollar demand has dominated foreign exchange markets, pushing major pairs like EUR/USD and GBP/USD down while forcing USD/JPY past psychological intervention thresholds. Simultaneously, safe-haven flows are supporting gold as tech equity fatigue and rising security concerns regarding encryption systems prompt a reallocation of capital.",
+  "technical_view": "EUR/USD and GBP/USD are both locked in clear downtrends with severely oversold RSI readings near 21-23, sitting directly on key support levels. Conversely, USD/JPY remains in an established uptrend above 157.95 support with a neutral RSI of 52.7.",
+  "cot_view": "Commitments of Traders data shows net short positioning persisting across EUR and GBP, reinforcing the broader bearish bias against a net-long U.S. Dollar Index. Meanwhile, JPY maintains a large net-long position despite the spot price breaking well above the 160 intervention threshold.",
   "market": {
     "strength": {
       "1": {
-        "EUR": -0.07,
-        "GBP": 0.12,
-        "AUD": 0.04,
-        "NZD": 0.01,
-        "JPY": -0.52,
-        "CAD": 0.4,
-        "CHF": -0.39,
-        "USD": 0.4
+        "EUR": -0.23,
+        "GBP": -0.25,
+        "AUD": -0.09,
+        "NZD": -0.32,
+        "JPY": 0.67,
+        "CAD": 0.02,
+        "CHF": 0.16,
+        "USD": 0.04
       },
       "5": {
-        "EUR": -0.19,
-        "GBP": 0.22,
-        "AUD": 1.37,
-        "NZD": -0.07,
-        "JPY": -0.73,
-        "CAD": 0.54,
-        "CHF": -1.68,
-        "USD": 0.53
+        "EUR": -0.53,
+        "GBP": -0.11,
+        "AUD": 0.54,
+        "NZD": -0.57,
+        "JPY": 0.14,
+        "CAD": 0.61,
+        "CHF": -0.89,
+        "USD": 0.82
       },
       "20": {
-        "EUR": -0.55,
-        "GBP": -0.46,
-        "AUD": -2.46,
-        "NZD": -0.71,
-        "JPY": 1.17,
-        "CAD": 0.84,
-        "CHF": -0.92,
-        "USD": 3.1
+        "EUR": -0.62,
+        "GBP": -0.63,
+        "AUD": -2.57,
+        "NZD": -0.98,
+        "JPY": 1.73,
+        "CAD": 0.85,
+        "CHF": -0.7,
+        "USD": 2.91
       }
     },
     "technical": [
       {
         "pair": "EUR/USD",
-        "price": 1.0856,
+        "price": 1.0827,
         "trend": "Downtrend",
         "rsi": 23.7,
-        "support": 1.0856,
-        "resistance": 1.1224
+        "support": 1.0827,
+        "resistance": 1.1214
       },
       {
         "pair": "GBP/USD",
-        "price": 1.30191,
+        "price": 1.2982,
         "trend": "Downtrend",
-        "rsi": 22.1,
-        "support": 1.30191,
-        "resistance": 1.34591
+        "rsi": 21.7,
+        "support": 1.2982,
+        "resistance": 1.34226
       },
       {
         "pair": "USD/JPY",
-        "price": 161.36,
+        "price": 160.35,
         "trend": "Uptrend",
-        "rsi": 64.2,
+        "rsi": 52.7,
         "support": 157.95,
         "resistance": 161.36
       },
       {
         "pair": "AUD/USD",
-        "price": 0.66251,
+        "price": 0.66168,
         "trend": "Downtrend",
-        "rsi": 31.2,
+        "rsi": 32.9,
         "support": 0.65699,
-        "resistance": 0.70004
+        "resistance": 0.69037
       },
       {
         "pair": "USD/CAD",
-        "price": 1.4257,
+        "price": 1.426,
         "trend": "Uptrend",
-        "rsi": 51.2,
-        "support": 1.3966,
+        "rsi": 50.3,
+        "support": 1.4066,
         "resistance": 1.4362
       },
       {
         "pair": "USD/CHF",
-        "price": 0.84958,
+        "price": 0.84853,
         "trend": "Uptrend",
-        "rsi": 69.9,
-        "support": 0.81789,
+        "rsi": 63.7,
+        "support": 0.81873,
         "resistance": 0.84958
       },
       {
         "pair": "NZD/USD",
-        "price": 0.54221,
+        "price": 0.54025,
         "trend": "Downtrend",
-        "rsi": 29.1,
-        "support": 0.54221,
+        "rsi": 29.5,
+        "support": 0.54025,
         "resistance": 0.56281
       }
     ],
@@ -247,6 +247,21 @@
   "headlines": [
     {
       "source": "Investing.com",
+      "title": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
+      "link": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
+    },
+    {
+      "source": "Investing.com",
+      "title": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
+      "link": "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759"
+    },
+    {
+      "source": "Investing.com",
       "title": "Dollar pinned at near 21-month high, yen consolidates in intervention territory",
       "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338"
     },
@@ -269,24 +284,32 @@
       "source": "Investing.com",
       "title": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821"
-    },
-    {
-      "source": "Investing.com",
-      "title": "U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data",
-      "link": "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Dollar hits nearly 21-month high, extending gains after best month since July 2025",
-      "link": "https://www.investing.com/news/forex-news/asia-muted-dollar-steady-near-20mth-peak-after-strong-nov-gains-5057432"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Treasury yields above 5% as ISM data keeps Fed hike bets alive",
-      "link": "https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149"
     }
   ],
   "articles": [
+    {
+      "date": "2026-12-04",
+      "title": "Dollar Extends Win Streak as Yields and Safe-Haven Bids Shape Forex Markets",
+      "intro": "The U.S. dollar is riding a robust five-day win streak, reaching a nearly 21-month high following its strongest month since July 2025. Meanwhile, the Japanese yen consolidates in intervention territory as USD/JPY tops ¥160 amid ongoing policy watch.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "Market sentiment reflects a firm dollar environment supported by hot economic data and strong U.S. Treasury yields pausing above 5%. Tech fatigue has drawn safe-haven bids while Treasury yields ease slightly off two-week peaks, creating distinct directional moves across major currency pairs."
+        },
+        {
+          "h": "Key drivers",
+          "p": "U.S. rate expectations and persistent dollar strength remain the primary catalysts for currency movements. Sterling has fallen to its lowest level since April 2025 as the firm dollar weighs on the pound. Conversely, the Canadian dollar edges higher as oil gains offset broader greenback dominance."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "Major currency pairs show deep oversold conditions in several instances, with EUR/USD printing an RSI of 23.7 at 1.0827 and GBP/USD showing an RSI of 21.7 near 1.2982 in ongoing downtrends. USD/JPY trades at 160.35 with an RSI of 52.7, sitting comfortably above its 157.95 support as Citi eyes a ¥164 trigger."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Traders should monitor upcoming high-impact data releases, including U.S. Non-Farm Employment Change, Average Hourly Earnings, and the Unemployment Rate alongside Canadian Employment Change data. Intervention watch for the yen remains critical as USD/JPY hovers near intervention thresholds."
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "title": "Dollar Holds Near 21-Month Highs as Yields Pause and Eyes Turn to Payrolls",
@@ -951,29 +974,6 @@
         {
           "h": "What to watch next",
           "p": "Traders should prepare for high-impact data releases later in the week, including New Zealand employment figures, the upcoming BOE Monetary Policy Report and Official Bank Rate decision, and crucial US labor market data featuring Non-Farm Employment Change and the unemployment rate."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Dollar Rangebound Ahead of U.S. Midterm Elections as Markets Weigh Global Drivers",
-      "intro": "The US dollar traded rangebound and slipped slightly ahead of the upcoming congressional elections, while major currencies displayed mixed movements. Meanwhile, traders kept a close watch on shifting global fundamentals, including ongoing developments in energy and monetary policy expectations.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Market sentiment remains cautious as participants navigate a busy macroeconomic calendar alongside shifting political and technological landscapes. The US dollar slipped slightly ahead of the U.S. midterm elections, while the euro gained ground and the Japanese yen eased. Concurrently, the Canadian dollar slipped from a six-week high as an oil retreat offset the weaker dollar, and sterling found support from Iran diplomacy bets. Safe-haven discussions also surfaced around gold and alternative assets as wider market sectors absorb recent geopolitical and tech-sector headlines."
-        },
-        {
-          "h": "Key drivers",
-          "p": "The primary focus for foreign exchange markets centers on political developments and upcoming central bank decisions. U.S. congressional elections are currently underway, keeping the dollar generally rangebound. Elsewhere, attention turns to the Reserve Bank of Australia, which is scheduled to deliver its cash rate decision and monetary policy statement with a forecast of 4.85%. Later in the week, the Bank of England will release its monetary policy report, summary, and official bank rate vote, with a rate forecast pointing to 4.00%. These central bank trajectories, alongside persistent expectations regarding rate hikes, continue to dictate broader currency flows."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "Major currency pairs continue to print predominantly sideways trends across current technical boards. EUR/USD trades near 1.1216 with an RSI of 54.5, sitting between support at 1.113 and resistance at 1.1269. GBP/USD holds at 1.34194 with an RSI of 69.2, pressing against its resistance level. USD/JPY trades near 157.9 with an RSI of 47.9, supported at 156.8 and capped near 158.6. USD/CAD sits at 1.3974 showing an oversold RSI of 15.9, while NZD/USD remains in a downtrend at 0.56265. Commitment of Traders data shows net positioning remaining heavily short for the euro and Australian dollar, while net longs persist in Japanese yen and gold."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should closely monitor the unfolding results of the U.S. congressional elections and their immediate impact on dollar liquidity. Upcoming top-tier risk events include the RBA rate statement and press conference, followed later in the week by New Zealand employment data and the Bank of England's rate decision and Governor Bailey's speech. Keeping an eye on technical support and resistance levels across major pairs will be essential as these key data points cross the wire."
         }
       ]
     }
