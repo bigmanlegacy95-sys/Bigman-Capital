@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-05T05:57+00:00",
-  "summary": "Global markets are reacting to a surprise contraction in U.S. November payrolls and ongoing tech sector turbulence, which have driven U.S. Treasury yields lower while safe-haven flows provide underlying dollar support. The British pound has slipped to multi-month lows amid broader risk-off sentiment, and gold rallied sharply following a slump in bitcoin driven by encryption fears. Meanwhile, traders are closely monitoring upcoming Federal Reserve and SNB decisions alongside potential currency intervention levels.",
+  "updated": "2026-12-05T15:23+00:00",
+  "summary": "Financial markets are reacting to a surprise contraction in U.S. nonfarm payrolls, where jobs fell by 6,000 in November, causing Treasury yields to slide and the dollar to pull back slightly from multi-month highs. Meanwhile, broader risk sentiment remains pressured by tech and AI sector headwinds, which also triggered a dramatic drop in Bitcoin and a safe-haven flight into gold. Traders are heavily focused on upcoming central bank decisions from the Fed and SNB amid shifting macroeconomic expectations.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "Persistent dollar strength and prevailing downtrend keep pressure on the pair."
+      "reason": "The pair remains in a clear downtrend despite recent dollar softness following the payrolls miss."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling hits multi-month lows as risk-off flows lift the greenback."
+      "reason": "Sterling has slipped to multi-month lows pressured by domestic growth risks and a firm greenback."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "The pair remains in an established uptrend near intervention territory."
+      "reason": "The pair maintains a strong uptrend and hovers near intervention territory despite recent verbal warnings."
     },
     {
       "pair": "XAU/USD",
       "bias": "Bullish",
-      "reason": "Gold jumped nearly 3% as safe-haven bids surged alongside crypto market weakness."
+      "reason": "Gold is rallying strongly as investors seek safe havens amid tech sector fatigue and cryptocurrency weakness."
     }
   ],
   "watch": [
     "Upcoming Federal Reserve rate decision",
-    "Swiss National Bank (SNB) policy decision",
-    "U.S. treasury yield movements and broader equity market corrections",
-    "Japanese officials' commentary regarding yen intervention"
+    "Swiss National Bank (SNB) policy meeting",
+    "U.S. Treasury yield movements",
+    "Broader tech sector and crypto market volatility"
   ],
-  "fundamentals": "Macro conditions are defined by a shock contraction in U.S. nonfarm payrolls, shifting expectations ahead of the impending Federal Reserve interest rate decision. Risk-off sentiment has taken hold across broader Wall Street markets as tech sector and AI concerns mount, leading to falling Treasury yields and safe-haven flows. Simultaneously, sterling has weakened on domestic inflation risks and an upbeat OECD UK growth outlook that remains shadowed by energy costs, while gold benefits from flight-to-safety capital rotation.",
-  "technical_view": "EUR/USD, GBP/USD, and AUD/USD are trading in clear downtrends with severely oversold RSI levels below 30, suggesting potential exhaustion but ongoing near-term momentum. Conversely, USD/JPY and USD/CHF hold firmly in uptrends with moderate to high RSI readings, reflecting persistent dollar resilience against those counterparts.",
-  "cot_view": "COT positioning shows net-short biases heavily entrenched for EUR, GBP, AUD, CAD, NZD, and CHF, highlighting broad market preference for the USD Index which maintains a net-long standing. Meanwhile, market participants retain a strong net-long stance on JPY and Gold, with institutional positioning leaning heavily toward safety assets.",
+  "fundamentals": "Macro drivers are dominated by the unexpected November U.S. jobs contraction, which has tempered aggressive rate hike bets and sent Treasury yields lower. At the same time, risk-off sentiment is gripping global markets due to regulatory scrutiny and tech/AI sector concerns, driving capital into safe-haven assets like gold. Currencies are adjusting as the dollar attempts to maintain its multi-week win streak against struggling peers like sterling and the euro, while central bank rate decisions loom large.",
+  "technical_view": "EUR/USD, GBP/USD, and AUD/USD are firmly entrenched in downtrends with severely oversold RSI levels below 30, signaling intense selling pressure. Conversely, USD/JPY and USD/CHF continue to ride established uptrends, supported by robust momentum and higher price channels.",
+  "cot_view": "COT positioning reveals net-short structures for major pairs like EUR, GBP, and AUD, aligning with prevailing technical downtrends. Meanwhile, the Japanese Yen and Gold maintain strong net-long positioning, highlighting persistent safe-haven and intervention-wary accumulation by market participants.",
   "market": {
     "strength": {
       "1": {
@@ -210,6 +210,11 @@
   "headlines": [
     {
       "source": "Investing.com",
+      "title": "Bitcoin down 13.8% at $41,399",
+      "link": "https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949"
+    },
+    {
+      "source": "Investing.com",
       "title": "Dollar retreats after US jobs data but gained for sixth straight week",
       "link": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151"
     },
@@ -242,11 +247,6 @@
       "source": "Investing.com",
       "title": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
       "link": "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759"
     }
   ],
   "articles": [
