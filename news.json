@@ -1,253 +1,216 @@
 {
-  "updated": "2026-12-04T14:19+00:00",
-  "summary": "Global markets are reacting to a mix of risk-off sentiment driven by tech sector fatigue, encryption security concerns, and a shock contraction in U.S. payrolls that has dented rate hike bets. The U.S. dollar has retreated from recent multi-month highs following the weak jobs data, while safe-haven assets like gold have rallied. Meanwhile, sterling remains under pressure near multi-month lows, and the yen is holding in intervention territory.",
+  "updated": "2026-12-05T05:57+00:00",
+  "summary": "Global markets are reacting to a surprise contraction in U.S. November payrolls and ongoing tech sector turbulence, which have driven U.S. Treasury yields lower while safe-haven flows provide underlying dollar support. The British pound has slipped to multi-month lows amid broader risk-off sentiment, and gold rallied sharply following a slump in bitcoin driven by encryption fears. Meanwhile, traders are closely monitoring upcoming Federal Reserve and SNB decisions alongside potential currency intervention levels.",
   "outlook": [
     {
       "pair": "EUR/USD",
-      "bias": "Neutral",
-      "reason": "Weighed by broader dollar dynamics and oversold technical conditions near support."
+      "bias": "Bearish",
+      "reason": "Persistent dollar strength and prevailing downtrend keep pressure on the pair."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Pressured near multi-month lows amid risk-off sentiment and persistent UK inflation risks."
+      "reason": "Sterling hits multi-month lows as risk-off flows lift the greenback."
     },
     {
       "pair": "USD/JPY",
-      "bias": "Neutral",
-      "reason": "Consolidating near intervention levels as market participants watch for official commentary."
+      "bias": "Bullish",
+      "reason": "The pair remains in an established uptrend near intervention territory."
     },
     {
       "pair": "XAU/USD",
       "bias": "Bullish",
-      "reason": "Supported by safe-haven inflows following crypto encryption fears and falling Treasury yields."
+      "reason": "Gold jumped nearly 3% as safe-haven bids surged alongside crypto market weakness."
     }
   ],
   "watch": [
-    "U.S. Non-Farm Employment Change and Unemployment Rate",
-    "U.S. Average Hourly Earnings m/m",
-    "Upcoming Federal Reserve and SNB policy decisions",
-    "CAD Employment Change and Unemployment Rate"
+    "Upcoming Federal Reserve rate decision",
+    "Swiss National Bank (SNB) policy decision",
+    "U.S. treasury yield movements and broader equity market corrections",
+    "Japanese officials' commentary regarding yen intervention"
   ],
-  "fundamentals": "The macroeconomic landscape is currently shaped by shifting monetary policy expectations following an unexpected contraction in U.S. payrolls, which has cooled aggressive rate hike bets and pulled Treasury yields off their peaks. Safe-haven demand has been amplified by broader equity market corrections, tech sector fatigue, and security concerns surrounding encryption systems. Currency-specific drivers include lingering UK growth and inflation anxieties alongside persistent intervention risks for the Japanese yen.",
-  "technical_view": "EUR/USD and GBP/USD remain in established downtrends with extremely oversold RSI readings near 23.7 and 21.7 respectively, highlighting potential exhaustion risks. USD/JPY holds an uptrend near 160.35 with neutral momentum, testing notable boundaries.",
-  "cot_view": "COT positioning shows net-short biases remain heavy for EUR and GBP, while JPY maintains a substantial net-long stance at nearly 67.2% of open interest. Gold continues to exhibit a dominant net-long positioning reflecting persistent safe-haven accumulation.",
+  "fundamentals": "Macro conditions are defined by a shock contraction in U.S. nonfarm payrolls, shifting expectations ahead of the impending Federal Reserve interest rate decision. Risk-off sentiment has taken hold across broader Wall Street markets as tech sector and AI concerns mount, leading to falling Treasury yields and safe-haven flows. Simultaneously, sterling has weakened on domestic inflation risks and an upbeat OECD UK growth outlook that remains shadowed by energy costs, while gold benefits from flight-to-safety capital rotation.",
+  "technical_view": "EUR/USD, GBP/USD, and AUD/USD are trading in clear downtrends with severely oversold RSI levels below 30, suggesting potential exhaustion but ongoing near-term momentum. Conversely, USD/JPY and USD/CHF hold firmly in uptrends with moderate to high RSI readings, reflecting persistent dollar resilience against those counterparts.",
+  "cot_view": "COT positioning shows net-short biases heavily entrenched for EUR, GBP, AUD, CAD, NZD, and CHF, highlighting broad market preference for the USD Index which maintains a net-long standing. Meanwhile, market participants retain a strong net-long stance on JPY and Gold, with institutional positioning leaning heavily toward safety assets.",
   "market": {
     "strength": {
       "1": {
-        "EUR": -0.23,
-        "GBP": -0.25,
-        "AUD": -0.09,
-        "NZD": -0.32,
-        "JPY": 0.67,
-        "CAD": 0.02,
-        "CHF": 0.16,
-        "USD": 0.04
+        "EUR": 0.13,
+        "GBP": 0.12,
+        "AUD": -0.36,
+        "NZD": -0.25,
+        "JPY": -0.06,
+        "CAD": 0.31,
+        "CHF": -0.26,
+        "USD": 0.37
       },
       "5": {
-        "EUR": -0.53,
-        "GBP": -0.11,
-        "AUD": 0.54,
-        "NZD": -0.57,
-        "JPY": 0.14,
-        "CAD": 0.61,
-        "CHF": -0.89,
-        "USD": 0.82
+        "EUR": -0.23,
+        "GBP": -0.13,
+        "AUD": -0.31,
+        "NZD": -0.86,
+        "JPY": 0.25,
+        "CAD": 1.02,
+        "CHF": -0.94,
+        "USD": 1.19
       },
       "20": {
-        "EUR": -0.62,
-        "GBP": -0.63,
-        "AUD": -2.57,
-        "NZD": -0.98,
-        "JPY": 1.73,
-        "CAD": 0.85,
-        "CHF": -0.7,
-        "USD": 2.91
+        "EUR": -0.6,
+        "GBP": -0.6,
+        "AUD": -1.75,
+        "NZD": -0.49,
+        "JPY": 0.97,
+        "CAD": 1.24,
+        "CHF": -1.44,
+        "USD": 2.66
       }
     },
     "technical": [
       {
         "pair": "EUR/USD",
-        "price": 1.0827,
+        "price": 1.0801,
         "trend": "Downtrend",
-        "rsi": 23.7,
-        "support": 1.0827,
+        "rsi": 24.3,
+        "support": 1.0801,
         "resistance": 1.1214
       },
       {
         "pair": "GBP/USD",
-        "price": 1.2982,
+        "price": 1.29488,
         "trend": "Downtrend",
-        "rsi": 21.7,
-        "support": 1.2982,
+        "rsi": 21.4,
+        "support": 1.29488,
         "resistance": 1.34226
       },
       {
         "pair": "USD/JPY",
-        "price": 160.35,
+        "price": 161.05,
         "trend": "Uptrend",
-        "rsi": 52.7,
+        "rsi": 60.6,
         "support": 157.95,
         "resistance": 161.36
       },
       {
         "pair": "AUD/USD",
-        "price": 0.66168,
+        "price": 0.65681,
         "trend": "Downtrend",
-        "rsi": 32.9,
-        "support": 0.65699,
+        "rsi": 31.6,
+        "support": 0.65681,
         "resistance": 0.69037
       },
       {
         "pair": "USD/CAD",
-        "price": 1.426,
+        "price": 1.4269,
         "trend": "Uptrend",
-        "rsi": 50.3,
-        "support": 1.4066,
+        "rsi": 47.3,
+        "support": 1.4103,
         "resistance": 1.4362
       },
       {
         "pair": "USD/CHF",
-        "price": 0.84853,
+        "price": 0.8539,
         "trend": "Uptrend",
-        "rsi": 63.7,
+        "rsi": 67.6,
         "support": 0.81873,
-        "resistance": 0.84958
+        "resistance": 0.8539
       },
       {
         "pair": "NZD/USD",
-        "price": 0.54025,
+        "price": 0.53691,
         "trend": "Downtrend",
-        "rsi": 29.5,
-        "support": 0.54025,
+        "rsi": 28.1,
+        "support": 0.53691,
         "resistance": 0.56281
       }
     ],
     "cot": [
       {
         "name": "EUR",
-        "date": "2026-11-24",
-        "long": 233159,
-        "short": 356063,
-        "net": -122904,
-        "change": 19806,
-        "pct_long": 39.6
+        "date": "2026-12-01",
+        "long": 237157,
+        "short": 332251,
+        "net": -95094,
+        "change": 27810,
+        "pct_long": 41.6
       },
       {
         "name": "GBP",
-        "date": "2026-11-24",
-        "long": 66393,
-        "short": 103006,
-        "net": -36613,
-        "change": -4309,
-        "pct_long": 39.2
+        "date": "2026-12-01",
+        "long": 65930,
+        "short": 101945,
+        "net": -36015,
+        "change": 598,
+        "pct_long": 39.3
       },
       {
         "name": "JPY",
-        "date": "2026-11-24",
-        "long": 272624,
-        "short": 132906,
-        "net": 139718,
-        "change": 23401,
-        "pct_long": 67.2
+        "date": "2026-12-01",
+        "long": 230603,
+        "short": 139988,
+        "net": 90615,
+        "change": -49103,
+        "pct_long": 62.2
       },
       {
         "name": "AUD",
-        "date": "2026-11-24",
-        "long": 76529,
-        "short": 261357,
-        "net": -184828,
-        "change": -2768,
-        "pct_long": 22.6
+        "date": "2026-12-01",
+        "long": 61477,
+        "short": 228858,
+        "net": -167381,
+        "change": 17447,
+        "pct_long": 21.2
       },
       {
         "name": "CAD",
-        "date": "2026-11-24",
-        "long": 111745,
-        "short": 146716,
-        "net": -34971,
-        "change": 10077,
-        "pct_long": 43.2
+        "date": "2026-12-01",
+        "long": 70597,
+        "short": 135692,
+        "net": -65095,
+        "change": -30124,
+        "pct_long": 34.2
       },
       {
         "name": "CHF",
-        "date": "2026-11-24",
-        "long": 36148,
-        "short": 40183,
-        "net": -4035,
-        "change": 4246,
-        "pct_long": 47.4
+        "date": "2026-12-01",
+        "long": 25171,
+        "short": 33423,
+        "net": -8252,
+        "change": -4217,
+        "pct_long": 43.0
       },
       {
         "name": "NZD",
-        "date": "2026-11-24",
-        "long": 19266,
-        "short": 82480,
-        "net": -63214,
-        "change": 31,
+        "date": "2026-12-01",
+        "long": 17914,
+        "short": 76672,
+        "net": -58758,
+        "change": 4456,
         "pct_long": 18.9
       },
       {
         "name": "USD Index",
-        "date": "2026-11-24",
-        "long": 35336,
-        "short": 22185,
-        "net": 13151,
-        "change": -194,
-        "pct_long": 61.4
+        "date": "2026-12-01",
+        "long": 33421,
+        "short": 20919,
+        "net": 12502,
+        "change": -649,
+        "pct_long": 61.5
       },
       {
         "name": "Gold",
-        "date": "2026-11-24",
-        "long": 202707,
-        "short": 45358,
-        "net": 157349,
-        "change": -8783,
-        "pct_long": 81.7
-      }
-    ],
-    "calendar": [
-      {
-        "date": "2026-12-04T13:30+00:00",
-        "country": "CAD",
-        "title": "Employment Change",
-        "forecast": "19.2K",
-        "previous": "-4.7K"
-      },
-      {
-        "date": "2026-12-04T13:30+00:00",
-        "country": "CAD",
-        "title": "Unemployment Rate",
-        "forecast": "6.7%",
-        "previous": "6.7%"
-      },
-      {
-        "date": "2026-12-04T13:30+00:00",
-        "country": "USD",
-        "title": "Average Hourly Earnings m/m",
-        "forecast": "0.3%",
-        "previous": "0.4%"
-      },
-      {
-        "date": "2026-12-04T13:30+00:00",
-        "country": "USD",
-        "title": "Non-Farm Employment Change",
-        "forecast": "92K",
-        "previous": "165K"
-      },
-      {
-        "date": "2026-12-04T13:30+00:00",
-        "country": "USD",
-        "title": "Unemployment Rate",
-        "forecast": "4.1%",
-        "previous": "4.1%"
+        "date": "2026-12-01",
+        "long": 205002,
+        "short": 53764,
+        "net": 151238,
+        "change": -6111,
+        "pct_long": 79.2
       }
     ]
   },
   "headlines": [
     {
       "source": "Investing.com",
-      "title": "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
+      "title": "Dollar retreats after US jobs data but gained for sixth straight week",
       "link": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151"
     },
     {
@@ -287,6 +250,29 @@
     }
   ],
   "articles": [
+    {
+      "date": "2026-12-05",
+      "title": "Dollar Retreats Following US Payrolls Contraction as Markets Weigh Fed Decisions",
+      "intro": "The US dollar retreated slightly after a shock payrolls contraction, though it managed to secure its sixth straight weekly gain. Meanwhile, falling Treasury yields and tech sector fatigue drew safe-haven bids across global markets.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "Risk sentiment remains cautious as Wall Street slides amid ongoing AI concerns and tumbling Nvidia shares. U.S. yields have eased off their recent two-week peaks, while the Japanese yen consolidates firmly in intervention territory with USD/JPY trading around 161.05."
+        },
+        {
+          "h": "Key drivers",
+          "p": "A surprise 6,000 fall in US jobs in November ahead of the upcoming Federal Reserve rate decision has driven the recent shift in Treasury yields. In the UK, the pound fell to its lowest since April 2025 at 1.29488, hitting a 19-month low as broad dollar strength and risk-off sentiment take their toll, even as the OECD upgrades the UK growth outlook while warning that inflation risks remain."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "Major currency pairs show deep oversold readings on daily charts, with EUR/USD holding a downtrend at 1.0801 and an RSI of 24.3. GBP/USD sits at 1.29488 in a downtrend with an RSI of 21.4, while USD/CHF trends upward at 0.8539 with an RSI of 67.6. COT positioning data reflects a net short stance for EUR at -95,094 contracts and GBP at -36,015 contracts, contrasting with net long positions in JPY at 90,615 contracts and the USD Index at 12,502 contracts."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Forex traders are closely watching upcoming central bank decisions, with UBS weighing in on what to expect as Fed and SNB announcements loom. Keep an eye on NY cut option expiries and further developments surrounding the yen given current intervention levels."
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "title": "Dollar Extends Win Streak as Yields and Safe-Haven Bids Shape Forex Markets",
@@ -951,29 +937,6 @@
         {
           "h": "What to watch next",
           "p": "Traders should monitor the Bank of England monetary policy announcement, rate vote forecast at 7-0-2, and BOE Governor Bailey's address. Attention will then shift to US employment figures, including non-farm payrolls forecast at 65K, alongside Canadian labor market data, remarks from BOJ Governor Ueda, and New Zealand parliamentary elections."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Forex Market Brief: US Midterms Focus As Dollar Ranges Bound",
-      "intro": "The US dollar remained largely rangebound as markets turned their eyes toward the US midterm elections and upcoming treasury refunding. Meanwhile, currency pairs continued to navigate shifting central bank expectations and localized economic drivers.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Global market sentiment reflects a cautious stance with traders monitoring political developments in the United States alongside ongoing Treasury yield movements. Safe haven positioning remains a focal point as analysts weigh potential downside risks across asset classes, while crypto markets absorb recent high-profile security incidents."
-        },
-        {
-          "h": "Key drivers",
-          "p": "The primary focus centers on the US midterm elections, Treasury yield adjustments, and central bank policy paths. Sterling found support as the dollar eased and markets priced in a potential Bank of England hike, with the official bank rate forecast at 4.00%. Conversely, the Australian dollar slipped despite a recent RBA hike, and the Canadian dollar retreated from a six-week high as a decline in oil prices offset the softer greenback."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "EUR/USD trades in a downtrend at 1.11791 with an RSI of 47.7, while GBP/USD sits sideways at 1.34108 with a higher RSI of 66.4. USD/JPY maintains an uptrend near 158.29, supported by still-negative Japanese real rates. Commitment of Traders data shows net shorts persisting heavily in EUR, GBP, and AUD, contrasting with net long positioning in the US Dollar Index and Gold."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should prepare for high-impact data releases later in the week, including New Zealand employment figures, the upcoming BOE Monetary Policy Report and Official Bank Rate decision, and crucial US labor market data featuring Non-Farm Employment Change and the unemployment rate."
         }
       ]
     }
