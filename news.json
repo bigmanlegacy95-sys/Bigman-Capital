@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-05T23:49+00:00",
-  "summary": "Financial markets are navigating a volatile mix of tech sector fatigue, sliding crypto assets, and a surprise contraction in U.S. payrolls ahead of upcoming central bank decisions. Safe-haven demand has rallied both the U.S. dollar and gold as investors scale back risk exposure amid broader equity market declines. Meanwhile, sterling has slumped to multi-month lows as a combination of domestic growth risks and dollar strength weighs on the currency.",
+  "updated": "2026-12-06T05:46+00:00",
+  "summary": "Global markets are navigating a mix of risk-off sentiment driven by tech sector and AI concerns, alongside a surprise contraction in U.S. payrolls that sent Treasury yields lower. Despite the weak employment print, the U.S. dollar has retreated from recent peaks but maintained its broader winning streak as safe-haven bids intensify. Concurrently, commodities like gold are rallying sharply, while alternative assets like bitcoin experience heavy sell-offs amid encryption and capital flow shifts.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend under heavy pressure from a dominant U.S. dollar."
+      "reason": "The pair remains in a clear downtrend with heavily oversold RSI levels as the dollar finds broad support."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling has tumbled to multi-month lows amid broad risk aversion and domestic inflation concerns."
+      "reason": "Sterling trades near multi-month lows under persistent pressure from a firm dollar and local economic growth risks."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "The dollar maintains its strong winning streak while the yen hovers near official intervention territory."
+      "reason": "The pair stays firm within an ongoing uptrend, though it continues to be monitored closely for potential intervention."
     },
     {
       "pair": "XAU/USD",
       "bias": "Bullish",
-      "reason": "Gold has rallied sharply as investors seek safe havens following crypto sell-offs and tech jitters."
+      "reason": "Gold is drawing strong safe-haven inflows as investors pivot away from sliding crypto and tech assets."
     }
   ],
   "watch": [
-    "Upcoming Federal Reserve rate decision",
-    "Swiss National Bank (SNB) policy meeting",
-    "U.S. Treasury yields and further payroll revisions",
-    "Global tech sector sentiment and encryption security updates"
+    "ECB President-Designate Hernandez de Cos Speaks",
+    "RBA Rate Statement and Cash Rate Decision",
+    "RBNZ Rate Statement and Monetary Policy Statement",
+    "Federal Funds Rate Decision"
   ],
-  "fundamentals": "Macro drivers are currently centered on shifting interest rate expectations following a shock contraction in U.S. nonfarm payrolls, which initially pulled down Treasury yields before safe-haven inflows supported the dollar. At the same time, tech sector fatigue, artificial intelligence concerns, and a steep sell-off in cryptocurrencies have spurred broad risk-off flows across traditional markets. Central bank decisions from the Fed and SNB loom large as policymakers balance softening domestic employment data against lingering inflation risks.",
-  "technical_view": "EUR/USD and GBP/USD are both suffering in clear downtrends with extremely oversold RSI readings near 21-24, indicating heavy downside momentum. Conversely, USD/JPY sits firmly in an uptrend with an RSI of 60.6, testing resistance near 161.36.",
-  "cot_view": "Commitments of Traders data shows net short positioning remains heavy across EUR (-95,094 contracts) and GBP (-36,015 contracts), reflecting underlying weakness. Meanwhile, market participants maintain a strong net long stance in Gold (151,238 contracts) and JPY (90,615 contracts).",
+  "fundamentals": "Macro conditions are currently being dictated by shifting monetary policy expectations ahead of upcoming central bank decisions, notably from the Federal Reserve. A surprise drop in U.S. November payrolls has complicated the rate outlook, even as safe-haven demand keeps the U.S. dollar resilient against major counterparts. Meanwhile, regional economic concerns in the UK and shifting capital allocations between tech equities, cryptocurrencies, and bullion continue to drive volatility across foreign exchange markets.",
+  "technical_view": "EUR/USD and GBP/USD are both caught in pronounced downtrends with severely oversold RSI readings near 21-24, testing immediate support levels. Conversely, USD/JPY and USD/CHF maintain bullish upside momentum with RSI readings sitting comfortably above 60.",
+  "cot_view": "Commitments of Traders data shows net short positioning across major European currencies like the EUR and GBP, alongside substantial net long positioning in the Japanese Yen and Gold. The U.S. Dollar Index maintains a solid net long bias among market participants.",
   "market": {
     "strength": {
       "1": {
@@ -205,6 +205,92 @@
         "change": -6111,
         "pct_long": 79.2
       }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-07T13:30+00:00",
+        "country": "EUR",
+        "title": "ECB President-Designate Hernandez de Cos Speaks",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-12-08T03:30+00:00",
+        "country": "AUD",
+        "title": "Cash Rate",
+        "forecast": "4.85%",
+        "previous": "4.85%"
+      },
+      {
+        "date": "2026-12-08T03:30+00:00",
+        "country": "AUD",
+        "title": "RBA Rate Statement",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-12-08T04:30+00:00",
+        "country": "AUD",
+        "title": "RBA Press Conference",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-12-09T01:00+00:00",
+        "country": "NZD",
+        "title": "Official Cash Rate",
+        "forecast": "3.00%",
+        "previous": "2.75%"
+      },
+      {
+        "date": "2026-12-09T01:00+00:00",
+        "country": "NZD",
+        "title": "RBNZ Monetary Policy Statement",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-12-09T01:00+00:00",
+        "country": "NZD",
+        "title": "RBNZ Rate Statement",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-12-09T02:00+00:00",
+        "country": "NZD",
+        "title": "RBNZ Press Conference",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-12-09T14:45+00:00",
+        "country": "CAD",
+        "title": "BOC Rate Statement",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-12-09T14:45+00:00",
+        "country": "CAD",
+        "title": "Overnight Rate",
+        "forecast": "2.75%",
+        "previous": "2.50%"
+      },
+      {
+        "date": "2026-12-09T15:30+00:00",
+        "country": "CAD",
+        "title": "BOC Press Conference",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-12-09T19:00+00:00",
+        "country": "USD",
+        "title": "Federal Funds Rate",
+        "forecast": "4.25%",
+        "previous": "4.00%"
+      }
     ]
   },
   "headlines": [
@@ -250,6 +336,29 @@
     }
   ],
   "articles": [
+    {
+      "date": "2026-12-06",
+      "title": "Dollar Firms as US Jobs Data Surprises and Tech Fatigue Sparks Safe-Haven Bids",
+      "intro": "The US dollar continues to exhibit strong momentum, supported by ongoing safe-haven flows as tech sector fatigue and fluctuating yields impact global markets. Meanwhile, major currencies face renewed downward pressure against the greenback amid shifting macroeconomic expectations.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "Risk-off sentiment has permeated broader financial markets, driven by sliding US equities, falling Treasury yields, and a sharp downturn in tech shares as ongoing AI concerns weigh on investor confidence. The US dollar remains firm near multi-month highs, extending a notable win streak even as a surprise contraction in US payrolls triggers brief retreats."
+        },
+        {
+          "h": "Key drivers",
+          "p": "The primary catalyst for recent market shifts stems from a surprise 6,000 fall in US jobs in November, which preceded upcoming central bank rate decisions. The dollar secured its position after gaining for the sixth straight week, while the British pound slumped to a multi-month low on a combination of risk-off flows, ongoing dollar strength, and domestic inflation risks highlighted by the OECD."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "Technical indicators reflect strong bearish trends across several major pairs, with EUR/USD trading at 1.0801 and GBP/USD dropping to 1.29488 alongside deeply oversold RSI levels below 25. COT positioning data shows heavy net-short sentiment persisting for EUR, GBP, and AUD, contrasting with net-long stances held in USD Index, Gold, and JPY as the yen remains on watch in intervention territory near 161.05."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Traders should closely monitor an upcoming calendar packed with major central bank events, including the RBA cash rate decision, RBNZ monetary policy statement, BOC rate statement, and the pivotal Federal Funds Rate decision scheduled for December 9, 2026. Additionally, upcoming speeches and press conferences will dictate near-term volatility across AUD, NZD, CAD, and USD pairs."
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "title": "Dollar Retreats Following US Payrolls Contraction as Markets Weigh Fed Decisions",
@@ -914,29 +1023,6 @@
         {
           "h": "What to watch next",
           "p": "Market participants should prepare for heightened volatility with upcoming high-impact releases. The US economic docket features Non-Farm Employment Change, Average Hourly Earnings, and the Unemployment Rate, alongside Canadian employment data. Additionally, traders should monitor scheduled remarks from BOJ Governor Ueda and upcoming New Zealand parliamentary elections."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Dollar Eases as U.S. Midterm Results Shift Global Market Sentiment",
-      "intro": "The US dollar has slipped to a multi-week low following the U.S. midterm election outcomes, offering fresh momentum across major currency pairs. Global markets responded calmly as Treasury yields rallied and investor focus pivoted to upcoming central bank interest rate decisions.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Global risk appetite improved after Democratic midterm victories ushered in greater political clarity, pushing the US dollar lower and spurring rallies in Treasuries and equity markets. European currencies benefited from reduced policy risk and positive developments, including a draft UK-EU deal to reduce food export red tape. Sterling posted notable gains, while sentiment across risk-sensitive assets and crypto markets tracked broader stock market gains higher."
-        },
-        {
-          "h": "Key drivers",
-          "p": "The primary catalyst behind the dollar's retreat is a mix of post-election repricing and broader economic data. Investors are now assessing global central bank trajectories, especially with the Bank of England expected to raise its rate for the first time in over three years to 4.00%. Meanwhile, mixed economic indicators in the US and stable equity flows continue to shape cross-border currency movements."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "EUR/USD is trading sideways at 1.1267, testing resistance with an RSI of 57.1, while GBP/USD sits near resistance at 1.34998 with an RSI of 74.9. USD/JPY remains in an uptrend at 158.25, hovering just below resistance at 158.6. Meanwhile, USD/CAD displays an oversold RSI of 15.8 near support at 1.3935. COT positioning data reveals net-short contracts for EUR (-143,894) and GBP (-79,414), while JPY maintains a net-long position of +101,591 contracts alongside a net-long US Dollar Index position (+14,121)."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should monitor the Bank of England monetary policy announcement, rate vote forecast at 7-0-2, and BOE Governor Bailey's address. Attention will then shift to US employment figures, including non-farm payrolls forecast at 65K, alongside Canadian labor market data, remarks from BOJ Governor Ueda, and New Zealand parliamentary elections."
         }
       ]
     }
