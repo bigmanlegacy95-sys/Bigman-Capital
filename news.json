@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-06T15:14+00:00",
-  "summary": "Global markets are navigating a risk-off environment driven by a surprise contraction in U.S. payrolls and ongoing tech sector fatigue, which has pushed the U.S. dollar to multi-month highs despite retreating from immediate peaks. Meanwhile, safe-haven flows have supported gold and pressured equity markets, while the Japanese yen remains under scrutiny near potential intervention territory. Sterling has also weakened significantly, touching multi-month lows against a resilient greenback.",
+  "updated": "2026-12-06T23:54+00:00",
+  "summary": "Global markets are currently responding to a surprise contraction in US jobs data, which showed a loss of 6,000 jobs in November against expectations of positive growth. This employment shock caused U.S. Treasury yields to fall and the US dollar to retreat slightly from recent highs, though the greenback has still managed a strong multi-week winning streak. Meanwhile, safe-haven flows have supported assets like gold as tech shares and cryptocurrencies experience notable downward pressure and broader risk-off sentiment takes hold.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend with oversold RSI conditions following persistent dollar strength."
+      "reason": "The pair remains in a clear downtrend under heavy pressure despite recent dollar pullbacks."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Pound hits multi-month lows as risk-off sentiment and a firm dollar weigh heavily on sterling."
+      "reason": "Sterling has slipped to multi-month lows as a risk-off environment strengthens the US dollar."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Uptrend remains intact while the pair hovers near intervention-watch levels around 161."
+      "reason": "The pair maintains its broader uptrend while trading near intervention-sensitive levels."
     },
     {
       "pair": "XAU/USD",
       "bias": "Bullish",
-      "reason": "Gold jumps nearly 3% as safe-haven bids accelerate amidst broader risk aversion."
+      "reason": "Gold continues to attract strong safe-haven bids amid broader market uncertainties and falling yields."
     }
   ],
   "watch": [
-    "Federal Funds Rate decision and statement on December 9",
-    "ECB President-Designate Hernandez de Cos speaking on December 7",
-    "RBA Rate Statement and Cash Rate decision on December 8",
-    "US jobs data and upcoming central bank meetings"
+    "Federal Funds Rate decision and Fed statement",
+    "ECB President-Designate Hernandez de Cos speech",
+    "RBA Rate Statement and Cash Rate decision",
+    "RBNZ Monetary Policy and Rate Statement"
   ],
-  "fundamentals": "Macro drivers are currently dominated by shifting expectations ahead of the upcoming Federal Reserve rate decision, following a surprise drop in U.S. jobs for November. Safe-haven demand has been amplified by tech sector fatigue, sliding crypto valuations, and ongoing growth inflation risks highlighted by the OECD regarding the UK. Central bank rhetoric and upcoming interest rate announcements from global institutions will dictate near-term currency momentum.",
-  "technical_view": "EUR/USD and GBP/USD are both exhibiting strong downtrends with highly oversold RSI readings near 24 and 21 respectively, signaling deep downward momentum. Conversely, USD/JPY maintains an active uptrend near resistance around 161.36 with an RSI of 60.6, keeping intervention risks elevated.",
-  "cot_view": "Commitments of Traders data shows net short positioning remains heavy across EUR and GBP, reflecting persistent institutional bearishness on European currencies. Meanwhile, the Japanese Yen maintains a substantial net long position, contrasting sharply with its technical uptrend and keeping traders on alert for official intervention.",
+  "fundamentals": "Macro drivers are heavily influenced by shifting expectations for central bank policy following the shock contraction in U.S. payrolls. Markets are weighing the implications of slowing economic momentum ahead of upcoming interest rate decisions from the Federal Reserve and other major global central banks. Safe-haven demand has also been amplified by risk-off sentiment spilling over from recent declines in technology equities and cryptocurrency markets.",
+  "technical_view": "EUR/USD and GBP/USD are both exhibiting persistent downtrends with deeply oversold RSI readings near 21 to 24, suggesting strong underlying bearish momentum. Conversely, USD/JPY sits in an established uptrend near the 161 handle with an RSI of 60.6, keeping traders alert to potential official intervention zones.",
+  "cot_view": "Commitments of Traders data shows net short positioning persisting across major currencies like EUR and GBP, reinforcing prevailing bearish technical structures against the dollar. Meanwhile, speculative net longs remain high in Gold and JPY, highlighting ongoing demand for traditional safe-haven assets.",
   "market": {
     "strength": {
       "1": {
