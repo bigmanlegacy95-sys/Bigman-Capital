@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-06T23:54+00:00",
-  "summary": "Global markets are currently responding to a surprise contraction in US jobs data, which showed a loss of 6,000 jobs in November against expectations of positive growth. This employment shock caused U.S. Treasury yields to fall and the US dollar to retreat slightly from recent highs, though the greenback has still managed a strong multi-week winning streak. Meanwhile, safe-haven flows have supported assets like gold as tech shares and cryptocurrencies experience notable downward pressure and broader risk-off sentiment takes hold.",
+  "updated": "2026-12-07T06:09+00:00",
+  "summary": "Global markets are navigating a mixed environment characterized by a resilient U.S. dollar holding near yearly highs despite a recent retreat following a shock payrolls contraction. Safe-haven flows have picked up amid tech sector fatigue and falling Treasury yields, while alternative assets like bitcoin face steep declines. Meanwhile, sterling has slipped to multi-month lows as broad dollar strength weighs heavily on the currency.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend under heavy pressure despite recent dollar pullbacks."
+      "reason": "The pair remains in a clear downtrend with deeply oversold momentum."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling has slipped to multi-month lows as a risk-off environment strengthens the US dollar."
+      "reason": "Pound weakness persists as the pair trades near multi-month lows amid strong dollar demand."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "The pair maintains its broader uptrend while trading near intervention-sensitive levels."
+      "reason": "The pair maintains an active uptrend supported by elevated yield dynamics and dollar strength."
     },
     {
       "pair": "XAU/USD",
       "bias": "Bullish",
-      "reason": "Gold continues to attract strong safe-haven bids amid broader market uncertainties and falling yields."
+      "reason": "Gold jumped nearly 3% as safe-haven demand rose alongside crypto market turbulence."
     }
   ],
   "watch": [
-    "Federal Funds Rate decision and Fed statement",
-    "ECB President-Designate Hernandez de Cos speech",
-    "RBA Rate Statement and Cash Rate decision",
-    "RBNZ Monetary Policy and Rate Statement"
+    "Federal Funds Rate decision on Dec 9",
+    "RBA Rate Statement and Cash Rate on Dec 8",
+    "RBNZ Monetary Policy Statement on Dec 9",
+    "BOC Overnight Rate and Rate Statement on Dec 9"
   ],
-  "fundamentals": "Macro drivers are heavily influenced by shifting expectations for central bank policy following the shock contraction in U.S. payrolls. Markets are weighing the implications of slowing economic momentum ahead of upcoming interest rate decisions from the Federal Reserve and other major global central banks. Safe-haven demand has also been amplified by risk-off sentiment spilling over from recent declines in technology equities and cryptocurrency markets.",
-  "technical_view": "EUR/USD and GBP/USD are both exhibiting persistent downtrends with deeply oversold RSI readings near 21 to 24, suggesting strong underlying bearish momentum. Conversely, USD/JPY sits in an established uptrend near the 161 handle with an RSI of 60.6, keeping traders alert to potential official intervention zones.",
-  "cot_view": "Commitments of Traders data shows net short positioning persisting across major currencies like EUR and GBP, reinforcing prevailing bearish technical structures against the dollar. Meanwhile, speculative net longs remain high in Gold and JPY, highlighting ongoing demand for traditional safe-haven assets.",
+  "fundamentals": "Macroeconomic drivers are heavily influenced by shifting expectations around upcoming central bank decisions from the Fed and SNB. Recent U.S. labor market data showed a shock payrolls contraction, causing Treasury yields to pull back from recent peaks and prompting a short-term dollar retreat. However, broader safe-haven demand and upcoming monetary policy announcements continue to dictate currency direction across major pairs.",
+  "technical_view": "EUR/USD and GBP/USD are currently exhibiting strong downtrends with highly compressed RSI readings below 25, signalling severe oversold conditions. Conversely, USD/JPY and USD/CHF continue to hold firm within established uptrends with steady momentum.",
+  "cot_view": "COT positioning shows net-short structures remaining dominant for EUR, GBP, AUD, and CAD, reinforcing the overarching strength in the USD index. Meanwhile, Gold maintains a heavy net-long positioning with over 79% long contracts, underscoring strong institutional backing for the precious metal.",
   "market": {
     "strength": {
       "1": {
@@ -296,6 +296,11 @@
   "headlines": [
     {
       "source": "Investing.com",
+      "title": "Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
+    },
+    {
+      "source": "Investing.com",
       "title": "Bitcoin down 13.8% at $41,399",
       "link": "https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949"
     },
@@ -328,14 +333,32 @@
       "source": "Investing.com",
       "title": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
       "link": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
-    },
-    {
-      "source": "Investing.com",
-      "title": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
-      "link": "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674"
     }
   ],
   "articles": [
+    {
+      "date": "2026-12-07",
+      "title": "Dollar Holds Firm Near Yearly Highs as Traders Await Major Central Bank Decisions",
+      "intro": "Asian currencies are currently mixed while the US dollar holds near yearly highs as market participants prepare for crucial upcoming policy decisions. Risk-off sentiment has heavily influenced major pairs, driven by a mix of shifting Treasury yields and ongoing economic data releases.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "The broader market mood reflects notable caution as a risk-off environment lifts the dollar following a robust win streak. Asian currencies remain mixed while traders weigh safe-haven bids and tech fatigue, keeping volatility elevated across global asset classes."
+        },
+        {
+          "h": "Key drivers",
+          "p": "Key fundamental drivers include recent US jobs data, a shock payrolls contraction, and retreating US Treasury yields that have eased off recent peaks. Attention is now turning sharply toward upcoming monetary policy decisions from the Federal Reserve and the SNB, alongside upcoming rate announcements from the RBA, RBNZ, and BOC."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "Technical indicators show the EUR/USD trading at 1.0801 in a downtrend with an RSI of 24.3, while GBP/USD sits at 1.29488, printing a downtrend and an RSI of 21.4. Meanwhile, USD/JPY remains in an uptrend at 161.05 with an RSI of 60.6, reflecting divergent strength across major currencies."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Traders should closely monitor the upcoming economic calendar, highlighted by the Federal Funds Rate decision forecasted at 4.25% on December 9, alongside upcoming RBA, RBNZ, and BOC rate statements and press conferences."
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "title": "Dollar Firms as US Jobs Data Surprises and Tech Fatigue Sparks Safe-Haven Bids",
@@ -1000,29 +1023,6 @@
         {
           "h": "What to watch next",
           "p": "Traders should monitor upcoming tier-one economic data releases and central bank commentary for further clues on monetary policy paths. Specifically, keep an eye on New Zealand parliamentary elections scheduled for November 6, 2026, alongside ongoing developments in global yield curves and currency support and resistance levels."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Dollar Holds Steady as Wall Street Rout and Central Bank Decisions Shape FX Markets",
-      "intro": "Foreign exchange markets navigate a complex landscape today as a Wall Street equity rout drives safe-haven flows while the Bank of England implements a notable rate hike. Traders are keeping a close watch on shifting central bank policies and upcoming labor market data.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Market sentiment reflects notable caution as major tech stocks plunge amid growing concerns over an AI slowdown and a steep weekly oil crash. This Wall Street sell-off has lifted safe-haven assets, boosting the Japanese yen while the US dollar remains largely flat as investors await crucial payroll figures."
-        },
-        {
-          "h": "Key drivers",
-          "p": "Central bank policy remains a primary focal point for currency participants. The Bank of England has hiked interest rates by 25 basis points to 4% in the first increase in over three years, pushing the pound to its highest level since the Brexit referendum. Meanwhile, institutional perspectives are shifting, with HSBC pointing to Democratic midterm strength as a near-term weight on the dollar, and Citi anticipating further dollar weakness against the yen post-midterms."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "Current technical data shows USD/JPY holding an uptrend at 158.46 with an RSI of 54.4, facing immediate resistance near 158.6 and support at 156.8. GBP/USD trades sideways at 1.34591 with an RSI of 63.4, sitting near resistance at 1.34998 and support at 1.32203. Commitment of Traders data reveals net-long positioning remaining robust in the Japanese yen at 101,591 contracts, alongside continued net-short positioning in the euro and British pound."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Market participants should prepare for heightened volatility with upcoming high-impact releases. The US economic docket features Non-Farm Employment Change, Average Hourly Earnings, and the Unemployment Rate, alongside Canadian employment data. Additionally, traders should monitor scheduled remarks from BOJ Governor Ueda and upcoming New Zealand parliamentary elections."
         }
       ]
     }
