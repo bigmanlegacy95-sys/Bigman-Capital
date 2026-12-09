@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-08T23:07+00:00",
-  "summary": "The U.S. dollar is holding firm near a 21-month peak as Treasury yields remain steady ahead of an upcoming Federal Reserve interest rate decision. Global currency markets are on edge with an extensive run of central bank meetings scheduled, including announcements from the Reserve Bank of New Zealand and the Bank of Canada. Concurrently, gold recorded a notable advance of nearly 3% as digital asset volatility spurred safe-haven demand.",
+  "updated": "2026-12-09T09:36+00:00",
+  "summary": "Foreign exchange markets are trading defensively as the US dollar hovers near a 21-month peak ahead of the upcoming Federal Reserve rate decision and economic projections. Meanwhile, commodity currencies like the New Zealand dollar found some support following an RBNZ rate hike, while the Japanese yen weakened further, prompting warnings over possible intervention below the 164 level. Gold prices rallied sharply by nearly 3% as investors sought safe havens amid encryption panic and broader financial market caution.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a defined downtrend heading toward technical support at 1.0801 amid broad dollar strength."
+      "reason": "The pair remains in a downward trend with a weak RSI as the US dollar sustains strength near multi-month highs ahead of the Fed."
     },
     {
       "pair": "GBP/USD",
-      "bias": "Neutral",
-      "reason": "Oversold conditions with an RSI near 30.2 and upgraded BoE hike projections may provide support against prevailing dollar momentum."
+      "bias": "Bearish",
+      "reason": "Downward price action persists alongside a depressed RSI as sterling struggles against a dominant greenback."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Upward trend momentum continues toward 161.36 resistance, though intervention risks below 164 may temper gains."
+      "reason": "The pair maintains a firm upward trend and positive momentum, though intervention warnings linger near key psychological thresholds."
     },
     {
-      "pair": "XAU/USD (Gold)",
+      "pair": "XAU/USD",
       "bias": "Bullish",
-      "reason": "Safe-haven inflows following digital asset disruption and heavy net-long positioning support gold demand."
+      "reason": "Strong safe-haven inflows and a nearly 3% daily surge highlight robust buying interest despite broader dollar strength."
     }
   ],
   "watch": [
-    "U.S. Federal Funds Rate Decision and FOMC Economic Projections",
-    "Bank of Canada (BOC) Overnight Rate Decision",
-    "Reserve Bank of New Zealand (RBNZ) Official Cash Rate Decision",
-    "Swiss National Bank (SNB) Monetary Policy Assessment"
+    "Federal Funds Rate and FOMC Statement",
+    "FOMC Press Conference and Economic Projections",
+    "BOC Overnight Rate and Rate Statement",
+    "US Core CPI m/m and y/y data releases"
   ],
-  "fundamentals": "Monetary policy decisions form the core driver across FX markets as traders navigate an impending sequence of central bank announcements led by the Federal Reserve, the Bank of Canada, and the Reserve Bank of New Zealand. Firm U.S. yields continue to bolster the dollar, even as market participants monitor potential Japanese authority intervention below the 164 level in USD/JPY. In the UK, shifting rate expectations by major institutions like Nomura are providing underlying cross-currents for sterling.",
-  "technical_view": "The technical landscape reflects sustained U.S. dollar strength, with EUR/USD and GBP/USD both locked in established downtrends approaching key supports at 1.0801 and 1.29488, respectively. GBP/USD is displaying an RSI of 30.2, signaling heavily stretched conditions that could lead to near-term consolidation. In contrast, USD/JPY maintains a solid uptrend at 160.66, trading between its nearest support at 158.64 and resistance at 161.36.",
-  "cot_view": "COT positioning data indicates that speculative traders remain net short on EUR and GBP, holding negative balances of 95,094 and 36,015 contracts, respectively. Although JPY non-commercial positioning remains net positive at 90,615 contracts, it suffered a sharp weekly decline of 49,103 contracts. Gold continues to show dominant upside sentiment, with positioning heavily skewed long at 79.2% of open interest.",
+  "fundamentals": "Global currency markets are currently driven by central bank anticipation, specifically the impending Federal Reserve rate decision and subsequent FOMC economic projections. Persistent US yield strength and safe-haven demand are keeping the greenback elevated near a 21-month peak, weighing heavily on major peers like the euro and British pound. Meanwhile, regional monetary policy divergences continue to dictate moves elsewhere, such as the RBNZ hiking rates and ongoing scrutiny surrounding Japanese currency levels.",
+  "technical_view": "EUR/USD, GBP/USD, and AUD/USD remain anchored in clear downtrends with relatively low RSI readings near oversold territory, signaling persistent downside pressure. Conversely, USD/JPY and USD/CHF maintain upward momentum, with USD/JPY pressing higher toward resistance levels near 161.36 and drawing intervention warnings.",
+  "cot_view": "Commitments of Traders data shows net short positioning heavily dominating major currencies like the EUR, GBP, AUD, and NZD, reflecting entrenched bearish sentiment against the US dollar. Conversely, market participants maintain a strong net long bias in Gold and a sizeable net long position in Japanese yen futures.",
   "market": {
     "strength": {
       "1": {
@@ -208,34 +208,6 @@
     ],
     "calendar": [
       {
-        "date": "2026-12-09T01:00+00:00",
-        "country": "NZD",
-        "title": "Official Cash Rate",
-        "forecast": "3.00%",
-        "previous": "2.75%"
-      },
-      {
-        "date": "2026-12-09T01:00+00:00",
-        "country": "NZD",
-        "title": "RBNZ Monetary Policy Statement",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "date": "2026-12-09T01:00+00:00",
-        "country": "NZD",
-        "title": "RBNZ Rate Statement",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "date": "2026-12-09T02:00+00:00",
-        "country": "NZD",
-        "title": "RBNZ Press Conference",
-        "forecast": "",
-        "previous": ""
-      },
-      {
         "date": "2026-12-09T14:45+00:00",
         "country": "CAD",
         "title": "BOC Rate Statement",
@@ -290,10 +262,43 @@
         "title": "SNB Monetary Policy Assessment",
         "forecast": "",
         "previous": ""
+      },
+      {
+        "date": "2026-12-10T08:30+00:00",
+        "country": "CHF",
+        "title": "SNB Policy Rate",
+        "forecast": "0.00%",
+        "previous": "0.00%"
+      },
+      {
+        "date": "2026-12-10T09:00+00:00",
+        "country": "CHF",
+        "title": "SNB Press Conference",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-12-10T13:30+00:00",
+        "country": "USD",
+        "title": "Core CPI m/m",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "date": "2026-12-10T13:30+00:00",
+        "country": "USD",
+        "title": "Core CPI y/y",
+        "forecast": "2.9%",
+        "previous": "2.6%"
       }
     ]
   },
   "headlines": [
+    {
+      "source": "Investing.com",
+      "title": "Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297"
+    },
     {
       "source": "Investing.com",
       "title": "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
@@ -328,14 +333,32 @@
       "source": "Investing.com",
       "title": "Aussie dollar near 1-yr low after RBA hold; ANZ flags earlier easing risks",
       "link": "https://www.investing.com/news/forex-news/aussie-dollar-near-1yr-low-after-rba-hold-anz-flags-earlier-easing-risks-5072488"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Dollar pauses off 21-Month peak ahead of central bank gauntlet",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
     }
   ],
   "articles": [
+    {
+      "date": "2026-12-09",
+      "title": "Dollar Pauses Near Peak as Markets Brace for Central Bank Gauntlet",
+      "intro": "The US dollar is clinging near a 21-month peak while Asian currencies trade mixed as traders prepare for a massive central bank gauntlet. Key rate decisions from the Federal Reserve, Bank of Canada, and Swiss National Bank are looming this week.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "Asian currencies are currently mixed as the kiwi extends gains following an RBNZ hike, while the Japanese yen continues to weaken. Meanwhile, the Canadian dollar steadies as oil weighs on sentiment and traders await domestic central bank rate decisions. The US dollar pauses off its 21-month peak, with US yields edging higher ahead of an upcoming auction and the highly anticipated Federal Reserve rate decision."
+        },
+        {
+          "h": "Key drivers",
+          "p": "Macro developments point to shifting expectations across global monetary policy. Nomura has raised its Bank of England rate hike forecast to three, while the Aussie dollar hovers near a one-year low after an RBA hold, with ANZ flagging earlier easing risks. In contrast, BofA recommends selling AUD/NZD ahead of ongoing central bank meetings. Furthermore, Citi notes that USD/JPY intervention remains likely if the pair drops below the 164 level, as the currency pair currently trades at 160.66."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "The US Dollar Index shows a net long position of 12,502 contracts with 61.5% long positioning. Major currency pairs reflect distinct trends in technical spaces; EUR/USD trades at 1.0846 in a downtrend with an RSI of 36.5, and GBP/USD sits at 1.29907 in a downtrend with an RSI of 30.2. USD/JPY is in an uptrend at 160.66 with an RSI of 58.5, while AUD/USD hovers at 0.65781 in a downtrend with an RSI of 35.4. USD/CAD trades sideways at 1.4262 with an RSI of 44.3, and USD/CHF sits in an uptrend at 0.85543 with an RSI of 64.7. Finally, NZD/USD is trading at 0.54037 in a downtrend with an RSI of 36.6."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Traders should closely monitor the upcoming calendar events, starting with the Bank of Canada overnight rate decision forecasted at 2.75% alongside its rate statement and press conference. Later, attention shifts to the United States for the Federal Funds Rate decision forecasted at 4.25%, the FOMC statement, economic projections, and press conference. Following these, the Swiss National Bank policy rate decision and press conference are scheduled alongside US Core CPI data."
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "title": "Dollar Pauses Near Peak Ahead of Central Bank Gauntlet",
@@ -1000,29 +1023,6 @@
         {
           "h": "What to watch next",
           "p": "Traders should monitor the upcoming US economic calendar, notably the Core CPI m/m and CPI m/m releases scheduled for November 10, alongside subsequent UK GDP and US PPI figures later in the week. These upcoming inflation indicators will likely set the near-term directional bias for greenback pairs."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "title": "Dollar Surges on Stellar Jobs Report as Treasury Yields Climb",
-      "intro": "The US dollar recorded its best day since June following a stellar jobs report that lifted yields across the curve. Meanwhile, broader market sentiment navigated shifting central bank policies and ongoing geopolitical developments.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Risk sentiment remains cautious as traders digest a blowout payrolls print that sent U.S. Treasuries falling and yields higher. Elsewhere, UBS noted that euro-Norwegian krone pullbacks appear stretched, while Chinese firms continue to face pressure as domestic demand stays weak and profit margins trail global peers."
-        },
-        {
-          "h": "Key drivers",
-          "p": "The primary catalyst was the U.S. employment data, which spurred strong dollar buying and set the currency on course for a weekly gain. In the UK, the pound remained in focus after the Bank of England hiked interest rates by 25 basis points to 4% in its first increase in over three years. Additionally, the U.S. Treasury announced sanctions on Canadian money services firms over Iran-related transactions."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "The USD Index currently shows a net long positioning of 14,190 contracts with 63.7% long sentiment. Major currency pairs reflect mixed trends: EUR/USD trades in a downtrend at 1.1165 with an RSI of 43.3 and support at 1.113. USD/JPY maintains an uptrend at 158.33 with an RSI of 50.9, while GBP/USD moves sideways at 1.33849 with an RSI of 55.1. Meanwhile, NZD/USD sits in a downtrend with an oversold RSI of 28.5 at 0.55435."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should monitor upcoming central bank commentary and further economic releases for clues on the trajectory of interest rates. Key support and resistance levels across major pairs, such as USD/CAD near 1.4066 and AUD/USD at 0.6871, will be critical to observe for potential trend continuations or reversals."
         }
       ]
     }
