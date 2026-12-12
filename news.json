@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-12T02:09+00:00",
-  "summary": "Global markets are navigating a dominant U.S. dollar supported by a hawkish Federal Reserve rate hike and sticky inflation signals. Meanwhile, safe-haven flows have picked up amid global bond rallies and AI-related funding concerns. Oil prices have also retreated to multi-month lows following signs of easing Middle East tensions.",
+  "updated": "2026-12-12T17:43+00:00",
+  "summary": "Global markets are currently driven by a hawkish Federal Reserve rate hike and sticky inflation signals, which have propelled the U.S. dollar near a 21-month high. Meanwhile, risk sentiment has been dented by global bond rallies amid AI funding and security concerns, alongside geopolitical developments in the Middle East. Major currencies continue to feel pressure as domestic economic data falters, such as the UK economy stalling in October.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "Persistent greenback strength and hawkish Fed signals continue to weigh heavily on the pair."
+      "reason": "The pair remains in a clear downtrend as broad dollar strength dominates the macroeconomic landscape."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Softer domestic economic growth alongside a dominant U.S. dollar keeps downward pressure intact."
+      "reason": "Disappointing domestic growth figures combined with a surging greenback keep downward pressure on the cable."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Strong upward momentum and elevated short-dated Treasury yields favor further dollar gains."
+      "reason": "The pair holds a strong uptrend near resistance levels, supported by widening yield differentials and Fed rate expectations."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Competing forces of safe-haven demand and a robustly strong U.S. dollar create a balanced outlook."
+      "reason": "Gold faces crosscurrents from strong safe-haven demand against a backdrop of aggressive Fed tightening."
     }
   ],
   "watch": [
-    "U.S. Federal Reserve commentary and inflation data updates",
-    "Global bond market movements and AI funding developments",
-    "Middle Eastern geopolitical headlines impacting oil prices",
-    "Upcoming macroeconomic data releases from the UK and Eurozone"
+    "U.S. Consumer Price Index and inflation reports",
+    "Federal Reserve forward guidance and commentary",
+    "UK monthly GDP and domestic growth data releases",
+    "Middle Eastern geopolitical developments and oil price action"
   ],
-  "fundamentals": "Macro drivers are currently centered on the Federal Reserve delivering a quarter-point rate hike alongside warnings of further tightening to combat persistent inflation. Short-dated Treasury yields have risen as markets price in January rate expectations, propelling the U.S. dollar toward multi-month highs. Conversely, international growth concerns, such as the UK economy stalling in October, and shifting geopolitical risk premiums in energy markets are framing broader sentiment.",
-  "technical_view": "EUR/USD, GBP/USD, and AUD/USD remain entrenched in clear downtrends with RSI indicators residing in lower ranges, reflecting persistent selling pressure. Meanwhile, USD/JPY and USD/CHF hold strong uptrends, with USD/JPY nearing immediate resistance near 161.36 and trading at an elevated RSI of 69.3.",
-  "cot_view": "Commitments of Traders data shows net short positioning persisting across major currencies like the EUR, GBP, AUD, and CAD, reinforcing prevailing USD strength. Gold maintains a strong net long positioning with over 80 percent long interest, highlighting sustained underlying investor participation despite recent dollar headwinds.",
+  "fundamentals": "The macroeconomic backdrop is heavily influenced by a hawkish Federal Reserve that recently delivered a quarter-point rate increase and signaled a higher future policy path to combat stubborn inflation. Stronger short-dated Treasury yields reflect growing bets on further tightening, bolstering the U.S. dollar across the board. Simultaneously, risk sentiment has cooled due to broader equity market turbulence, AI-related security concerns, and fluctuating oil prices driven by Middle East peace hopes.",
+  "technical_view": "EUR/USD, GBP/USD, and AUD/USD are all trending downward with RSIs hovering below 40, pointing to sustained bearish momentum. Conversely, USD/JPY and USD/CHF maintain strong upward trends, with USD/JPY testing key resistance near 161.36 and an RSI approaching overbought territory at 69.3.",
+  "cot_view": "Commitments of Traders data shows the U.S. Dollar Index maintaining a strong net-long positioning at over 61%. EUR, GBP, AUD, and CAD continue to carry heavy net-short positions, aligning with the dominant greenback strength. Gold retains a robust net-long stance, reflecting resilient underlying investor demand despite recent hawkish monetary shifts.",
   "market": {
     "strength": {
       "1": {
