@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-12T17:43+00:00",
-  "summary": "Global markets are currently driven by a hawkish Federal Reserve rate hike and sticky inflation signals, which have propelled the U.S. dollar near a 21-month high. Meanwhile, risk sentiment has been dented by global bond rallies amid AI funding and security concerns, alongside geopolitical developments in the Middle East. Major currencies continue to feel pressure as domestic economic data falters, such as the UK economy stalling in October.",
+  "updated": "2026-12-13T07:18+00:00",
+  "summary": "Global markets are navigating a strong U.S. dollar supported by recent hawkish Federal Reserve signals and elevated inflation, even as worldwide bonds rally on AI-related growth and safety concerns. Meanwhile, geopolitical optimism has eased oil prices, and major currencies continue to adjust to shifting central bank expectations. Traders are closely monitoring upcoming inflation, retail sales, and employment data releases across key economies.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend as broad dollar strength dominates the macroeconomic landscape."
+      "reason": "The pair remains in a clear downtrend below key resistance with negative net speculative positioning."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Disappointing domestic growth figures combined with a surging greenback keep downward pressure on the cable."
+      "reason": "Technical downtrend persists alongside sticky economic growth concerns and a strengthening U.S. dollar."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "The pair holds a strong uptrend near resistance levels, supported by widening yield differentials and Fed rate expectations."
+      "reason": "Strong upward momentum continues to test resistance levels backed by persistent greenback strength."
     },
     {
       "pair": "XAU/USD",
-      "bias": "Neutral",
-      "reason": "Gold faces crosscurrents from strong safe-haven demand against a backdrop of aggressive Fed tightening."
+      "bias": "Bullish",
+      "reason": "Gold holds strong net-long speculative positioning despite recent macroeconomic volatility."
     }
   ],
   "watch": [
-    "U.S. Consumer Price Index and inflation reports",
-    "Federal Reserve forward guidance and commentary",
-    "UK monthly GDP and domestic growth data releases",
-    "Middle Eastern geopolitical developments and oil price action"
+    "CAD CPI m/m",
+    "GBP Unemployment Rate",
+    "USD Core PPI m/m",
+    "GBP CPI y/y"
   ],
-  "fundamentals": "The macroeconomic backdrop is heavily influenced by a hawkish Federal Reserve that recently delivered a quarter-point rate increase and signaled a higher future policy path to combat stubborn inflation. Stronger short-dated Treasury yields reflect growing bets on further tightening, bolstering the U.S. dollar across the board. Simultaneously, risk sentiment has cooled due to broader equity market turbulence, AI-related security concerns, and fluctuating oil prices driven by Middle East peace hopes.",
-  "technical_view": "EUR/USD, GBP/USD, and AUD/USD are all trending downward with RSIs hovering below 40, pointing to sustained bearish momentum. Conversely, USD/JPY and USD/CHF maintain strong upward trends, with USD/JPY testing key resistance near 161.36 and an RSI approaching overbought territory at 69.3.",
-  "cot_view": "Commitments of Traders data shows the U.S. Dollar Index maintaining a strong net-long positioning at over 61%. EUR, GBP, AUD, and CAD continue to carry heavy net-short positions, aligning with the dominant greenback strength. Gold retains a robust net-long stance, reflecting resilient underlying investor demand despite recent hawkish monetary shifts.",
+  "fundamentals": "The macroeconomic backdrop is heavily influenced by a hawkish Federal Reserve following recent rate hikes and sticky inflation signals, which continue to prop up the U.S. dollar near multi-month highs. Global equities and bonds are reacting to broader AI funding scares and credit deterioration risks, pushing investors toward safety. Meanwhile, regional data points such as the UK economic stall and falling oil prices highlight diverging international growth trajectories.",
+  "technical_view": "EUR/USD and GBP/USD are both trading within established downtrends with RSI values near 37-38, reflecting ongoing downward pressure. Conversely, USD/JPY exhibits strong bullish momentum with an RSI approaching the overbought threshold near 69.3.",
+  "cot_view": "Commitments of Traders data shows continued net-short positioning in major pairs like EUR and GBP against a net-long stance for the USD Index. Gold maintains a heavily dominant net-long position with over 80% long contracts, underscoring persistent safe-haven demand.",
   "market": {
     "strength": {
       "1": {
@@ -205,9 +205,100 @@
         "change": 9022,
         "pct_long": 80.8
       }
+    ],
+    "calendar": [
+      {
+        "date": "2026-12-14T13:30+00:00",
+        "country": "CAD",
+        "title": "CPI m/m",
+        "forecast": "-0.4%",
+        "previous": "0.2%"
+      },
+      {
+        "date": "2026-12-14T13:30+00:00",
+        "country": "CAD",
+        "title": "Median CPI y/y",
+        "forecast": "2.1%",
+        "previous": "2.0%"
+      },
+      {
+        "date": "2026-12-14T13:30+00:00",
+        "country": "CAD",
+        "title": "Trimmed CPI y/y",
+        "forecast": "1.9%",
+        "previous": "1.8%"
+      },
+      {
+        "date": "2026-12-15T07:00+00:00",
+        "country": "GBP",
+        "title": "Unemployment Rate",
+        "forecast": "4.6%",
+        "previous": "4.6%"
+      },
+      {
+        "date": "2026-12-15T13:30+00:00",
+        "country": "USD",
+        "title": "Core PPI m/m",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "date": "2026-12-15T13:30+00:00",
+        "country": "USD",
+        "title": "PPI m/m",
+        "forecast": "-0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "date": "2026-12-16T07:00+00:00",
+        "country": "GBP",
+        "title": "CPI y/y",
+        "forecast": "3.7%",
+        "previous": "3.6%"
+      },
+      {
+        "date": "2026-12-16T13:30+00:00",
+        "country": "USD",
+        "title": "Core Retail Sales m/m",
+        "forecast": "-0.1%",
+        "previous": "0.6%"
+      },
+      {
+        "date": "2026-12-16T13:30+00:00",
+        "country": "USD",
+        "title": "Retail Sales m/m",
+        "forecast": "0.0%",
+        "previous": "0.2%"
+      },
+      {
+        "date": "2026-12-16T21:45+00:00",
+        "country": "NZD",
+        "title": "GDP q/q",
+        "forecast": "0.5%",
+        "previous": "0.2%"
+      },
+      {
+        "date": "2026-12-17T00:30+00:00",
+        "country": "AUD",
+        "title": "Employment Change",
+        "forecast": "20.5K",
+        "previous": "-43.5K"
+      },
+      {
+        "date": "2026-12-17T00:30+00:00",
+        "country": "AUD",
+        "title": "Unemployment Rate",
+        "forecast": "4.9%",
+        "previous": "4.9%"
+      }
     ]
   },
   "headlines": [
+    {
+      "source": "Investing.com",
+      "title": "Bitcoin in the AI age: How real is the attack vector?",
+      "link": "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629"
+    },
     {
       "source": "Investing.com",
       "title": "Dollar pauses below 21-month high yet eyes 7th weekly win",
@@ -242,14 +333,32 @@
       "source": "Investing.com",
       "title": "Citi sees AUD/USD falling further amid risk-off pressures",
       "link": "https://www.investing.com/news/forex-news/citi-sees-audusd-falling-further-amid-riskoff-pressures-93CH-5081493"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107"
     }
   ],
   "articles": [
+    {
+      "date": "2026-12-13",
+      "title": "Dollar Pauses Near 21-Month Highs as Global Bond Rally and AI Funding Scares Shake Markets",
+      "intro": "The US dollar is currently pausing below its 21-month high while eyeing a seventh consecutive weekly win, driven by firm rate expectations and recent economic signals. Meanwhile, global markets are navigating risk-off pressures sparked by safe-haven flows.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "Global financial markets are reflecting a clear risk-off sentiment as a worldwide bond rally takes hold. Investors have run toward safety following an AI funding scare and broader geopolitical shifts, which include oil prices falling to their lowest levels since August on US-Iran war peace hopes. Major currencies are feeling the weight of these cross-asset dynamics, leading to pronounced defensive positioning across various trading desks."
+        },
+        {
+          "h": "Key drivers",
+          "p": "The resilient greenback remains underpinned by hawkish Fed rate outlooks and elevated US inflation signals, keeping the Canadian dollar near 20-month lows after a dovish Bank of Canada stance. Consequently, institutional voices like Citi are advocating for buying USD/CAD and projecting further downside for AUD/USD as risk-off pressures mount. Short-dated Treasury yields have also risen, driven by bets surrounding the trajectory of monetary policy."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "Looking at the technical landscape, major dollar pairs continue to display clear trends. USD/JPY remains in an uptrend trading at 161.20 with an RSI of 69.3, approaching its resistance at 161.36. Similarly, USD/CHF sits in an uptrend at 0.85924 right at its resistance level, with an RSI of 72.3 indicating strong momentum. On the other side, pairs like EUR/USD and GBP/USD maintain downtrends, trading at 1.08201 and 1.29572 respectively, with RSI readings lingering in the thirties. Commitment of Traders data shows net short positioning persisting in EUR, GBP, AUD, CAD, and NZD, while the US Dollar Index maintains a net long structure."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Traders should prepare for a busy upcoming data calendar that could inject fresh volatility into forex pairs. Key releases on the docket include Canadian CPI figures, UK unemployment and CPI reports, US core PPI and retail sales, and employment change data out of Australia. Monitoring these indicators will be crucial for assessing how central banks might react next."
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "title": "Dollar Pauses Below 21-Month High as Global Markets Weigh Inflation and Rate Signals",
@@ -914,29 +1023,6 @@
         {
           "h": "What to watch next",
           "p": "Traders should monitor upcoming macroeconomic releases, specifically the UK GDP m/m data scheduled for November 12, followed by the U.S. Core PPI m/m and PPI m/m releases on November 13. These reports will provide further clarity on producer-level inflation trends and economic momentum."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Dollar Stays Firm as Hot U.S. Inflation Fuels Rate Hike Bets",
-      "intro": "The U.S. dollar is holding onto strong gains following higher-than-expected October inflation data and resilient labor market reports. Global bond markets have reacted sharply as traders weigh the growing possibility of aggressive Federal Reserve monetary policy tightening.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Risk sentiment remains cautious across global markets as hot U.S. inflation data and firm rhetoric from Fed officials spark fears of a supersized 50-basis-point rate hike. Global bonds have fallen alongside rising Treasury yields, keeping the greenback supported near recent highs while other major currencies and assets navigate heightened volatility."
-        },
-        {
-          "h": "Key drivers",
-          "p": "The primary catalyst for current forex price action is the combination of higher-than-expected U.S. consumer price figures and a robust labor market. These economic releases have shifted market expectations regarding the future path of U.S. interest rates, driving up Treasury yields and cementing the dollar's dominance. Meanwhile, sterling has experienced mixed sessions, edging lower as the dollar steadies on these tightening bets."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "Analyzing the major pairs, EUR/USD trades sideways at 1.1214 with an RSI of 47.9, bounded by support at 1.113 and resistance at 1.1267. GBP/USD maintains an uptrend at 1.34226 with an RSI of 52.1, holding above support at 1.32466. USD/JPY continues its uptrend near a six-week low at 158.18 with an RSI of 52.9, approaching resistance at 158.46. AUD/USD shows a downtrend at 0.69037 with an oversold RSI of 28.3. Commitment of Traders data shows net short positions persisting for EUR, GBP, AUD, CAD, CHF, and NZD, while JPY and the USD Index maintain net long positioning."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should monitor upcoming macroeconomic releases for further directional cues. The UK calendar features GDP m/m data forecasted at 0.0%, while the U.S. docket highlights Core PPI m/m and PPI m/m data scheduled for release on November 13, which will offer additional insight into producer-level price pressures."
         }
       ]
     }
