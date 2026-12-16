@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-15T15:15+00:00",
-  "summary": "The US dollar holds onto gains after a mixed producer inflation report showed hot core producer prices offsetting softer annual inflation. Meanwhile, global markets brace for an upcoming rate-hike blitz and key central bank decisions across Europe, the UK, and Japan. Weak economic indicators out of China and slowing pay growth in the UK add to prevailing global growth concerns.",
+  "updated": "2026-12-16T08:22+00:00",
+  "summary": "Global currency markets are navigating a resilient U.S. dollar, supported by persistent rate hike expectations and hawkish Fed commentary following recent inflation data. Meanwhile, traders are bracing for an upcoming blitz of major central bank rate decisions from Europe, the UK, and Japan. Softer domestic data elsewhere, such as Canada's headline CPI decline and sticky UK inflation prints, are further shaping cross-border monetary divergence.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a downtrend with strong dollar momentum and downside forecasts."
+      "reason": "The pair remains in a downward trend near support with net short speculative positioning favoring further downside."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Technical downtrend persists alongside cooling domestic wage growth."
+      "reason": "Persistent technical downtrend and oversold RSI levels coincide with steady UK inflation and forthcoming BoE decisions."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Strong upward trend momentum continues to favor the US dollar against the yen."
+      "reason": "Strong upward momentum and overbought technical indicators reflect persistent greenback strength against the yen."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Solid net-long positioning contrasts with ongoing pressure from firm US Treasury yields."
+      "reason": "Gold shows strong net long positioning but lacks immediate directional catalysts amidst broader dollar resilience."
     }
   ],
   "watch": [
-    "Core PPI m/m and PPI m/m",
-    "CPI y/y",
-    "Official Bank Rate",
-    "Main Refinancing Rate"
+    "UK CPI y/y and Official Bank Rate decision",
+    "EUR Main Refinancing Rate and ECB Press Conference",
+    "US Core Retail Sales m/m data",
+    "Global central bank rate announcements"
   ],
-  "fundamentals": "Macro drivers are dominated by persistent inflationary pressures and expectations of a global rate-hike cycle by central banks. Hot core producer prices and hawkish Fed commentary have kept Treasury yields elevated, supporting the US dollar. Conversely, slowing UK wage growth and disappointing economic indicators from China introduce broader global growth cautions ahead of major European and UK monetary policy decisions.",
-  "technical_view": "EUR/USD, GBP/USD, and AUD/USD are currently exhibiting clear downtrends with RSI values sitting near oversold territory around 30. In contrast, USD/JPY, USD/CAD, and USD/CHF maintain strong uptrends, with USD/CHF showing an extremely high RSI of 92.9 near resistance.",
-  "cot_view": "Commitments of Traders data shows massive net-short positioning in currencies like the Canadian Dollar, Australian Dollar, and Euro, reflecting strong bearish sentiment against them. Meanwhile, Gold maintains a heavy net-long posture with over 80% long positioning, highlighting sustained investor interest in the precious metal.",
+  "fundamentals": "The macroeconomic landscape is heavily dominated by persistent global inflationary pressures and subsequent hawkish signaling from central bankers like Federal Reserve officials pointing toward additional rate hikes. While U.S. producer prices came in mixed, sticky services inflation and ongoing AI-driven economic shifts keep rate hike bets alive. Simultaneously, international economies are wrestling with localized growth concerns and forthcoming rate decisions in Europe and the UK.",
+  "technical_view": "EUR/USD, GBP/USD, and AUD/USD are currently entrenched in clear technical downtrends with RSI values dipping into oversold or near-oversold territory around 30. Conversely, pairs like USD/JPY, USD/CAD, and USD/CHF maintain strong uptrends backed by elevated RSI readings, highlighting sustained U.S. dollar strength.",
+  "cot_view": "Commitments of Traders data indicates significant net short positioning in major currencies like the euro, British pound, Australian dollar, and Canadian dollar, reflecting broad institutional preference for the greenback. Meanwhile, gold maintains a substantial net long positioning with over 80 percent of open interest in long hands despite recent price consolidation.",
   "market": {
     "strength": {
       "1": {
@@ -208,20 +208,6 @@
     ],
     "calendar": [
       {
-        "date": "2026-12-15T13:30+00:00",
-        "country": "USD",
-        "title": "Core PPI m/m",
-        "forecast": "0.2%",
-        "previous": "0.3%"
-      },
-      {
-        "date": "2026-12-15T13:30+00:00",
-        "country": "USD",
-        "title": "PPI m/m",
-        "forecast": "-0.1%",
-        "previous": "0.3%"
-      },
-      {
         "date": "2026-12-16T07:00+00:00",
         "country": "GBP",
         "title": "CPI y/y",
@@ -290,19 +276,43 @@
         "title": "Main Refinancing Rate",
         "forecast": "2.90%",
         "previous": "2.65%"
+      },
+      {
+        "date": "2026-12-17T13:15+00:00",
+        "country": "EUR",
+        "title": "Monetary Policy Statement",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-12-17T13:45+00:00",
+        "country": "EUR",
+        "title": "ECB Press Conference",
+        "forecast": "",
+        "previous": ""
       }
     ]
   },
   "headlines": [
     {
       "source": "Investing.com",
-      "title": "Treasury yields edge up as hot core producer prices offset softer annual inflation",
-      "link": "https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825"
+      "title": "Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908"
     },
     {
       "source": "Investing.com",
-      "title": "Dollar holds on to gains after mixed U.S. producer inflation report",
+      "title": "Dollar halts relentless rally after mixed U.S. producer inflation report",
       "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
+      "link": "https://www.investing.com/news/forex-news/canadian-dollar-ticks-up-as-greenback-dips-on-mixed-us-producer-inflation-data-5088074"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Treasury yields edge up as hot core producer prices offset softer annual inflation",
+      "link": "https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825"
     },
     {
       "source": "Investing.com",
@@ -323,19 +333,32 @@
       "source": "Investing.com",
       "title": "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
       "link": "https://www.investing.com/news/forex-news/loonie-slips-after-canadian-headline-cpi-posts-largest-monthly-fall-since-dec-2022-5085777"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Treasuries hold near two-week highs as traders brace for global rate-hike blitz",
-      "link": "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Goldman explains how to position in FX for more frequent growth shocks",
-      "link": "https://www.investing.com/news/forex-news/goldman-explains-how-to-position-in-fx-for-more-frequent-growth-shocks-5083915"
     }
   ],
   "articles": [
+    {
+      "date": "2026-12-16",
+      "title": "Dollar Holds Firm Ahead of Global Rate Decisions as Markets Brace for Central Bank Blitz",
+      "intro": "The US dollar maintains strong footing near a 21-month peak as traders await a heavy schedule of international central bank rate decisions. Meanwhile, mixed domestic producer inflation reports and shifting Treasury yields continue to dictate near-term forex momentum.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "Global markets are displaying heightened caution as traders brace for a global rate-hike blitz and a series of crucial monetary policy decisions across Europe, the UK, and Japan. While the dollar halts its relentless rally following mixed US producer inflation data, persistent rate hike bets keep the greenback supported near recent highs. Treasuries are currently holding near two-week highs as hot core producer prices offset softer annual inflation metrics."
+        },
+        {
+          "h": "Key drivers",
+          "p": "Persistent rate hike expectations remain the primary engine behind the greenback's strength, even as mixed US data offers brief pauses in its upward trajectory. On the international front, upcoming central bank announcements are commanding traders' attention. In the UK, recent data showed the inflation rate remaining steady at 3.6%, while pay growth has failed to outstrip price rises for the first time in over three years, setting a tense backdrop for the anticipated UK policy decisions."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "Technical indicators reflect varying momentum across major pairs. USD/CHF is displaying strong upward momentum with an overbought RSI of 92.9, trading near its resistance level of 0.86844. Similarly, USD/JPY sits in an uptrend at 162.04 with an RSI of 72.3. Conversely, pairs like EUR/USD and GBP/USD remain locked in downtrends, trading near supports of 1.0733 and 1.28254 respectively, with RSI readings hovering near oversold territory around 30. Commitment of Traders data shows net short positions remain dominant in currencies like EUR, GBP, and AUD."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Market participants should closely monitor upcoming high-impact calendar events, including the UK CPI print and the subsequent Monetary Policy Summary alongside the Official Bank Rate forecast of 4.25%. Additionally, the European Central Bank's main refinancing rate decision and press conference will be critical focal points for euro traders navigating current downtrends."
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "title": "Dollar Eyes Weekly Wins as Growth Shocks Drive Global Markets",
@@ -1000,29 +1023,6 @@
         {
           "h": "What to watch next",
           "p": "Traders should closely monitor upcoming U.S. Treasury yield movements and any official commentary regarding currency intervention as USD/JPY hovers at the psychological 160 threshold. Keeping an eye on broader commodity trends will also be essential for gauging the next moves in commodity-linked pairs like the Canadian dollar and Australian dollar."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "title": "Dollar Scales Fresh 19-Month Peak as Global Bonds Reel from US Inflation Pressures",
-      "intro": "The US dollar has surged to a fresh 19-month peak, driven by hot U.S. consumer inflation and rising Federal Reserve rate hike expectations. Meanwhile, the Japanese yen has weakened to hit 160 for the first time since September.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Global bonds are currently reeling as a hot U.S. CPI print and an increasingly hawkish Federal Reserve revive fears of a 50-basis-point rate hike. Treasury yields are holding firmly near two-week highs as traders await the next fundamental signal. In currency markets, retail yen selling continues to rise, though it is actively being offset by foreign inflows."
-        },
-        {
-          "h": "Key drivers",
-          "p": "The primary catalyst behind the broad market move is the re-pricing of U.S. monetary policy expectations following hotter-than-expected inflation data. This surge in the dollar has exerted downward pressure on major currencies. Notably, the pound has dipped despite resilient domestic data showing the UK economy grew at its fastest rate for more than two years with 0.7% GDP growth, overshadowed entirely by the hawkish Fed narrative and stronger greenback momentum."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "Price action highlights clear dollar dominance, with USD/JPY pressing higher to trade around 159.7 with an elevated RSI of 75.8, marking a clear uptrend. EUR/USD sits at 1.1080 with an RSI of 40.0 in a defined downtrend, while AUD/USD shows oversold conditions with an RSI of 21.2 at 0.6820. Commitment of Traders data reveals the USD Index net long positioning stands at 14,190 contracts, reflecting sustained bullish sentiment."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should monitor incoming U.S. data releases for further clues on inflation momentum and Fed policy trajectory. Specifically, the upcoming Core PPI m/m and headline PPI m/m prints scheduled for November 13 will be critical focal points. Any divergence from the forecasted 0.3% core and 0.4% headline monthly figures could trigger sharp volatility across USD pairs."
         }
       ]
     }
