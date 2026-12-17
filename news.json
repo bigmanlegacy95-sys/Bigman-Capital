@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-17T17:38+00:00",
-  "summary": "The U.S. dollar is hovering near multi-month highs, supported by rising Treasury yields and hawkish commentary from Federal Reserve officials emphasizing prolonged inflation risks. Concurrently, the British pound and euro face pressure following a knife-edge decision by the Bank of England to maintain its benchmark rate at 4% and persistent dollar demand. However, the greenback's advance has showed signs of moderation after mixed U.S. producer price inflation data, while ongoing economic weakness in China continues to weigh on broader risk sentiment.",
+  "updated": "2026-12-17T21:46+00:00",
+  "summary": "Global markets are currently driven by strong US dollar demand as rising Treasury yields and hawkish Federal Reserve commentary bolster greenback strength. Inflation fears are being stoked by energy costs and tariff policies, prompting officials like Fed's Goolsbee and Williams to hint at persistent rate hikes. Meanwhile, major currencies like the euro and pound are struggling near multi-month lows ahead of critical central bank decisions.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in an established downtrend with institutional positioning net short, though deeply oversold indicators suggest caution near support."
+      "reason": "The pair faces heavy downside pressure as strong US yields contrast with a weak euro near 18-month lows."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Downward momentum persists following the Bank of England's unexpected rate hold, keeping the pair close to multi-month lows."
+      "reason": "Sterling remains vulnerable following a surprise Bank of England rate hold and broad greenback strength."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Price action maintains an upward trajectory above 161.00, supported by firm U.S. yields ahead of the Bank of Japan's rate decision."
+      "reason": "The pair maintains a firm uptrend supported by persistent rate differentials and economic divergence."
     },
     {
-      "pair": "XAU/USD (Gold)",
-      "bias": "Bullish",
-      "reason": "Institutional demand remains robust with commercial and non-commercial positioning over 81% net long despite headwinds from higher bond yields."
+      "pair": "XAU/USD",
+      "bias": "Neutral",
+      "reason": "Gold balances strong net long institutional positioning against headwinds from rising US yields and a surging dollar."
     }
   ],
   "watch": [
-    "Bank of Japan Policy Rate decision (Dec 18)",
-    "Bank of Japan Monetary Policy Statement and Press Conference (Dec 18)",
-    "Federal Reserve official speeches and inflation commentary",
-    "U.S. Treasury yield curve movements following recent inflation data"
+    "BOJ Policy Rate and Monetary Policy Statement",
+    "BOJ Press Conference",
+    "Upcoming Central Bank Rate Calls",
+    "US Treasury Yield Fluctuations"
   ],
-  "fundamentals": "Macro drivers are dominated by expectations around monetary policy divergence and stubborn inflation, with Fed officials warning that technological shifts and structural factors could prolong price pressures. The Bank of England's split decision to pause rates at 4% surprised markets, contrasting with recent ECB actions and ongoing Fed tightening rhetoric. Meanwhile, economic data from China reveals persistent domestic investment softness, clouding the outlook for global trade. Markets are closely watching whether upcoming central bank meetings, particularly from the Bank of Japan, will prompt shifts in policy divergence.",
-  "technical_view": "Technical indicators show entrenched dollar strength across the majors, with EUR/USD and GBP/USD trading in firm downtrends near key support levels of 1.0704 and 1.27603. Both European pairs display heavily oversold RSI readings below 25, suggesting downside momentum could face consolidation near current floors. In contrast, USD/JPY remains firmly within an uptrend at 161.19, trading below immediate technical resistance at 162.04 with a moderate RSI of 62.5.",
-  "cot_view": "Commitments of Traders positioning indicates sustained institutional confidence in the U.S. dollar, with net longs representing 67.8% of aggregate contracts. Both the euro and the pound reflect net-short positioning among reportable traders, consistent with recent price depreciation against the greenback. Meanwhile, gold positioning reflects strong underlying sentiment with net longs exceeding 81%, while the Japanese yen saw a sizable weekly reduction of 25,779 net long contracts.",
+  "fundamentals": "The macroeconomic landscape is dominated by persistent inflation concerns, fueled by energy pressures and tariff-related trade shifts. Federal Reserve officials have signaled that further rate hikes may be necessary, driving U.S. yields higher and underpinning broad dollar strength. Simultaneously, international central banks face difficult policy trade-offs, keeping growth-sensitive currencies under pressure.",
+  "technical_view": "EUR/USD, GBP/USD, and NZD/USD are deep in oversold territory with RSI readings hovering near or below 25, while USD/CAD and USD/CHF show strong uptrend momentum with overbought RSI levels. Support and resistance levels remain tightly defined as pairs test multi-month boundaries.",
+  "cot_view": "Commitment of Traders data reveals a heavily net-long stance on the USD Index alongside strong net-long positions in Gold. Conversely, major counterparts like EUR, GBP, AUD, and CAD maintain deep net-short positioning, reflecting institutional alignment with the dominant greenback trend.",
   "market": {
     "strength": {
       "1": {
@@ -233,6 +233,11 @@
   "headlines": [
     {
       "source": "Investing.com",
+      "title": "Canadian dollar set for best day in over two weeks as greenback halts rally",
+      "link": "https://www.investing.com/news/forex-news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally-5093359"
+    },
+    {
+      "source": "Investing.com",
       "title": "U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",
       "link": "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906"
     },
@@ -265,11 +270,6 @@
       "source": "Investing.com",
       "title": "Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
       "link": "https://www.investing.com/news/forex-news/loonie-slips-hovers-near-march-2025-lows-amid-surge-in-us-dollar-5090780"
-    },
-    {
-      "source": "Investing.com",
-      "title": "U.S. yields bounce off 3-week lows as 10-year snaps 5-day rally",
-      "link": "https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301"
     }
   ],
   "articles": [
