@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-17T01:42+00:00",
-  "summary": "Global markets are navigating heightened expectations for Federal Reserve rate hikes following a string of resilient U.S. inflation readings and hawkish central bank commentary. While a mixed producer price report provided the greenback with a brief pause, the broader dollar strength continues to pressure major currencies like the euro and sterling. Meanwhile, traders are heavily focused on upcoming key monetary policy decisions from the Bank of England and European Central Bank.",
+  "updated": "2026-12-17T09:15+00:00",
+  "summary": "Global foreign exchange markets are currently driven by elevated Federal Reserve rate hike expectations and rising U.S. Treasury yields, keeping the U.S. dollar firm near multi-month highs. Meanwhile, traders are heavily focused on upcoming central bank decisions from the ECB and BOE, where further tightening is anticipated. Mixed U.S. producer inflation data has offered a temporary pause to the relentless greenback rally, but underlying macro themes remain skewed toward tighter monetary policy globally.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "Persistent U.S. dollar strength and elevated Fed hike expectations keep the pair pinned in a downtrend."
+      "reason": "Persistent dollar strength and technical downtrends keep the pair under heavy pressure."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Uncertainty ahead of a tightly contested Bank of England interest rate decision weighs heavily on sterling."
+      "reason": "Oversold conditions and a strong U.S. dollar override knife-edge BOE rate hike expectations."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Strong upward momentum continues as divergent Fed and BOJ policy expectations favor the dollar."
+      "reason": "Strong upward momentum and elevated yield differentials continue to favor the U.S. dollar."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Strong speculative long positioning offsets headwinds from rising U.S. Treasury yields and a robust dollar."
+      "reason": "Strong speculative net-long positioning contrasts with headwinds from high yields and a firm dollar."
     }
   ],
   "watch": [
-    "UK Official Bank Rate and MPC Vote",
-    "ECB Main Refinancing Rate and Press Conference",
-    "BOJ Policy Rate Decision",
-    "U.S. Treasury Yields and Federal Reserve Commentary"
+    "GBP Official Bank Rate and MPC Vote",
+    "EUR Main Refinancing Rate and ECB Press Conference",
+    "JPY BOJ Policy Rate and Press Conference",
+    "U.S. Treasury Yield Fluctuations"
   ],
-  "fundamentals": "Macro drivers are dominated by aggressive Federal Reserve policy pricing as multiple officials lean into a hawkish posture to control sticky inflation. Conversely, international central banks face their own domestic hurdles, with the Bank of England confronting a knife-edge rate vote and persistent growth concerns. Broad economic softening in major economies like China further compounds global risk sentiment, feeding safe-haven flows into the U.S. dollar.",
-  "technical_view": "Technical indicators show the US dollar pairs deeply entrenched in their respective trends, with EUR/USD and GBP/USD trading under heavy selling pressure and RSI levels dipping into oversold territory near 20-22. Conversely, USD/JPY sits in a firm uptrend with an RSI of 72.7, approaching key resistance near the 162.04 handle.",
-  "cot_view": "Commitments of Traders data reveals a heavily net-short posture for EUR (-75,755 contracts) and CAD (-122,048 contracts), underscoring persistent bearish momentum against the greenback. Meanwhile, Gold maintains a massive net-long position of 167,713 contracts, showing sustained institutional preference for the precious metal despite broader dollar strength.",
+  "fundamentals": "Macro drivers are dominated by aggressive central bank posture expectations, with Fed officials pointing to additional rate hikes alongside impending ECB and BOE policy actions. Elevated core producer prices in the U.S. have reinforced hawkish central bank bets, keeping U.S. yields supported despite some short-term profit-taking. Meanwhile, broader global trade realignments and persistent concerns surrounding economic growth and tech sector risks continue to support safe-haven demand for the greenback.",
+  "technical_view": "Major currency pairs like EUR/USD, GBP/USD, and AUD/USD are trading firmly in downtrends with severely oversold RSI readings below 30, signaling intense downside momentum. Conversely, USD/JPY, USD/CAD, and USD/CHF remain locked in strong uptrends, with USD/CHF showing an extreme RSI of 92.8, highlighting heavy overbought conditions.",
+  "cot_view": "Commitments of Traders data reveals a heavily net-short positioning landscape for major non-USD currencies, with the USD Index maintaining a substantial net-long stance supported by institutional buying. Gold retains a massive net-long positioning of over 167,000 contracts, reflecting underlying safe-haven accumulation despite recent dollar strength.",
   "market": {
     "strength": {
       "1": {
@@ -208,20 +208,6 @@
     ],
     "calendar": [
       {
-        "date": "2026-12-17T00:30+00:00",
-        "country": "AUD",
-        "title": "Employment Change",
-        "forecast": "21.5K",
-        "previous": "-43.5K"
-      },
-      {
-        "date": "2026-12-17T00:30+00:00",
-        "country": "AUD",
-        "title": "Unemployment Rate",
-        "forecast": "4.9%",
-        "previous": "4.9%"
-      },
-      {
         "date": "2026-12-17T12:00+00:00",
         "country": "GBP",
         "title": "Monetary Policy Summary",
@@ -289,6 +275,11 @@
   "headlines": [
     {
       "source": "Investing.com",
+      "title": "Dollar steadies near 21-mth high as ECB, BOE rate hikes loom",
+      "link": "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
+    },
+    {
+      "source": "Investing.com",
       "title": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
       "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908"
     },
@@ -321,11 +312,6 @@
       "source": "Investing.com",
       "title": "Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
       "link": "https://www.investing.com/news/forex-news/canadian-dollar-ticks-up-as-greenback-dips-on-mixed-us-producer-inflation-data-5088074"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Treasury yields edge up as hot core producer prices offset softer annual inflation",
-      "link": "https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825"
     }
   ],
   "articles": [
