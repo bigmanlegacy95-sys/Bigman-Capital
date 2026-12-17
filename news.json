@@ -1,245 +1,217 @@
 {
-  "updated": "2026-12-16T08:22+00:00",
-  "summary": "Global currency markets are navigating a resilient U.S. dollar, supported by persistent rate hike expectations and hawkish Fed commentary following recent inflation data. Meanwhile, traders are bracing for an upcoming blitz of major central bank rate decisions from Europe, the UK, and Japan. Softer domestic data elsewhere, such as Canada's headline CPI decline and sticky UK inflation prints, are further shaping cross-border monetary divergence.",
+  "updated": "2026-12-17T01:42+00:00",
+  "summary": "Global markets are navigating heightened expectations for Federal Reserve rate hikes following a string of resilient U.S. inflation readings and hawkish central bank commentary. While a mixed producer price report provided the greenback with a brief pause, the broader dollar strength continues to pressure major currencies like the euro and sterling. Meanwhile, traders are heavily focused on upcoming key monetary policy decisions from the Bank of England and European Central Bank.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a downward trend near support with net short speculative positioning favoring further downside."
+      "reason": "Persistent U.S. dollar strength and elevated Fed hike expectations keep the pair pinned in a downtrend."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Persistent technical downtrend and oversold RSI levels coincide with steady UK inflation and forthcoming BoE decisions."
+      "reason": "Uncertainty ahead of a tightly contested Bank of England interest rate decision weighs heavily on sterling."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Strong upward momentum and overbought technical indicators reflect persistent greenback strength against the yen."
+      "reason": "Strong upward momentum continues as divergent Fed and BOJ policy expectations favor the dollar."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Gold shows strong net long positioning but lacks immediate directional catalysts amidst broader dollar resilience."
+      "reason": "Strong speculative long positioning offsets headwinds from rising U.S. Treasury yields and a robust dollar."
     }
   ],
   "watch": [
-    "UK CPI y/y and Official Bank Rate decision",
-    "EUR Main Refinancing Rate and ECB Press Conference",
-    "US Core Retail Sales m/m data",
-    "Global central bank rate announcements"
+    "UK Official Bank Rate and MPC Vote",
+    "ECB Main Refinancing Rate and Press Conference",
+    "BOJ Policy Rate Decision",
+    "U.S. Treasury Yields and Federal Reserve Commentary"
   ],
-  "fundamentals": "The macroeconomic landscape is heavily dominated by persistent global inflationary pressures and subsequent hawkish signaling from central bankers like Federal Reserve officials pointing toward additional rate hikes. While U.S. producer prices came in mixed, sticky services inflation and ongoing AI-driven economic shifts keep rate hike bets alive. Simultaneously, international economies are wrestling with localized growth concerns and forthcoming rate decisions in Europe and the UK.",
-  "technical_view": "EUR/USD, GBP/USD, and AUD/USD are currently entrenched in clear technical downtrends with RSI values dipping into oversold or near-oversold territory around 30. Conversely, pairs like USD/JPY, USD/CAD, and USD/CHF maintain strong uptrends backed by elevated RSI readings, highlighting sustained U.S. dollar strength.",
-  "cot_view": "Commitments of Traders data indicates significant net short positioning in major currencies like the euro, British pound, Australian dollar, and Canadian dollar, reflecting broad institutional preference for the greenback. Meanwhile, gold maintains a substantial net long positioning with over 80 percent of open interest in long hands despite recent price consolidation.",
+  "fundamentals": "Macro drivers are dominated by aggressive Federal Reserve policy pricing as multiple officials lean into a hawkish posture to control sticky inflation. Conversely, international central banks face their own domestic hurdles, with the Bank of England confronting a knife-edge rate vote and persistent growth concerns. Broad economic softening in major economies like China further compounds global risk sentiment, feeding safe-haven flows into the U.S. dollar.",
+  "technical_view": "Technical indicators show the US dollar pairs deeply entrenched in their respective trends, with EUR/USD and GBP/USD trading under heavy selling pressure and RSI levels dipping into oversold territory near 20-22. Conversely, USD/JPY sits in a firm uptrend with an RSI of 72.7, approaching key resistance near the 162.04 handle.",
+  "cot_view": "Commitments of Traders data reveals a heavily net-short posture for EUR (-75,755 contracts) and CAD (-122,048 contracts), underscoring persistent bearish momentum against the greenback. Meanwhile, Gold maintains a massive net-long position of 167,713 contracts, showing sustained institutional preference for the precious metal despite broader dollar strength.",
   "market": {
     "strength": {
       "1": {
-        "EUR": 0.06,
-        "GBP": -0.12,
-        "AUD": -0.41,
-        "NZD": 0.01,
-        "JPY": 0.15,
-        "CAD": 0.17,
-        "CHF": -0.1,
-        "USD": 0.25
+        "EUR": -0.01,
+        "GBP": -0.25,
+        "AUD": -0.38,
+        "NZD": -0.03,
+        "JPY": 0.28,
+        "CAD": 0.18,
+        "CHF": -0.06,
+        "USD": 0.26
       },
       "5": {
-        "EUR": 0.07,
-        "GBP": -0.16,
-        "AUD": -0.96,
-        "NZD": 0.16,
-        "JPY": 0.26,
-        "CAD": -0.07,
-        "CHF": -0.39,
-        "USD": 1.11
+        "EUR": -0.09,
+        "GBP": -0.67,
+        "AUD": -1.36,
+        "NZD": -0.2,
+        "JPY": 1.02,
+        "CAD": 0.1,
+        "CHF": -0.33,
+        "USD": 1.53
       },
       "20": {
-        "EUR": -0.08,
-        "GBP": -0.52,
-        "AUD": -2.09,
-        "NZD": -0.41,
-        "JPY": 0.56,
-        "CAD": 1.28,
-        "CHF": -1.0,
-        "USD": 2.25
+        "EUR": -0.01,
+        "GBP": -0.7,
+        "AUD": -2.51,
+        "NZD": -0.53,
+        "JPY": 0.8,
+        "CAD": 1.44,
+        "CHF": -0.88,
+        "USD": 2.4
       }
     },
     "technical": [
       {
         "pair": "EUR/USD",
-        "price": 1.0733,
+        "price": 1.0704,
         "trend": "Downtrend",
-        "rsi": 30.0,
-        "support": 1.0733,
+        "rsi": 22.5,
+        "support": 1.0704,
         "resistance": 1.0992
       },
       {
         "pair": "GBP/USD",
-        "price": 1.28254,
+        "price": 1.27603,
         "trend": "Downtrend",
-        "rsi": 29.4,
-        "support": 1.28254,
-        "resistance": 1.31685
+        "rsi": 20.9,
+        "support": 1.27603,
+        "resistance": 1.31513
       },
       {
         "pair": "USD/JPY",
-        "price": 162.04,
+        "price": 162.01,
         "trend": "Uptrend",
-        "rsi": 72.3,
+        "rsi": 72.7,
         "support": 158.64,
         "resistance": 162.04
       },
       {
         "pair": "AUD/USD",
-        "price": 0.64421,
+        "price": 0.64008,
         "trend": "Downtrend",
-        "rsi": 36.6,
-        "support": 0.64421,
-        "resistance": 0.67313
+        "rsi": 24.1,
+        "support": 0.64008,
+        "resistance": 0.67114
       },
       {
         "pair": "USD/CAD",
-        "price": 1.4432,
+        "price": 1.4444,
         "trend": "Uptrend",
-        "rsi": 70.5,
+        "rsi": 76.2,
         "support": 1.4217,
-        "resistance": 1.4432
+        "resistance": 1.4444
       },
       {
         "pair": "USD/CHF",
-        "price": 0.86844,
+        "price": 0.87126,
         "trend": "Uptrend",
-        "rsi": 92.9,
+        "rsi": 92.8,
         "support": 0.83082,
-        "resistance": 0.86844
+        "resistance": 0.87126
       },
       {
         "pair": "NZD/USD",
-        "price": 0.53522,
+        "price": 0.53365,
         "trend": "Downtrend",
-        "rsi": 33.3,
-        "support": 0.53522,
+        "rsi": 26.3,
+        "support": 0.53365,
         "resistance": 0.55264
       }
     ],
     "cot": [
       {
         "name": "EUR",
-        "date": "2026-12-08",
-        "long": 216989,
-        "short": 299505,
-        "net": -82516,
-        "change": 12578,
-        "pct_long": 42.0
+        "date": "2026-12-14",
+        "long": 229396,
+        "short": 305151,
+        "net": -75755,
+        "change": 6761,
+        "pct_long": 42.9
       },
       {
         "name": "GBP",
-        "date": "2026-12-08",
-        "long": 88842,
-        "short": 99577,
-        "net": -10735,
-        "change": 25280,
-        "pct_long": 47.2
+        "date": "2026-12-14",
+        "long": 94708,
+        "short": 108088,
+        "net": -13380,
+        "change": -2645,
+        "pct_long": 46.7
       },
       {
         "name": "JPY",
-        "date": "2026-12-08",
-        "long": 170962,
-        "short": 130405,
-        "net": 40557,
-        "change": -50058,
-        "pct_long": 56.7
+        "date": "2026-12-14",
+        "long": 162402,
+        "short": 147624,
+        "net": 14778,
+        "change": -25779,
+        "pct_long": 52.4
       },
       {
         "name": "AUD",
-        "date": "2026-12-08",
-        "long": 54173,
-        "short": 149995,
-        "net": -95822,
-        "change": 71559,
-        "pct_long": 26.5
+        "date": "2026-12-14",
+        "long": 60898,
+        "short": 139860,
+        "net": -78962,
+        "change": 16860,
+        "pct_long": 30.3
       },
       {
         "name": "CAD",
-        "date": "2026-12-08",
-        "long": 30914,
-        "short": 135945,
-        "net": -105031,
-        "change": -39936,
-        "pct_long": 18.5
+        "date": "2026-12-14",
+        "long": 34300,
+        "short": 156348,
+        "net": -122048,
+        "change": -17017,
+        "pct_long": 18.0
       },
       {
         "name": "CHF",
-        "date": "2026-12-08",
-        "long": 7764,
-        "short": 28251,
-        "net": -20487,
-        "change": -12235,
-        "pct_long": 21.6
+        "date": "2026-12-14",
+        "long": 6895,
+        "short": 30603,
+        "net": -23708,
+        "change": -3221,
+        "pct_long": 18.4
       },
       {
         "name": "NZD",
-        "date": "2026-12-08",
-        "long": 18575,
-        "short": 70644,
-        "net": -52069,
-        "change": 6689,
-        "pct_long": 20.8
+        "date": "2026-12-14",
+        "long": 25399,
+        "short": 71672,
+        "net": -46273,
+        "change": 5796,
+        "pct_long": 26.2
       },
       {
         "name": "USD Index",
-        "date": "2026-12-08",
-        "long": 30770,
-        "short": 19024,
-        "net": 11746,
-        "change": -756,
-        "pct_long": 61.8
+        "date": "2026-12-14",
+        "long": 33352,
+        "short": 15850,
+        "net": 17502,
+        "change": 5756,
+        "pct_long": 67.8
       },
       {
         "name": "Gold",
-        "date": "2026-12-08",
-        "long": 210058,
-        "short": 49798,
-        "net": 160260,
-        "change": 9022,
-        "pct_long": 80.8
+        "date": "2026-12-14",
+        "long": 216801,
+        "short": 49088,
+        "net": 167713,
+        "change": 7453,
+        "pct_long": 81.5
       }
     ],
     "calendar": [
       {
-        "date": "2026-12-16T07:00+00:00",
-        "country": "GBP",
-        "title": "CPI y/y",
-        "forecast": "3.7%",
-        "previous": "3.6%"
-      },
-      {
-        "date": "2026-12-16T13:30+00:00",
-        "country": "USD",
-        "title": "Core Retail Sales m/m",
-        "forecast": "-0.1%",
-        "previous": "0.6%"
-      },
-      {
-        "date": "2026-12-16T13:30+00:00",
-        "country": "USD",
-        "title": "Retail Sales m/m",
-        "forecast": "0.0%",
-        "previous": "0.2%"
-      },
-      {
-        "date": "2026-12-16T21:45+00:00",
-        "country": "NZD",
-        "title": "GDP q/q",
-        "forecast": "0.5%",
-        "previous": "0.2%"
-      },
-      {
         "date": "2026-12-17T00:30+00:00",
         "country": "AUD",
         "title": "Employment Change",
-        "forecast": "23.0K",
+        "forecast": "21.5K",
         "previous": "-43.5K"
       },
       {
@@ -290,14 +262,55 @@
         "title": "ECB Press Conference",
         "forecast": "",
         "previous": ""
+      },
+      {
+        "date": "2026-12-18T03:30+00:00",
+        "country": "JPY",
+        "title": "BOJ Policy Rate",
+        "forecast": "<1.50%",
+        "previous": "<1.25%"
+      },
+      {
+        "date": "2026-12-18T03:30+00:00",
+        "country": "JPY",
+        "title": "Monetary Policy Statement",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "date": "2026-12-18T06:30+00:00",
+        "country": "JPY",
+        "title": "BOJ Press Conference",
+        "forecast": "",
+        "previous": ""
       }
     ]
   },
   "headlines": [
     {
       "source": "Investing.com",
-      "title": "Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
+      "title": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
       "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Deutsche Bank sees near-term dollar pullback despite bullish 2027 outlook",
+      "link": "https://www.investing.com/news/forex-news/deutsche-bank-sees-nearterm-dollar-pullback-despite-bullish-2027-outlook-93CH-5090809"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
+      "link": "https://www.investing.com/news/forex-news/loonie-slips-hovers-near-march-2025-lows-amid-surge-in-us-dollar-5090780"
+    },
+    {
+      "source": "Investing.com",
+      "title": "U.S. yields bounce off 3-week lows as 10-year snaps 5-day rally",
+      "link": "https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Citi sees NZD/JPY falling below ¥80 in coming months",
+      "link": "https://www.investing.com/news/forex-news/citi-sees-nzdjpy-falling-below-80-in-coming-months-93CH-5089423"
     },
     {
       "source": "Investing.com",
@@ -313,29 +326,32 @@
       "source": "Investing.com",
       "title": "Treasury yields edge up as hot core producer prices offset softer annual inflation",
       "link": "https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Goldman Sachs holds EUR/USD forecast at 1.08, sees no reversal ahead",
-      "link": "https://www.investing.com/news/forex-news/goldman-sachs-holds-eurusd-forecast-at-108-sees-no-reversal-ahead-93CH-5086913"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Citi sees further yen strength against the Australian dollar",
-      "link": "https://www.investing.com/news/forex-news/citi-sees-further-yen-strength-against-the-australian-dollar-93CH-5086896"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
-      "link": "https://www.investing.com/news/forex-news/loonie-slips-after-canadian-headline-cpi-posts-largest-monthly-fall-since-dec-2022-5085777"
     }
   ],
   "articles": [
+    {
+      "date": "2026-12-17",
+      "title": "US Dollar Halts Relentless Rally After Mixed Producer Inflation Data",
+      "intro": "The greenback recently paused its strong surge following mixed U.S. producer inflation reports and bouncing Treasury yields. Meanwhile, major currencies navigate heavily skewed technical readings and upcoming central bank decisions.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "The broader foreign exchange landscape reflects intense dollar dominance driven by elevated Federal Reserve rate hike expectations. Although the U.S. dollar temporarily halted its relentless rally after a mixed U.S. producer inflation report, Treasury yields edged up as hot core producer prices offset softer annual inflation. This dynamic continues to weigh heavily on the euro and sterling, while the Canadian dollar slips and hovers near March 2025 lows."
+        },
+        {
+          "h": "Key drivers",
+          "p": "Market participants are closely monitoring upcoming macroeconomic catalysts, including the UK Monetary Policy Summary and MPC Official Bank Rate votes, alongside the ECB Main Refinancing Rate and press conference. In Asia, upcoming highlights feature the BOJ Policy Rate and press conference, while Australia prepares for Employment Change and Unemployment Rate figures. Analysts note varying perspectives, with Deutsche Bank seeing a near-term dollar pullback despite a bullish 2027 outlook, Goldman Sachs holding its EUR/USD forecast at 1.08, and Citi anticipating further yen strength against the Australian dollar alongside NZD/JPY falling below ¥80."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "Momentum indicators across major pairs show extreme positioning levels. The US Dollar Index boasts a net long position of 17,502 with 67.8% long. Technical trends show USD/CHF in an uptrend trading at 0.87126 with an RSI of 92.8, while USD/CAD sits in an uptrend at 1.4444 with an RSI of 76.2 and USD/JPY trends upward at 162.01 with an RSI of 72.7. Conversely, EUR/USD sits in a downtrend at 1.0704 with a deeply oversold RSI of 22.5, and GBP/USD trades in a downtrend at 1.27603 with an RSI of 20.9."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Traders should keep a close eye on upcoming central bank policy announcements and employment data releases from the UK, Eurozone, Japan, and Australia. These events carry significant potential to disrupt current momentum, shift yield curves, and alter prevailing technical extremes across major currency pairs."
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "title": "Dollar Holds Firm Ahead of Global Rate Decisions as Markets Brace for Central Bank Blitz",
@@ -1000,29 +1016,6 @@
         {
           "h": "What to watch next",
           "p": "Traders should closely monitor whether USD/JPY holds firm at the 160 resistance barrier or if verbal warnings translate into direct intervention. Continued observation of U.S. treasury yields and incoming inflation data will remain vital for gauging whether the dollar can sustain its breakout momentum."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "title": "U.S. Dollar Surges to Biggest Weekly Gain Since September on Fed Hike Certainty",
-      "intro": "The greenback scales a fresh 19-month peak as hawkish Federal Reserve signals drive aggressive market positioning. Meanwhile, the Japanese yen tests the critical 160 level, drawing intense intervention threats.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Global currency markets are firmly dominated by dollar strength, propelled by growing certainty surrounding future Federal Reserve rate hikes. Treasury yields have logged their steepest weekly spikes since April 2025, keeping safe-haven demand elevated. Commodity-linked currencies are feeling the pressure as the robust dollar and shifting rate outlook weigh heavily on raw materials, with the Chilean peso hitting a 19-month low."
-        },
-        {
-          "h": "Key drivers",
-          "p": "Hawkish Fed signals and U.S. producer inflation keeping rate hike bets alive are the primary catalysts driving foreign exchange flows this week. As Treasury yields hold near recent highs, sterling remains relatively steady against the bid dollar. On the other side of the globe, the Japanese yen is back under heavy scrutiny, testing 160 for the first time since September and immediately triggering fresh intervention warnings from authorities."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "Technical indicators reflect strong momentum across several major pairs. USD/JPY is currently tracking an uptrend with an RSI of 74.2, testing its resistance at the 160.0 level. Similarly, USD/CAD sits right at its resistance of 1.4258 with an RSI of 74.2. On the downside, AUD/USD shows deeply oversold conditions with an RSI of 18.9, trading near support at 0.67852. Commitment of Traders data shows net short positions persisting heavily for the euro at -157,791 contracts, while net longs for the Japanese yen stand at 102,321 contracts."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should closely monitor upcoming U.S. Treasury yield movements and any official commentary regarding currency intervention as USD/JPY hovers at the psychological 160 threshold. Keeping an eye on broader commodity trends will also be essential for gauging the next moves in commodity-linked pairs like the Canadian dollar and Australian dollar."
         }
       ]
     }
