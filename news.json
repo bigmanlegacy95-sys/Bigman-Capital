@@ -1,126 +1,126 @@
 {
-  "updated": "2026-12-18T11:59+00:00",
-  "summary": "Global foreign exchange markets are reacting to shifting central bank dynamics, with the Bank of Japan delivering another rate hike while Federal Reserve officials hint at prolonged rate path expectations due to ongoing inflation and AI-driven cost pressures. Meanwhile, the U.S. dollar experienced mixed momentum as treasury yields touched multi-week highs and equity markets fluctuated. Major currencies like the euro and pound attempted brief recoveries following regional policy decisions, but continue to face headwinds from persistent greenback strength.",
+  "updated": "2026-12-18T17:33+00:00",
+  "summary": "Global markets are reacting to hawkish commentary from Federal Reserve officials warning that AI-driven economic demand could necessitate further interest rate hikes, pushing U.S. yields higher. Meanwhile, the Bank of Japan has delivered another rate hike, its third of the year, ending the period with its most aggressive tightening stance since 1989. These diverging central bank dynamics and ongoing inflation concerns continue to support the U.S. dollar across major currency pairs.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend with oversold RSI conditions and persistent US yield support."
+      "reason": "U.S. yield support and hawkish Fed commentary outweigh ECB action, keeping the pair under sustained downside pressure."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Weak technical momentum and a knife-edge hold by the central bank keep the pound under pressure."
+      "reason": "Surprise interest rate holds and a stronger greenback weigh heavily on sterling amidst broad dollar strength."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Despite a BOJ rate hike, the broader uptrend and yield differentials continue to favor the pair."
+      "reason": "Despite a fresh BOJ rate hike, the broader interest rate differential and upbeat technical uptrend favor the dollar."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Strong speculative long positioning offsets recent macroeconomic headwinds from elevated US yields."
+      "reason": "Rising U.S. yields and a robust dollar counter safe-haven interest, leaving gold range-bound despite heavy net long positioning."
     }
   ],
   "watch": [
-    "Bank of Japan policy follow-up statements",
-    "U.S. Treasury yield movements",
-    "Federal Reserve official commentary on inflation",
-    "UK retail and economic activity data"
+    "U.S. macroeconomic data releases and inflation indicators",
+    "Federal Reserve communication shifts regarding rate paths and the dot plot",
+    "Further Japanese macroeconomic policy updates following the recent BOJ hike",
+    "Global equity market performance and Treasury yield curve movements"
   ],
-  "fundamentals": "Macro drivers are heavily influenced by sticky inflation concerns, with central bankers like the Fed's Williams and Chicago Fed's Goolsbee warning about structural pressures such as energy, tariffs, and AI-related infrastructure costs. The Bank of Japan has bucked global easing trends by concluding the year with multiple rate hikes to tackle inflation. Meanwhile, diverging economic indicators from China and shifting U.S. yield curves continue to inject volatility into foreign exchange and broader risk assets.",
-  "technical_view": "EUR/USD, GBP/USD, and AUD/USD are all trading in established downtrends with extremely oversold RSI readings hovering near or below 25, suggesting potential for consolidation. Conversely, USD/CAD, USD/CHF, and USD/JPY remain firmly entrenched in bullish uptrends supported by strong momentum indicators.",
-  "cot_view": "Commitments of Traders data shows the U.S. Dollar Index maintaining a strong net-long bias at nearly 68 percent of open interest. Gold retains a heavy net-long positioning with over 81 percent long contracts, reflecting robust underlying investor demand. Meanwhile, major currencies like the euro, pound, and Canadian dollar continue to carry significant net-short positions.",
+  "fundamentals": "Macro drivers are dominated by persistent inflation worries linked to artificial intelligence infrastructure demand, prompting Federal Reserve officials like Williams and Goolsbee to signal potential further tightening. Concurrently, international central banks are moving independently, highlighted by the Bank of Japan enacting its third rate hike of the year. These cross-currents of higher global borrowing costs and resilient U.S. economic data keep the broader greenback bid despite domestic equity fluctuations.",
+  "technical_view": "EUR/USD and GBP/USD remain in clear downtrends with oversold RSI readings near 27, suggesting potential consolidation near immediate supports at 1.0704 and 1.2760 respectively. USD/JPY maintains a firm uptrend supported by a daily RSI of 63.6, hovering just beneath key resistance at 162.04.",
+  "cot_view": "Commitments of Traders data reveals a substantial net short position for the Euro at -75,755 contracts and a moderate net short for British pounds at -13,380 contracts, reflecting prevailing bearish sentiment. Conversely, the USD Index maintains a strong net long position of 17,502 contracts, while Gold commands a dominant net long position of 167,713 contracts.",
   "market": {
     "strength": {
       "1": {
-        "EUR": -0.14,
-        "GBP": -0.1,
-        "AUD": 0.41,
-        "NZD": -0.21,
-        "JPY": 0.3,
-        "CAD": -0.17,
-        "CHF": 0.12,
-        "USD": -0.21
+        "EUR": -0.16,
+        "GBP": 0.08,
+        "AUD": 0.34,
+        "NZD": 0.26,
+        "JPY": -0.28,
+        "CAD": -0.09,
+        "CHF": -0.06,
+        "USD": -0.09
       },
       "5": {
-        "EUR": -0.24,
-        "GBP": -0.75,
-        "AUD": -1.1,
-        "NZD": -0.26,
-        "JPY": 1.09,
-        "CAD": 0.18,
-        "CHF": -0.01,
-        "USD": 1.09
+        "EUR": -0.34,
+        "GBP": -0.51,
+        "AUD": -0.27,
+        "NZD": 0.03,
+        "JPY": 0.54,
+        "CAD": 0.11,
+        "CHF": -0.3,
+        "USD": 0.73
       },
       "20": {
-        "EUR": -0.36,
-        "GBP": -0.67,
-        "AUD": -1.84,
-        "NZD": -1.24,
-        "JPY": 1.44,
-        "CAD": 1.24,
-        "CHF": -0.78,
-        "USD": 2.2
+        "EUR": -0.51,
+        "GBP": -0.4,
+        "AUD": -0.87,
+        "NZD": -0.61,
+        "JPY": 0.33,
+        "CAD": 1.2,
+        "CHF": -1.24,
+        "USD": 2.1
       }
     },
     "technical": [
       {
         "pair": "EUR/USD",
-        "price": 1.0711,
+        "price": 1.0704,
         "trend": "Downtrend",
-        "rsi": 24.5,
+        "rsi": 27.7,
         "support": 1.0704,
-        "resistance": 1.099
+        "resistance": 1.0975
       },
       {
         "pair": "GBP/USD",
-        "price": 1.27743,
+        "price": 1.27966,
         "trend": "Downtrend",
-        "rsi": 20.4,
+        "rsi": 26.5,
         "support": 1.27603,
-        "resistance": 1.31247
+        "resistance": 1.31215
       },
       {
         "pair": "USD/JPY",
-        "price": 161.19,
+        "price": 161.5,
         "trend": "Uptrend",
-        "rsi": 62.5,
-        "support": 158.64,
+        "rsi": 63.6,
+        "support": 159.07,
         "resistance": 162.04
       },
       {
         "pair": "AUD/USD",
-        "price": 0.64404,
+        "price": 0.64683,
         "trend": "Downtrend",
-        "rsi": 25.1,
+        "rsi": 33.4,
         "support": 0.64008,
         "resistance": 0.66684
       },
       {
         "pair": "USD/CAD",
-        "price": 1.4438,
+        "price": 1.4437,
         "trend": "Uptrend",
-        "rsi": 74.2,
+        "rsi": 71.7,
         "support": 1.4217,
         "resistance": 1.4444
       },
       {
         "pair": "USD/CHF",
-        "price": 0.86845,
+        "price": 0.86818,
         "trend": "Uptrend",
-        "rsi": 86.7,
+        "rsi": 84.6,
         "support": 0.83082,
         "resistance": 0.87126
       },
       {
         "pair": "NZD/USD",
-        "price": 0.53365,
+        "price": 0.5355,
         "trend": "Downtrend",
-        "rsi": 25.7,
+        "rsi": 36.1,
         "support": 0.53365,
-        "resistance": 0.55039
+        "resistance": 0.54813
       }
     ],
     "cot": [
