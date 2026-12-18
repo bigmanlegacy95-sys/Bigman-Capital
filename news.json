@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-18T03:54+00:00",
-  "summary": "Global foreign exchange markets are navigating a fluctuating environment as a resilient U.S. dollar battles varying central bank rate expectations and surging Treasury yields. Fed officials like Goolsbee and Williams have pointed toward potential ongoing rate hikes due to inflation and energy pressures, though stock market rallies have occasionally halted the greenback's momentum. Meanwhile, currency pairs are reacting to regional rate decisions, economic softness in China, and shifting macroeconomic fundamentals.",
+  "updated": "2026-12-18T11:59+00:00",
+  "summary": "Global foreign exchange markets are reacting to shifting central bank dynamics, with the Bank of Japan delivering another rate hike while Federal Reserve officials hint at prolonged rate path expectations due to ongoing inflation and AI-driven cost pressures. Meanwhile, the U.S. dollar experienced mixed momentum as treasury yields touched multi-week highs and equity markets fluctuated. Major currencies like the euro and pound attempted brief recoveries following regional policy decisions, but continue to face headwinds from persistent greenback strength.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "Trading within a clear downtrend with oversold RSI levels as persistent U.S. inflation fears bolster the dollar."
+      "reason": "The pair remains in a clear downtrend with oversold RSI conditions and persistent US yield support."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Weighed down by a dominant downtrend and deep oversold technical indicators despite recent rate decisions."
+      "reason": "Weak technical momentum and a knife-edge hold by the central bank keep the pound under pressure."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Supported by a steady uptrend and upcoming BOJ policy decisions against broader dollar strength."
+      "reason": "Despite a BOJ rate hike, the broader uptrend and yield differentials continue to favor the pair."
     },
     {
       "pair": "XAU/USD",
-      "bias": "Bullish",
-      "reason": "Maintains a dominant net long positioning in COT reports despite rising Treasury yields."
+      "bias": "Neutral",
+      "reason": "Strong speculative long positioning offsets recent macroeconomic headwinds from elevated US yields."
     }
   ],
   "watch": [
-    "BOJ Policy Rate",
-    "Monetary Policy Statement",
-    "BOJ Press Conference",
-    "U.S. Treasury Yield Fluctuations"
+    "Bank of Japan policy follow-up statements",
+    "U.S. Treasury yield movements",
+    "Federal Reserve official commentary on inflation",
+    "UK retail and economic activity data"
   ],
-  "fundamentals": "Macroeconomic drivers are currently dominated by persistent inflation concerns, aggressive stances from Federal Reserve officials, and mixed global growth signals. While U.S. yields have bounced off recent lows, ongoing economic weakness in China and shifting central bank dynamics continue to dictate cross-border capital flows. Traders are closely evaluating how energy pressures and artificial intelligence infrastructure spending will impact future monetary policy paths.",
-  "technical_view": "EUR/USD, GBP/USD, and NZD/USD remain entrenched in active downtrends accompanied by deeply oversold RSI readings below 26, suggesting persistent downward pressure. Conversely, USD/JPY and USD/CAD continue to respect established uptrends, with the Swiss Franc and Canadian dollar crossing high RSI thresholds.",
-  "cot_view": "Commitments of Traders data reveals a heavily net-long stance for the USD Index alongside strong net-long positioning for Gold. Major counterparts like the EUR, GBP, CAD, and CHF remain firmly in net-short territory, reflecting prevailing market sentiment toward the greenback.",
+  "fundamentals": "Macro drivers are heavily influenced by sticky inflation concerns, with central bankers like the Fed's Williams and Chicago Fed's Goolsbee warning about structural pressures such as energy, tariffs, and AI-related infrastructure costs. The Bank of Japan has bucked global easing trends by concluding the year with multiple rate hikes to tackle inflation. Meanwhile, diverging economic indicators from China and shifting U.S. yield curves continue to inject volatility into foreign exchange and broader risk assets.",
+  "technical_view": "EUR/USD, GBP/USD, and AUD/USD are all trading in established downtrends with extremely oversold RSI readings hovering near or below 25, suggesting potential for consolidation. Conversely, USD/CAD, USD/CHF, and USD/JPY remain firmly entrenched in bullish uptrends supported by strong momentum indicators.",
+  "cot_view": "Commitments of Traders data shows the U.S. Dollar Index maintaining a strong net-long bias at nearly 68 percent of open interest. Gold retains a heavy net-long positioning with over 81 percent long contracts, reflecting robust underlying investor demand. Meanwhile, major currencies like the euro, pound, and Canadian dollar continue to carry significant net-short positions.",
   "market": {
     "strength": {
       "1": {
@@ -205,32 +205,14 @@
         "change": 7453,
         "pct_long": 81.5
       }
-    ],
-    "calendar": [
-      {
-        "date": "2026-12-18T02:53+00:00",
-        "country": "JPY",
-        "title": "BOJ Policy Rate",
-        "forecast": "<1.50%",
-        "previous": "<1.25%"
-      },
-      {
-        "date": "2026-12-18T02:53+00:00",
-        "country": "JPY",
-        "title": "Monetary Policy Statement",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "date": "2026-12-18T06:30+00:00",
-        "country": "JPY",
-        "title": "BOJ Press Conference",
-        "forecast": "",
-        "previous": ""
-      }
     ]
   },
   "headlines": [
+    {
+      "source": "Investing.com",
+      "title": "Yen pares gains, dollar stable after fresh BOJ rate hike",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+    },
     {
       "source": "Investing.com",
       "title": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
@@ -265,11 +247,6 @@
       "source": "Investing.com",
       "title": "Deutsche Bank sees near-term dollar pullback despite bullish 2027 outlook",
       "link": "https://www.investing.com/news/forex-news/deutsche-bank-sees-nearterm-dollar-pullback-despite-bullish-2027-outlook-93CH-5090809"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
-      "link": "https://www.investing.com/news/forex-news/loonie-slips-hovers-near-march-2025-lows-amid-surge-in-us-dollar-5090780"
     }
   ],
   "articles": [
