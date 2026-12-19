@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-19T16:31+00:00",
-  "summary": "The U.S. dollar maintains broad strength following hawkish commentary from Federal Reserve officials warning of persistent inflation, which has pushed U.S. Treasury yields higher. A packed week of central bank decisions saw the Bank of Japan raise interest rates again and the European Central Bank lift borrowing costs, while the Bank of England held rates steady at 4% in a knife-edge vote. Despite brief pullbacks in the greenback during equity rebounds, elevated U.S. rate expectations continue to exert downward pressure on major foreign currencies.",
+  "updated": "2026-12-19T20:52+00:00",
+  "summary": "The U.S. dollar maintains broad strength across currency markets, supported by elevated Treasury yields and hawkish Federal Reserve rhetoric regarding persistent inflation risks. Central bank activity has diverged sharply, with the Bank of Japan executing another interest rate hike while the Bank of England held rates at 4% in a close vote. Although intermittent equity rallies and rate decisions have caused temporary pauses, dollar strength continues to dominate broader foreign exchange movements.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "Persistent dollar strength and a confirmed technical downtrend keep the pair pressured near multi-month support."
+      "reason": "Persistent dollar demand and elevated U.S. yield expectations continue to exert downward pressure on the euro."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "The Bank of England's unexpected rate pause and broader dollar demand maintain downward pressure within its technical downtrend."
+      "reason": "The Bank of England's hold at 4% alongside prevailing greenback strength keeps sterling in a technical downtrend."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Elevated U.S. yields continue to support the pair in an uptrend toward resistance near 162.04 despite the BoJ's recent rate hike."
+      "reason": "Strong upward momentum persists near technical resistance despite the Bank of Japan raising interest rates again."
     },
     {
       "pair": "XAU/USD (Gold)",
       "bias": "Bullish",
-      "reason": "Strong speculative positioning remains resilient with institutional net-long exposure standing firmly above 80%."
+      "reason": "Heavy speculative net-long positioning on the COT report highlights sustained structural support for bullion."
     }
   ],
   "watch": [
-    "Bank of England communications regarding a potential February rate increase",
-    "Federal Reserve policy signals and commentary on inflation pressures",
-    "Bank of Japan policy follow-through after delivering its latest rate hike",
-    "U.S. Treasury yield action amid elevated interest rate expectations"
+    "Federal Reserve policy communications and potential revisions to rate signaling tools",
+    "Market expectations for a potential February Bank of England interest rate hike",
+    "U.S. Treasury yield reactions to persistent inflation commentary",
+    "Bank of Japan policy adjustments following its third rate hike of the year"
   ],
-  "fundamentals": "Macro sentiment is primarily driven by renewed inflation concerns after Federal Reserve officials highlighted that artificial intelligence demand could necessitate higher borrowing costs. This hawkish tone propelled U.S. yields to one-week highs and reaffirmed expectations for prolonged restrictive monetary policy. In contrast, while the Bank of Japan lifted interest rates to combat domestic price pressures and the ECB hiked, the Bank of England opted to hold at 4.0% amid a tight vote. As a result, shifting yield differentials and uneven monetary policy responses across major central banks remain the dominant fundamental drivers.",
-  "technical_view": "EUR/USD and GBP/USD remain entrenched in technical downtrends with RSI levels deeply oversold at 27.7 and 26.5 respectively, as EUR/USD tests key support at 1.0704. Conversely, USD/JPY maintains an active uptrend at 161.50 with an RSI of 63.6, pressing close to overhead resistance at 162.04. The technical landscape reflects consistent greenback momentum, though extreme oversold conditions on European crosses may limit immediate downside acceleration.",
-  "cot_view": "Commitments of Traders data highlights sustained confidence in the greenback, with the USD Index holding a net-long position of 17,617 contracts at 67.5% long. Speculators extended net-short exposure in the euro to -80,294 contracts, while JPY net longs contracted significantly by 9,954 contracts. In contrast, Gold exhibits heavily skewed bullish positioning, with net-long contracts totaling 168,557, representing 81.7% of total market positions.",
+  "fundamentals": "Macro drivers are heavily influenced by inflation worries, as Federal Reserve officials warn that AI-driven economic demand may require higher borrowing costs for longer. This hawkish U.S. stance has lifted Treasury yields to one-week highs and reinforced dollar resilience against major currencies. In Europe and the UK, monetary authorities are balancing inflation fears against slowing growth, evidenced by a knife-edge hold from the Bank of England and an ECB rate hike. Meanwhile, the Bank of Japan continued its policy tightening cycle with its third hike this year to address domestic price pressures.",
+  "technical_view": "EUR/USD and GBP/USD remain locked in established downtrends, testing key support levels with deeply oversold RSI readings of 27.7 and 26.5, respectively. Meanwhile, USD/JPY trades firmly in an uptrend at 161.50, approaching overhead resistance at 162.04 with an RSI of 63.6. Technical metrics were not provided for XAU/USD.",
+  "cot_view": "COT positioning data shows institutional sentiment remains net-short EUR (-80,294 contracts) and net-short GBP (-10,105 contracts), aligning with their broader downward trajectories. The USD Index retains a decisive 67.5% long bias, while JPY net-long positions were reduced significantly by 9,954 contracts. Gold traders maintain a strong bullish stance, with net-long positions totaling 168,557 contracts, accounting for 81.7% of all open positions.",
   "market": {
     "strength": {
       "1": {
