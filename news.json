@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-18T21:34+00:00",
-  "summary": "Global foreign exchange markets are currently reacting to shifting central bank policy trajectories, notably fresh rate hikes from the Bank of Japan and ongoing debates over Federal Reserve rate expectations driven by AI-related inflationary pressures. The U.S. dollar has seen bouts of strength supported by elevated Treasury yields, though it has faced periodic pullbacks amid surging stock markets and mixed domestic economic signals. Meanwhile, other major currencies like the euro and British pound have experienced varying moves following recent local rate decisions.",
+  "updated": "2026-12-19T03:50+00:00",
+  "summary": "Global markets are reacting to a packed week of central bank decisions from Europe, the UK, and Japan, alongside rising U.S. yields driven by persistent inflation concerns. The US dollar has maintained strong general momentum despite recent intraday pauses and stock market surges, while the Bank of Japan continued its policy tightening path. Meanwhile, macroeconomic focus centers heavily on shifting interest rate expectations and the inflationary pressures tied to technological demands.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "Persistent downtrend with oversold RSI and heavy net-short COT positioning."
+      "reason": "The pair remains in a clear downtrend with oversold RSI levels as the dollar commands strength."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Trading in a technical downtrend near key support with negative net speculative positioning."
+      "reason": "Persistent dollar strength and a knife-edge UK rate hold continue to pressure the pound lower."
     },
     {
       "pair": "USD/JPY",
-      "bias": "Bullish",
-      "reason": "Strong ongoing uptrend despite recent BoJ rate hikes and dollar consolidation."
+      "bias": "Uptrend",
+      "reason": "The pair holds a firm uptrend despite recent BoJ rate hikes, supported by broad dollar demand."
     },
     {
       "pair": "XAU/USD",
       "bias": "Bullish",
-      "reason": "Supported by robust net-long institutional positioning in the COT report."
+      "reason": "Gold maintains a strong net long institutional positioning despite broader macro crosscurrents."
     }
   ],
   "watch": [
-    "Bank of Japan policy follow-up statements",
-    "Federal Reserve interest rate signals and inflation commentary",
-    "U.S. Treasury yield movements",
-    "Upcoming major economic data releases"
+    "U.S. yield movements and Treasury curve behavior",
+    "Global central bank rate decision aftermath",
+    "AI-driven inflation commentary from Fed officials",
+    "Broader equity market performance and stock surges"
   ],
-  "fundamentals": "Macro drivers are heavily influenced by central bank divergence, persistent inflation concerns tied to technological demand like artificial intelligence, and evolving fiscal policies. Federal Reserve officials have highlighted that AI-driven economic demand may require higher interest rates, keeping U.S. yields elevated and supporting the greenback. Concurrently, international developments such as the Bank of Japan's recent rate hikes are attempting to rein in domestic pressures, altering cross-border yield differentials.",
-  "technical_view": "EUR/USD and GBP/USD remain locked in clear technical downtrends with oversold RSI readings below 30, signaling potential exhaustion but currently lacking reversal confirmation. USD/JPY maintains a firm upward trajectory with moderate momentum, while remaining below key resistance. Price action across the dollar pairs reflects broader greenback resilience.",
-  "cot_view": "Commitments of Traders data shows heavily entrenched net-short positions for both EUR and GBP, emphasizing persistent bearish sentiment among institutional speculators. Conversely, Gold maintains a dominant net-long stance with over 81% long positioning, reflecting underlying safe-haven appeal despite shifting yield dynamics.",
+  "fundamentals": "Macro drivers are heavily influenced by persistent global inflation fears, fueled by hawkish Fed rhetoric, ECB rate hikes, and artificial intelligence driving up economic demand. Central banks are wrapping up the year with crucial policy decisions, notably the Bank of Japan delivering its third rate hike of the year. Meanwhile, rising U.S. yields and a flattening Treasury yield curve continue to bolster the U.S. dollar against major peers.",
+  "technical_view": "EUR/USD and GBP/USD are both trading in downtrends with deeply oversold RSI readings near 27, hovering close to immediate support levels. Conversely, USD/JPY remains firmly in an uptrend with an RSI of 63.6, pressing toward resistance near 162.04.",
+  "cot_view": "Commitments of Traders data shows EUR and CAD holding notable net short positions, reflecting strong bearish institutional bias. Conversely, the USD Index and Gold maintain robust net long positioning, with gold traders holding an 81.7% long share.",
   "market": {
     "strength": {
       "1": {
@@ -210,13 +210,13 @@
   "headlines": [
     {
       "source": "Investing.com",
-      "title": "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
-      "link": "https://www.investing.com/news/forex-news/loonie-rises-on-betterthanexpected-retail-sales-but-set-for-a-weekly-loss-5095545"
+      "title": "Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
     },
     {
       "source": "Investing.com",
-      "title": "Yen pares gains, dollar stable after fresh BOJ rate hike",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+      "title": "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
+      "link": "https://www.investing.com/news/forex-news/loonie-rises-on-betterthanexpected-retail-sales-but-set-for-a-weekly-loss-5095545"
     },
     {
       "source": "Investing.com",
@@ -250,6 +250,29 @@
     }
   ],
   "articles": [
+    {
+      "date": "2026-12-19",
+      "title": "Dollar Reigns Supreme in Week of Major Central Bank Decisions",
+      "intro": "The currency markets navigated a heavy schedule of central bank rate decisions across Europe, the UK, and Japan, with the U.S. dollar largely reigning supreme despite occasional halts. Traders also digested better-than-expected Canadian retail sales data while keeping a close eye on shifting macroeconomic drivers.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "Market sentiment reflected caution as global equities and currency pairs reacted to monetary policy updates. While the dollar rally paused at times amid a surge in stocks and temporary rebounds for the euro and pound, broader inflation fears and elevated U.S. yield levels continued to influence overall trading behavior."
+        },
+        {
+          "h": "Key drivers",
+          "p": "The primary catalysts this week were interest rate decisions from Europe, the UK, and Japan, alongside persistent U.S. rate hike expectations. Japan lifted interest rates again, marking the end of the year with the most hikes since 1989. Meanwhile, U.S. yields hit one-week highs as Fed hawks and ECB rate adjustments fueled prolonged inflation concerns, though the Canadian dollar saw a brief lift from better-than-expected retail sales."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "Technically, several major pairs sit at crucial junctures. EUR/USD trades at 1.0704 in a downtrend with an RSI of 27.7, while USD/JPY holds an uptrend at 161.5 with an RSI of 63.6. USD/CAD sits at 1.4437 in an uptrend with an RSI of 71.7. COT data shows net shorts for EUR at -80,294 and CAD at -126,089, contrasted by a net long position of 17,617 for the USD Index."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Participants should monitor upcoming macroeconomic releases, ongoing central bank commentary regarding inflation, and how major pairs interact with their current support and resistance levels. Keeping track of institutional forecasts, such as longer-term projections for USD/JPY and the greenback, will also be vital for risk management."
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "title": "Dollar Rally Halts Amid Surge in Stocks; Euro and Pound Rise After Rate Decisions",
@@ -914,29 +937,6 @@
         {
           "h": "What to watch next",
           "p": "Traders should monitor upcoming high-impact economic data releases this week. Key events include US Core Retail Sales and Retail Sales on November 17, UK CPI and a speech by BOE Gov Bailey on November 18, along with the FOMC Meeting Minutes later that day. Australian employment change and unemployment rate figures are scheduled for November 19."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "title": "U.S. Dollar Surges to Fresh Peaks on Hawkish Fed Signals",
-      "intro": "The greenback scaled a fresh 19-month peak, driven by strong Fed hike certainty and surging Treasury yields. Meanwhile, the Japanese yen tested the 160 level once again, prompting intervention threats.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "The broader foreign exchange market is dominated by aggressive U.S. dollar strength as hawkish Federal Reserve signals drive Treasury yields to log their steepest weekly spikes since April 2025. Commodities and risk-correlated currencies are feeling the weight of the surging dollar, with the Chilean peso hitting a 19-month low as copper drops."
-        },
-        {
-          "h": "Key drivers",
-          "p": "Persistent U.S. producer inflation continues to cement Fed hike bets, keeping the dollar heavily bid. Globally, the Japanese yen is testing 160 for the first time since September, drawing verbal intervention threats from authorities. Sterling remains relatively steady near 1.32266 despite the dominant greenback momentum."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "USD/JPY trades in an uptrend at 160.0 with an RSI of 74.2, signaling overbought conditions. EUR/USD is in a downtrend at 1.1052 with an RSI of 38.3. Commitment of Traders data shows net-long positioning concentrated in the USD Index at 63.7% and Japanese yen net longs at 102,321 contracts."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should monitor upcoming high-impact events on the economic calendar, including Canadian CPI data, remarks from Fed officials, and the release of the FOMC Meeting Minutes later in the week."
         }
       ]
     }
