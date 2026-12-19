@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-19T20:52+00:00",
-  "summary": "The U.S. dollar maintains broad strength across currency markets, supported by elevated Treasury yields and hawkish Federal Reserve rhetoric regarding persistent inflation risks. Central bank activity has diverged sharply, with the Bank of Japan executing another interest rate hike while the Bank of England held rates at 4% in a close vote. Although intermittent equity rallies and rate decisions have caused temporary pauses, dollar strength continues to dominate broader foreign exchange movements.",
+  "updated": "2026-12-19T23:43+00:00",
+  "summary": "Global currency markets have been heavily driven by a slew of major central bank rate decisions from Europe, the UK, and Japan, alongside persistent U.S. inflation fears and rising Treasury yields. While the U.S. dollar initially reigned supreme on elevated Fed rate hike expectations and hawkish commentary, the greenback experienced a temporary halt as stock markets surged and some pairs recovered. Meanwhile, the Bank of Japan continued to lift borrowing costs, and the Federal Reserve faces ongoing discussions regarding inflation risks and future policy signalling.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "Persistent dollar demand and elevated U.S. yield expectations continue to exert downward pressure on the euro."
+      "reason": "Weighed down by a strong U.S. dollar, elevated U.S. yields, and persistent inflation concerns."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "The Bank of England's hold at 4% alongside prevailing greenback strength keeps sterling in a technical downtrend."
+      "reason": "Pressure from rising greenback momentum and a knife-edge UK rate decision keeping downside risks intact."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Strong upward momentum persists near technical resistance despite the Bank of Japan raising interest rates again."
+      "reason": "Driven by broader dollar strength and ongoing yield differentials despite recent BoJ rate hikes."
     },
     {
-      "pair": "XAU/USD (Gold)",
-      "bias": "Bullish",
-      "reason": "Heavy speculative net-long positioning on the COT report highlights sustained structural support for bullion."
+      "pair": "XAU/USD",
+      "bias": "Neutral",
+      "reason": "Pulled in opposite directions by surging U.S. yields and persistent macroeconomic inflation fears."
     }
   ],
   "watch": [
-    "Federal Reserve policy communications and potential revisions to rate signaling tools",
-    "Market expectations for a potential February Bank of England interest rate hike",
-    "U.S. Treasury yield reactions to persistent inflation commentary",
-    "Bank of Japan policy adjustments following its third rate hike of the year"
+    "U.S. Federal Reserve policy signals and inflation commentary",
+    "Treasury yield movements and curve dynamics",
+    "Incoming global central bank communication",
+    "Broader equity market performance and risk sentiment"
   ],
-  "fundamentals": "Macro drivers are heavily influenced by inflation worries, as Federal Reserve officials warn that AI-driven economic demand may require higher borrowing costs for longer. This hawkish U.S. stance has lifted Treasury yields to one-week highs and reinforced dollar resilience against major currencies. In Europe and the UK, monetary authorities are balancing inflation fears against slowing growth, evidenced by a knife-edge hold from the Bank of England and an ECB rate hike. Meanwhile, the Bank of Japan continued its policy tightening cycle with its third hike this year to address domestic price pressures.",
-  "technical_view": "EUR/USD and GBP/USD remain locked in established downtrends, testing key support levels with deeply oversold RSI readings of 27.7 and 26.5, respectively. Meanwhile, USD/JPY trades firmly in an uptrend at 161.50, approaching overhead resistance at 162.04 with an RSI of 63.6. Technical metrics were not provided for XAU/USD.",
-  "cot_view": "COT positioning data shows institutional sentiment remains net-short EUR (-80,294 contracts) and net-short GBP (-10,105 contracts), aligning with their broader downward trajectories. The USD Index retains a decisive 67.5% long bias, while JPY net-long positions were reduced significantly by 9,954 contracts. Gold traders maintain a strong bullish stance, with net-long positions totaling 168,557 contracts, accounting for 81.7% of all open positions.",
+  "fundamentals": "Macro drivers are currently dominated by shifting expectations around central bank monetary policies, with the Federal Reserve, ECB, Bank of England, and Bank of Japan all navigating persistent inflation pressures. Officials are noting that factors such as artificial intelligence-driven demand and energy costs are keeping inflation sticky, prompting higher rate expectations in some sectors. Consequently, U.S. Treasury yields have hit one-week highs, reinforcing dollar strength despite occasional pullbacks driven by stock market surges.",
+  "technical_view": "EUR/USD and GBP/USD remain in clear downtrends with oversold RSI levels below 30, sitting near immediate support levels. Conversely, USD/JPY trades within an established uptrend, supported by firm momentum and trading close to recent resistance benchmarks.",
+  "cot_view": "",
   "market": {
     "strength": {
       "1": {
@@ -121,89 +121,6 @@
         "rsi": 36.1,
         "support": 0.53365,
         "resistance": 0.54813
-      }
-    ],
-    "cot": [
-      {
-        "name": "EUR",
-        "date": "2026-12-16",
-        "long": 219041,
-        "short": 299335,
-        "net": -80294,
-        "change": -4539,
-        "pct_long": 42.3
-      },
-      {
-        "name": "GBP",
-        "date": "2026-12-16",
-        "long": 94399,
-        "short": 104504,
-        "net": -10105,
-        "change": 3275,
-        "pct_long": 47.5
-      },
-      {
-        "name": "JPY",
-        "date": "2026-12-16",
-        "long": 157309,
-        "short": 152485,
-        "net": 4824,
-        "change": -9954,
-        "pct_long": 50.8
-      },
-      {
-        "name": "AUD",
-        "date": "2026-12-16",
-        "long": 62307,
-        "short": 150758,
-        "net": -88451,
-        "change": -9489,
-        "pct_long": 29.2
-      },
-      {
-        "name": "CAD",
-        "date": "2026-12-16",
-        "long": 37153,
-        "short": 163242,
-        "net": -126089,
-        "change": -4041,
-        "pct_long": 18.5
-      },
-      {
-        "name": "CHF",
-        "date": "2026-12-16",
-        "long": 10274,
-        "short": 31114,
-        "net": -20840,
-        "change": 2868,
-        "pct_long": 24.8
-      },
-      {
-        "name": "NZD",
-        "date": "2026-12-16",
-        "long": 26094,
-        "short": 72005,
-        "net": -45911,
-        "change": 362,
-        "pct_long": 26.6
-      },
-      {
-        "name": "USD Index",
-        "date": "2026-12-16",
-        "long": 34039,
-        "short": 16422,
-        "net": 17617,
-        "change": 115,
-        "pct_long": 67.5
-      },
-      {
-        "name": "Gold",
-        "date": "2026-12-16",
-        "long": 217323,
-        "short": 48766,
-        "net": 168557,
-        "change": 844,
-        "pct_long": 81.7
       }
     ]
   },
