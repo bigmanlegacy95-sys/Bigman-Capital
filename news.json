@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-20T16:48+00:00",
-  "summary": "Global foreign exchange markets are currently driven by a dominant US dollar supported by elevated Federal Reserve rate hike expectations and rising Treasury yields, even as the greenback experiences intermittent pullbacks. Major central bank decisions from Europe, the UK, and Japan have added volatility, with the Bank of Japan notably lifting interest rates to wrap up the year. Meanwhile, macroeconomic concerns surrounding AI-driven inflation and shifting monetary policy signaling continue to shape broader sentiment.",
+  "updated": "2026-12-20T21:05+00:00",
+  "summary": "Global foreign exchange markets are currently driven by a dominant US dollar supported by elevated Federal Reserve rate hike expectations and rising Treasury yields, even as the dollar rally occasionally pauses amid stock market surges. Recent rate decisions from Europe, the UK, and Japan have introduced notable cross-currents, with the Bank of Japan executing another interest rate hike to cap off the year. Meanwhile, macroeconomic concerns are shifting toward AI-driven inflation pressures, which Federal Reserve officials warn may necessitate higher interest rates.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a downtrend near support with a net short institutional positioning."
+      "reason": "The pair remains in a clear downtrend with oversold RSI conditions as strong US yields weigh on the euro."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Price action shows a clear downtrend accompanied by oversold RSI readings and negative net futures positioning."
+      "reason": "Sterling faces sustained downward pressure against an elevated US dollar following recent domestic rate decisions."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "A persistent uptrend and resilient price action favor the greenback despite recent Bank of Japan rate hikes."
+      "reason": "The pair maintains a solid uptrend despite recent BoJ rate hikes boosting the yen's longer-term profile."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Gold maintains a heavily net long commitment of traders profile, though near-term momentum balances against surging US yields."
+      "reason": "Gold consolidates as strong US yields and a resilient dollar offset broader macroeconomic and inflation hedges."
     }
   ],
   "watch": [
@@ -29,9 +29,9 @@
     "Canada GDP m/m",
     "BOJ Gov Ueda Speaks"
   ],
-  "fundamentals": "Macro drivers are heavily influenced by sticky inflation fears tied to strong economic demand and emerging factors like AI-driven infrastructure strains. Central banks are reacting to these pressures, with the Federal Reserve weighing hawkish policy adjustments and the Bank of Japan recently raising borrowing costs. These divergent global monetary paths, alongside fluctuating Treasury yields, continue to dictate overall dollar strength and pressure rival fiat currencies.",
-  "technical_view": "EUR/USD and GBP/USD are both exhibiting heavy downtrends with RSI readings lingering in oversold territory near key support levels. Conversely, USD/JPY maintains a firm upward trajectory, supported by moderate momentum indicators and a strong prevailing trend.",
-  "cot_view": "Commitments of Traders data highlights significant net short positioning in major currencies like the euro, British pound, and Canadian dollar, reflecting broad-based bearish sentiment against the US dollar. Meanwhile, institutional participants retain a heavily net long bias in Gold and USD Index futures.",
+  "fundamentals": "Macroeconomic sentiment is heavily anchored by persistent US inflation fears, reinforced by Federal Reserve officials highlighting potential price pressures stemming from artificial intelligence-driven economic demand. Concurrently, international central banks are navigating their own policy paths, with the Bank of Japan delivering its third rate hike of the year to combat inflation. Diverging monetary policy expectations and resilient Treasury yields continue to dictate broader currency valuations across major pairs.",
+  "technical_view": "EUR/USD and GBP/USD are firmly entrenched in downtrends with RSI readings near oversold thresholds around 27, whereas USD/JPY continues to hold an uptrend near the 161.50 level. Resistance and support boundaries remain tightly defined as pairs test crucial technical thresholds amid the broader dollar strength.",
+  "cot_view": "Commitments of Traders data reflects a strong net long bias for the USD Index, holding 17,617 net contracts while leveraged positioning remains heavily short on European currencies like the EUR and CAD. Gold continues to boast a dominant net long positioning at over 168,000 contracts, signaling underlying institutional support despite short-term consolidation.",
   "market": {
     "strength": {
       "1": {
