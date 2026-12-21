@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-20T21:05+00:00",
-  "summary": "Global foreign exchange markets are currently driven by a dominant US dollar supported by elevated Federal Reserve rate hike expectations and rising Treasury yields, even as the dollar rally occasionally pauses amid stock market surges. Recent rate decisions from Europe, the UK, and Japan have introduced notable cross-currents, with the Bank of Japan executing another interest rate hike to cap off the year. Meanwhile, macroeconomic concerns are shifting toward AI-driven inflation pressures, which Federal Reserve officials warn may necessitate higher interest rates.",
+  "updated": "2026-12-21T03:55+00:00",
+  "summary": "Global foreign exchange markets are currently driven by a dominant U.S. dollar, supported by rising Treasury yields and persistent inflation fears tied to artificial intelligence demand. Central bank policy divergences are also in focus, following recent rate decisions from the European Central Bank, Bank of England, and a historic rate hike by the Bank of Japan. Meanwhile, equities and currency rallies have occasionally caused temporary halts in the greenback's advance, keeping traders cautious.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend with oversold RSI conditions as strong US yields weigh on the euro."
+      "reason": "The pair remains in a clear downtrend with oversold RSI conditions near support."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling faces sustained downward pressure against an elevated US dollar following recent domestic rate decisions."
+      "reason": "Persistent dollar strength and downward technical momentum continue to pressure the pound."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "The pair maintains a solid uptrend despite recent BoJ rate hikes boosting the yen's longer-term profile."
+      "reason": "The pair maintains a strong upward trend despite ongoing BoJ rate hike policy adjustments."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Gold consolidates as strong US yields and a resilient dollar offset broader macroeconomic and inflation hedges."
+      "reason": "No direct spot data provided, but high institutional net-long positioning underlines mixed fundamental catalysts."
     }
   ],
   "watch": [
     "US Core PCE Price Index m/m",
     "US Final GDP q/q",
-    "Canada GDP m/m",
+    "CAD GDP m/m",
     "BOJ Gov Ueda Speaks"
   ],
-  "fundamentals": "Macroeconomic sentiment is heavily anchored by persistent US inflation fears, reinforced by Federal Reserve officials highlighting potential price pressures stemming from artificial intelligence-driven economic demand. Concurrently, international central banks are navigating their own policy paths, with the Bank of Japan delivering its third rate hike of the year to combat inflation. Diverging monetary policy expectations and resilient Treasury yields continue to dictate broader currency valuations across major pairs.",
-  "technical_view": "EUR/USD and GBP/USD are firmly entrenched in downtrends with RSI readings near oversold thresholds around 27, whereas USD/JPY continues to hold an uptrend near the 161.50 level. Resistance and support boundaries remain tightly defined as pairs test crucial technical thresholds amid the broader dollar strength.",
-  "cot_view": "Commitments of Traders data reflects a strong net long bias for the USD Index, holding 17,617 net contracts while leveraged positioning remains heavily short on European currencies like the EUR and CAD. Gold continues to boast a dominant net long positioning at over 168,000 contracts, signaling underlying institutional support despite short-term consolidation.",
+  "fundamentals": "Macro drivers are heavily influenced by U.S. inflation concerns, with Federal Reserve officials warning that artificial intelligence demand is driving up economic prices and keeping interest rate expectations elevated. Global central banks are diverging as the Bank of Japan recently concluded a cycle of rate hikes to control domestic inflation, while European counterparts navigate their own policy decisions. U.S. Treasury yields hitting one-week highs have further reinforced the resilience of the greenback against major peers.",
+  "technical_view": "EUR/USD and GBP/USD are both trading within established downtrends with deeply oversold RSI readings below 30, suggesting potential consolidation near immediate support levels. Conversely, USD/JPY remains firmly in an uptrend, trading well above 161 with a moderately bullish RSI.",
+  "cot_view": "Commitments of Traders data shows the U.S. Dollar Index maintaining a solid net-long position of 17,617 contracts alongside heavily net-short positioning in EUR and CAD. Gold continues to boast overwhelming institutional support with a massive net-long position of 168,557 contracts, reflecting strong underlying safe-haven demand.",
   "market": {
     "strength": {
       "1": {
@@ -280,6 +280,29 @@
     }
   ],
   "articles": [
+    {
+      "date": "2026-12-21",
+      "title": "Dollar Reigns Supreme Amid Rate Decisions and Inflation Fears",
+      "intro": "The foreign exchange market navigates a busy landscape dominated by central bank rate decisions and shifting U.S. yields. Traders continue to monitor macroeconomic data releases closely as major currency pairs react to evolving market conditions.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "The broader market sentiment reflects a strong dollar environment, though temporary rallies have occasionally halted amid surges in equities. Rate decisions from Europe, the UK, and Japan have set an active tone for global currencies, while persistent inflation fears and Fed hawk expectations keep US yields elevated at one-week highs."
+        },
+        {
+          "h": "Key drivers",
+          "p": "Central bank policy divergence remains a primary catalyst. Japan lifted interest rates again, ending the year with its most hikes since 1989, even as the dollar jumped on elevated Fed rate hike expectations. Meanwhile, the Canadian dollar experienced volatility, rising on better-than-expected retail sales and posting its best day in over two weeks, though it remains set for a weekly loss and hovers near March 2025 lows against the surging greenback."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "Technical indicators show several major pairs trading within established trends. EUR/USD sits at 1.0704 in a downtrend with an RSI of 27.7, while GBP/USD trades at 1.27966 with an RSI of 26.5. USD/CAD holds an uptrend at 1.4437 with an RSI of 71.7, and USD/CHF shows strong upward momentum at 0.86818 with an overbought RSI of 84.6. Commitment of Traders data reveals net short positions remaining dominant across most major currencies like the euro, Australian dollar, and Canadian dollar, contrasted by net long positioning in the US Dollar Index."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Market participants should keep an eye on upcoming economic data releases on the calendar. Key reports scheduled include Canadian monthly GDP alongside U.S. Core PCE Price Index and Final GDP figures on December 23, followed closely by remarks from BOJ Governor Ueda on December 24."
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "title": "Dollar Reigns Supreme Amid Global Central Bank Decisions and Surging Yields",
@@ -944,29 +967,6 @@
         {
           "h": "What to watch next",
           "p": "Traders should closely monitor upcoming high-impact data releases, specifically Australia's Employment Change and Unemployment Rate scheduled for November 19, 2026. These figures could offer fresh volatility for the AUD/USD pair as it tests key technical boundaries."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "title": "Dollar Pauses After Fresh Peak as Yields Catch Breath",
-      "intro": "The US dollar is finally dipping after touching a fresh 19-month peak, set to snap its five-day win streak as Treasury yields pause near one-month highs. Meanwhile, the yen holds steady against the euro and dollar following soft Japanese GDP data, and sterling prepares to break its recent slide alongside a UK jobless dip to 4.6%.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Risk sentiment remains cautious as traders digest recent central bank signals and look ahead to upcoming domestic data releases. While the greenback has paused its relentless ascent from recent 19-month highs, overall positioning still reflects a market weighing shifting rate expectations. Major pairs are consolidating as participants evaluate whether this dip represents a minor correction or the start of a broader trend shift."
-        },
-        {
-          "h": "Key drivers",
-          "p": "The primary catalyst for the recent dollar strength has been hawkish Federal Reserve signals bolstering rate hike bets, which also pushed U.S. Treasury yields to one-month highs before their current breather. Elsewhere, international developments provide mixed cross-currents, including Canada and China extending trade deals as Xi meets Carney ahead of the APEC summit, and soft Japanese GDP data keeping the yen steady against the euro and dollar."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "Examining current technical levels, EUR/USD sits in a downtrend at 1.0989 with an RSI of 37.8, finding support at 1.0989 and resistance at 1.1267. GBP/USD trades sideways at 1.31912 with an RSI of 42.1. USD/JPY maintains an uptrend at 159.3 with an RSI of 62.3, capped by resistance at 160.0 and support at 156.8. AUD/USD shows a depressed RSI of 15.0 at 0.67349 in a downtrend, while USD/CAD trades sideways at 1.4291 with an overbought RSI of 75.4. COT positioning data shows net short biases for EUR (-136,396 contracts), GBP (-43,216), and AUD (-151,753), contrasted by net long positions in JPY (123,113 contracts) and the USD Index (13,813 contracts)."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should monitor the upcoming economic calendar for crucial volatility catalysts. Key events include GBP CPI y/y forecasted at 3.6% alongside comments from BOE Gov Bailey, and the release of the FOMC Meeting Minutes later in the week. Additionally, Australian employment data covering the employment change and unemployment rate will provide further direction for the Antipodean currencies."
         }
       ]
     }
