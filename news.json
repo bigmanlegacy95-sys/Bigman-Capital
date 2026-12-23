@@ -1,124 +1,124 @@
 {
-  "updated": "2026-12-23T01:00+00:00",
-  "summary": "Markets are trading relatively flat as the US dollar pauses its relentless rally ahead of key US inflation data and the holiday week. Federal Reserve officials highlighted potential AI-driven inflation pressures that could necessitate higher interest rates, keeping the macroeconomic focus squarely on central bank policy. Meanwhile, regional currency movements remain subdued with traders digesting recent rate decisions from Europe, the UK, and Japan.",
+  "updated": "2026-12-23T18:38+00:00",
+  "summary": "Global currency markets are navigating firm U.S. dollar positioning supported by hotter-than-expected inflation data and commentary from Federal Reserve officials warning of AI-driven price pressures. Sterling has slipped alongside Latin American currencies while the dollar hovers near multi-month highs ahead of key economic releases. Meanwhile, central bank communications and geopolitical concerns around trade and tech controls continue to shape broader market sentiment.",
   "outlook": [
     {
       "pair": "EUR/USD",
-      "bias": "Neutral",
-      "reason": "The pair trades near support with oversold RSI readings as the dollar pauses its rally."
+      "bias": "Bearish",
+      "reason": "The pair remains in a technical downtrend near support with an oversold RSI of 29.6 amid a firm dollar."
     },
     {
       "pair": "GBP/USD",
-      "bias": "Neutral",
-      "reason": "Sterling edges up slightly ahead of US inflation data, shrugging off a downward GDP revision."
+      "bias": "Bearish",
+      "reason": "Pound weakness persists as the dollar firms and technicals show downward momentum near key support."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "The pair maintains an uptrend with technical support holding firmly near 159.26."
+      "reason": "Uptrend momentum remains strong with an RSI of 66.2 as market focus shifts to upcoming BOJ commentary."
     },
     {
       "pair": "XAU/USD",
-      "bias": "Bullish",
-      "reason": "COT positioning shows strong net-long bias despite a cautious broader market sentiment."
+      "bias": "Neutral",
+      "reason": "Gold consolidates as strong net long positioning holds steady against persistent macroeconomic inflation pressures."
     }
   ],
   "watch": [
-    "U.S. Core PCE Price Index m/m",
-    "U.S. Final GDP q/q",
-    "Canada GDP m/m",
-    "BOJ Gov Ueda Speaks"
+    "U.S. inflation data releases",
+    "BOJ Gov Ueda Speaks",
+    "Federal Reserve interest rate signals",
+    "Global trade and AI chip export policy updates"
   ],
-  "fundamentals": "Macro drivers are heavily influenced by shifting central bank expectations, with Fed officials warning that energy, tariff, and AI-driven demand could keep inflation elevated and require higher interest rates. The dollar is consolidating near a 21-month high following a prolonged winning streak, while traders await crucial inflation prints. Meanwhile, regional updates show soft UK borrowing figures and steady Canadian retail sales supporting local currencies ahead of upcoming GDP data.",
-  "technical_view": "EUR/USD and GBP/USD remain in clear downtrends with deeply oversold RSI levels near 28 and 26 respectively, hinting at potential consolidation or relief bounces. Conversely, USD/JPY and USD/CAD continue to exhibit strong uptrends supported by positive momentum indicators.",
-  "cot_view": "Commitments of Traders data reveals a dominant net-long USD Index position alongside massive net-short positioning in currencies like CAD and EUR. Gold maintains a heavily entrenched net-long structure, reflecting sustained institutional appetite despite shifting short-term currency dynamics.",
+  "fundamentals": "Macroeconomic sentiment is heavily influenced by stickier-than-expected inflation metrics and warnings from Fed officials that artificial intelligence-driven demand could necessitate higher interest rates. The U.S. dollar continues to benefit from these diverging growth and rate expectations, keeping pressure on major counterparts like the euro and British pound. Meanwhile, upcoming central bank commentary and ongoing international trade policy tensions regarding semiconductor restrictions remain key focal points for global investors.",
+  "technical_view": "EUR/USD and GBP/USD are both trading within established downtrends with deeply oversold RSI readings near critical support levels. Conversely, USD/JPY remains firmly in an uptrend with an elevated RSI of 66.2, reflecting sustained bullish momentum for the dollar against the yen.",
+  "cot_view": "Commitments of Traders data shows net short positioning remains heavy for EUR and CAD, while USD Index maintains a dominant net long bias at 67.5 percent. Gold continues to exhibit a strongly bullish structure with net long contracts totaling 168,557.",
   "market": {
     "strength": {
       "1": {
-        "EUR": -0.26,
-        "GBP": -0.1,
-        "AUD": 0.09,
-        "NZD": 0.16,
-        "JPY": -0.14,
-        "CAD": 0.29,
-        "CHF": 0.06,
-        "USD": -0.1
+        "EUR": -0.02,
+        "GBP": -0.09,
+        "AUD": 0.11,
+        "NZD": -0.02,
+        "JPY": 0.04,
+        "CAD": -0.09,
+        "CHF": -0.04,
+        "USD": 0.09
       },
       "5": {
-        "EUR": -0.62,
-        "GBP": -0.53,
-        "AUD": 0.6,
-        "NZD": 0.3,
-        "JPY": -0.0,
-        "CAD": 0.31,
-        "CHF": 0.17,
-        "USD": -0.22
+        "EUR": -0.64,
+        "GBP": -0.38,
+        "AUD": 1.1,
+        "NZD": 0.31,
+        "JPY": -0.24,
+        "CAD": 0.04,
+        "CHF": 0.19,
+        "USD": -0.39
       },
       "20": {
-        "EUR": -0.78,
-        "GBP": -0.67,
-        "AUD": -0.49,
-        "NZD": 0.05,
-        "JPY": 0.1,
-        "CAD": 1.52,
-        "CHF": -1.45,
+        "EUR": -0.64,
+        "GBP": -0.57,
+        "AUD": 0.59,
+        "NZD": 0.23,
+        "JPY": 0.2,
+        "CAD": 0.85,
+        "CHF": -2.37,
         "USD": 1.71
       }
     },
     "technical": [
       {
         "pair": "EUR/USD",
-        "price": 1.069,
+        "price": 1.06781,
         "trend": "Downtrend",
-        "rsi": 28.3,
-        "support": 1.069,
+        "rsi": 29.6,
+        "support": 1.06781,
         "resistance": 1.0975
       },
       {
         "pair": "GBP/USD",
-        "price": 1.27858,
+        "price": 1.27621,
         "trend": "Downtrend",
-        "rsi": 26.8,
+        "rsi": 27.5,
         "support": 1.27603,
         "resistance": 1.31215
       },
       {
         "pair": "USD/JPY",
-        "price": 161.68,
+        "price": 161.76,
         "trend": "Uptrend",
-        "rsi": 53.0,
+        "rsi": 66.2,
         "support": 159.26,
         "resistance": 162.04
       },
       {
         "pair": "AUD/USD",
-        "price": 0.64952,
+        "price": 0.64965,
         "trend": "Downtrend",
-        "rsi": 33.4,
+        "rsi": 34.4,
         "support": 0.64008,
         "resistance": 0.66684
       },
       {
         "pair": "USD/CAD",
-        "price": 1.4355,
+        "price": 1.4381,
         "trend": "Uptrend",
-        "rsi": 61.4,
+        "rsi": 63.4,
         "support": 1.4217,
         "resistance": 1.4444
       },
       {
         "pair": "USD/CHF",
-        "price": 0.86501,
+        "price": 0.86617,
         "trend": "Uptrend",
-        "rsi": 72.6,
-        "support": 0.83082,
+        "rsi": 75.7,
+        "support": 0.83399,
         "resistance": 0.87126
       },
       {
         "pair": "NZD/USD",
-        "price": 0.53801,
+        "price": 0.5374,
         "trend": "Downtrend",
-        "rsi": 41.6,
+        "rsi": 44.0,
         "support": 0.53365,
         "resistance": 0.54813
       }
@@ -208,27 +208,6 @@
     ],
     "calendar": [
       {
-        "date": "2026-12-23T13:30+00:00",
-        "country": "CAD",
-        "title": "GDP m/m",
-        "forecast": "0.2%",
-        "previous": "-0.3%"
-      },
-      {
-        "date": "2026-12-23T13:30+00:00",
-        "country": "USD",
-        "title": "Core PCE Price Index m/m",
-        "forecast": "0.2%",
-        "previous": "0.3%"
-      },
-      {
-        "date": "2026-12-23T13:30+00:00",
-        "country": "USD",
-        "title": "Final GDP q/q",
-        "forecast": "4.3%",
-        "previous": "4.3%"
-      },
-      {
         "date": "2026-12-24T01:05+00:00",
         "country": "JPY",
         "title": "BOJ Gov Ueda Speaks",
@@ -238,6 +217,31 @@
     ]
   },
   "headlines": [
+    {
+      "source": "Investing.com",
+      "title": "Latin American currencies mixed as inflation pressures persist",
+      "link": "https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601"
+    },
+    {
+      "source": "Investing.com",
+      "title": "How Citi sees the U.S. dollar trading next",
+      "link": "https://www.investing.com/news/forex-news/how-citi-sees-the-us-dollar-trading-next-5102550"
+    },
+    {
+      "source": "Investing.com",
+      "title": "U.S. dollar firms after hotter-than-expected inflation data",
+      "link": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Sterling today: Pound slips as dollar firms before U.S. inflation data",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data-5102060"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Australia’s Perpetual faces KKR court action over scrapped A$2.18 billion deal",
+      "link": "https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973"
+    },
     {
       "source": "Investing.com",
       "title": "Bitcoin rises 6% to $47,580",
@@ -252,31 +256,6 @@
       "source": "Investing.com",
       "title": "Canadian dollar steadies after three-day rally as oil, U.S. rate outlook weigh",
       "link": "https://www.investing.com/news/forex-news/canadian-dollar-steadies-after-threeday-rally-as-oil-us-rate-outlook-weigh-5100628"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Sterling today: Pound edges up before U.S. inflation data, shrugs off GDP revision",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-before-us-inflation-data-shrugs-off-gdp-revision-5099843"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Bank of America flags a potential rebound in the EUR/USD",
-      "link": "https://www.investing.com/news/forex-news/bank-of-america-flags-a-potential-rebound-in-the-eurusd-93CH-5099768"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Dollar pauses relentless rally after longest weekly win streak since November 2024",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Loonie kicks off the week on a positive note amid dip in the U.S. dollar",
-      "link": "https://www.investing.com/news/forex-news/loonie-kicks-off-the-week-on-a-positive-note-amid-dip-in-the-us-dollar-5098757"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Sterling today: Pound edges up as dollar eases into holiday week",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-into-holiday-week-5097738"
     }
   ],
   "articles": [
