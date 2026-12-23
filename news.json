@@ -1,124 +1,124 @@
 {
-  "updated": "2026-12-22T13:28+00:00",
-  "summary": "The US dollar paused its relentless rally, stabilizing near multi-month peaks ahead of upcoming U.S. inflation data and holiday-thinned trading conditions. Meanwhile, major currencies like the euro and pound edged higher despite recent rate decisions and soft economic data such as downwardly revised UK growth. Federal Reserve officials have noted that AI-driven economic demand may keep inflationary pressures elevated, supporting a cautious macro backdrop.",
+  "updated": "2026-12-23T01:00+00:00",
+  "summary": "Markets are trading relatively flat as the US dollar pauses its relentless rally ahead of key US inflation data and the holiday week. Federal Reserve officials highlighted potential AI-driven inflation pressures that could necessitate higher interest rates, keeping the macroeconomic focus squarely on central bank policy. Meanwhile, regional currency movements remain subdued with traders digesting recent rate decisions from Europe, the UK, and Japan.",
   "outlook": [
     {
       "pair": "EUR/USD",
-      "bias": "Bearish",
-      "reason": "Trading within an active downtrend and heavily oversold RSI conditions near major support."
+      "bias": "Neutral",
+      "reason": "The pair trades near support with oversold RSI readings as the dollar pauses its rally."
     },
     {
       "pair": "GBP/USD",
-      "bias": "Bearish",
-      "reason": "Persistent downtrend momentum remains intact despite recent minor corrective bounces."
+      "bias": "Neutral",
+      "reason": "Sterling edges up slightly ahead of US inflation data, shrugging off a downward GDP revision."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Uptrend structure remains well-supported as markets digest recent central bank rate decisions."
+      "reason": "The pair maintains an uptrend with technical support holding firmly near 159.26."
     },
     {
       "pair": "XAU/USD",
       "bias": "Bullish",
-      "reason": "Large net-long positioning underlines strong underlying market support despite dollar stability."
+      "reason": "COT positioning shows strong net-long bias despite a cautious broader market sentiment."
     }
   ],
   "watch": [
     "U.S. Core PCE Price Index m/m",
     "U.S. Final GDP q/q",
-    "Canadian GDP m/m",
+    "Canada GDP m/m",
     "BOJ Gov Ueda Speaks"
   ],
-  "fundamentals": "Macro drivers are heavily influenced by shifting central bank expectations, with Fed officials warning that AI-driven demand could sustain higher interest rates. The US dollar is pausing its historic winning streak as traders await crucial inflation prints that will dictate near-term monetary policy paths. Concurrently, regional data such as softer UK economic growth and European rate decisions continue to shape cross-border currency valuations.",
-  "technical_view": "EUR/USD and GBP/USD are both exhibiting strong downtrend structures accompanied by severely oversold RSI readings below 26, pointing to potential consolidation risks. Conversely, USD/JPY remains in a firm uptrend with an RSI of 63, pressing close to key overhead resistance levels.",
-  "cot_view": "Commitments of Traders data shows the US Dollar Index maintaining a strong net-long bias at nearly 68% of open interest. EUR and CAD continue to carry heavy net-short positioning, whereas Gold retains a dominant net-long status with over 81% long exposure.",
+  "fundamentals": "Macro drivers are heavily influenced by shifting central bank expectations, with Fed officials warning that energy, tariff, and AI-driven demand could keep inflation elevated and require higher interest rates. The dollar is consolidating near a 21-month high following a prolonged winning streak, while traders await crucial inflation prints. Meanwhile, regional updates show soft UK borrowing figures and steady Canadian retail sales supporting local currencies ahead of upcoming GDP data.",
+  "technical_view": "EUR/USD and GBP/USD remain in clear downtrends with deeply oversold RSI levels near 28 and 26 respectively, hinting at potential consolidation or relief bounces. Conversely, USD/JPY and USD/CAD continue to exhibit strong uptrends supported by positive momentum indicators.",
+  "cot_view": "Commitments of Traders data reveals a dominant net-long USD Index position alongside massive net-short positioning in currencies like CAD and EUR. Gold maintains a heavily entrenched net-long structure, reflecting sustained institutional appetite despite shifting short-term currency dynamics.",
   "market": {
     "strength": {
       "1": {
-        "EUR": -0.06,
-        "GBP": -0.17,
-        "AUD": 0.14,
-        "NZD": 0.13,
-        "JPY": -0.16,
-        "CAD": 0.09,
-        "CHF": 0.12,
-        "USD": -0.08
+        "EUR": -0.26,
+        "GBP": -0.1,
+        "AUD": 0.09,
+        "NZD": 0.16,
+        "JPY": -0.14,
+        "CAD": 0.29,
+        "CHF": 0.06,
+        "USD": -0.1
       },
       "5": {
-        "EUR": -0.3,
-        "GBP": -0.55,
-        "AUD": 0.09,
-        "NZD": 0.15,
-        "JPY": 0.29,
-        "CAD": 0.19,
-        "CHF": 0.01,
-        "USD": 0.13
+        "EUR": -0.62,
+        "GBP": -0.53,
+        "AUD": 0.6,
+        "NZD": 0.3,
+        "JPY": -0.0,
+        "CAD": 0.31,
+        "CHF": 0.17,
+        "USD": -0.22
       },
       "20": {
-        "EUR": -0.51,
-        "GBP": -0.59,
-        "AUD": -0.42,
-        "NZD": 0.1,
-        "JPY": 0.03,
-        "CAD": 1.26,
-        "CHF": -1.47,
-        "USD": 1.61
+        "EUR": -0.78,
+        "GBP": -0.67,
+        "AUD": -0.49,
+        "NZD": 0.05,
+        "JPY": 0.1,
+        "CAD": 1.52,
+        "CHF": -1.45,
+        "USD": 1.71
       }
     },
     "technical": [
       {
         "pair": "EUR/USD",
-        "price": 1.0707,
+        "price": 1.069,
         "trend": "Downtrend",
-        "rsi": 25.9,
-        "support": 1.0704,
+        "rsi": 28.3,
+        "support": 1.069,
         "resistance": 1.0975
       },
       {
         "pair": "GBP/USD",
-        "price": 1.27856,
+        "price": 1.27858,
         "trend": "Downtrend",
-        "rsi": 25.0,
+        "rsi": 26.8,
         "support": 1.27603,
         "resistance": 1.31215
       },
       {
         "pair": "USD/JPY",
-        "price": 161.62,
+        "price": 161.68,
         "trend": "Uptrend",
-        "rsi": 63.0,
-        "support": 159.07,
+        "rsi": 53.0,
+        "support": 159.26,
         "resistance": 162.04
       },
       {
         "pair": "AUD/USD",
-        "price": 0.64826,
+        "price": 0.64952,
         "trend": "Downtrend",
-        "rsi": 29.4,
+        "rsi": 33.4,
         "support": 0.64008,
         "resistance": 0.66684
       },
       {
         "pair": "USD/CAD",
-        "price": 1.4412,
+        "price": 1.4355,
         "trend": "Uptrend",
-        "rsi": 70.9,
+        "rsi": 61.4,
         "support": 1.4217,
         "resistance": 1.4444
       },
       {
         "pair": "USD/CHF",
-        "price": 0.86644,
+        "price": 0.86501,
         "trend": "Uptrend",
-        "rsi": 79.9,
+        "rsi": 72.6,
         "support": 0.83082,
         "resistance": 0.87126
       },
       {
         "pair": "NZD/USD",
-        "price": 0.53662,
+        "price": 0.53801,
         "trend": "Downtrend",
-        "rsi": 35.1,
+        "rsi": 41.6,
         "support": 0.53365,
         "resistance": 0.54813
       }
@@ -240,8 +240,18 @@
   "headlines": [
     {
       "source": "Investing.com",
-      "title": "Dollar stabilizes around 21-month peak ahead of U.S. inflation data",
+      "title": "Bitcoin rises 6% to $47,580",
+      "link": "https://www.investing.com/news/forex-news/bitcoin-rises-6-to-47580-5101284"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Dollar flat near 21-month high a day ahead of key U.S. inflation data",
       "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Canadian dollar steadies after three-day rally as oil, U.S. rate outlook weigh",
+      "link": "https://www.investing.com/news/forex-news/canadian-dollar-steadies-after-threeday-rally-as-oil-us-rate-outlook-weigh-5100628"
     },
     {
       "source": "Investing.com",
@@ -267,19 +277,32 @@
       "source": "Investing.com",
       "title": "Sterling today: Pound edges up as dollar eases into holiday week",
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-into-holiday-week-5097738"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
-      "link": "https://www.investing.com/news/forex-news/loonie-rises-on-betterthanexpected-retail-sales-but-set-for-a-weekly-loss-5095545"
     }
   ],
   "articles": [
+    {
+      "date": "2026-12-23",
+      "title": "Dollar Pauses Near Multi-Month Highs Ahead of Key Inflation Data",
+      "intro": "The US dollar is taking a breather near a 21-month high following its longest weekly win streak since November 2024. Markets are now looking ahead to crucial upcoming US data releases.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "The broader currency market is showing signs of consolidation as the greenback pauses its relentless rally. Major pairs are reacting cautiously, with traders balancing recent rate decisions from Europe, the UK, and Japan alongside incoming economic indicators."
+        },
+        {
+          "h": "Key drivers",
+          "p": "Focus centers squarely on the upcoming United States economic calendar. Market participants are preparing for the release of the Core PCE Price Index month-over-month, which carries a forecast of 0.2% alongside previous readings of 0.3%, and Final GDP quarter-over-quarter expected at 4.3%. Meanwhile, the Canadian dollar steadied after a brief three-day rally and recent retail strength, pressured by shifting oil dynamics and broader US rate expectations."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "The US Dollar Index shows strong net long positioning at 17,617 contracts, making up 67.5% of open interest. On the currency front, EUR/USD trades in a downtrend at 1.069 with an RSI of 28.3, sitting right on its 1.069 support level with resistance marked at 1.0975. GBP/USD also sits in a downtrend at 1.27858 with an RSI of 26.8, supported near 1.27603 and capped by resistance at 1.31215. Notably, Bank of America has flagged a potential rebound for the EUR/USD pair from these oversold conditions."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Traders should monitor the impending Core PCE and Final GDP prints out of the US for near-term volatility triggers. Additionally, Canada's GDP month-over-month report forecasted at 0.2% and upcoming comments from BOJ Governor Ueda will be vital markers for loonie and yen positioning."
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "title": "Dollar Reigns Supreme Amid Rate Decisions and Inflation Fears",
@@ -944,29 +967,6 @@
         {
           "h": "What to watch next",
           "p": "Traders should monitor key technical boundaries, particularly USD/JPY near the 160.0 resistance level and EUR/USD support at 1.0968. Further commentary from central bank officials will be crucial for gauging whether rate hike expectations will continue to underpin the dollar index or if current overbought conditions on pairs like USD/CAD and USD/CHF prompt a consolidation phase."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "title": "Daily Forex Brief: Dollar Pinned Near 19-Month Highs Amid Hawkish Signals",
-      "intro": "The US dollar remains supported near a 19-month peak following hawkish signals from Fed officials and recent meeting minutes. Meanwhile, currency markets navigate shifting rate bets and upcoming macroeconomic releases.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Risk sentiment remains cautious as traders digest strong dollar momentum alongside global economic updates. While the dollar recently paused to snap a five-day win streak, underlying hawkish signals continue to shape the broader trading environment across major currency pairs."
-        },
-        {
-          "h": "Key drivers",
-          "p": "The primary driver across the board is robust dollar strength, which recently pinned the currency near a 19-month high following hawkish signals from Fed's Waller and the latest FOMC minutes. In the UK, the GBP/USD slide is largely dictated by this broader greenback strength rather than sterling weakness alone, even as UK CPI rises to 3.6% and outweighs domestic rate expectations."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "Technical levels highlight prevailing trends, with EUR/USD trading in a downtrend at 1.0968 with an RSI of 36.7, and USD/JPY pushing upward at 159.42 with an RSI of 62.4. Commitment of Traders data shows net positioning remains heavily short on major pairs like the Australian dollar, which records a net of -151,753 and an oversold RSI of 15.2, while the USD Index maintains a net long position of 13,813."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should closely monitor upcoming high-impact data releases, specifically Australia's Employment Change and Unemployment Rate scheduled for November 19, 2026. These figures could offer fresh volatility for the AUD/USD pair as it tests key technical boundaries."
         }
       ]
     }
