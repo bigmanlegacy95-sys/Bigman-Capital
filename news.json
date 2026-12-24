@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-24T01:09+00:00",
-  "summary": "Markets are primarily driven by a firmer U.S. dollar supported by hotter-than-expected inflation data and commentary from Federal Reserve officials warning about AI-driven inflation pressures. Meanwhile, geopolitical developments such as extended US-China trade truces and upcoming trade restrictions continue to provide background volatility. Traders are closely evaluating upcoming U.S. inflation figures and shifting central bank interest rate expectations.",
+  "updated": "2026-12-24T09:49+00:00",
+  "summary": "Global currency markets are currently being driven by a resilient U.S. dollar, which is holding near a 21-month high following hotter-than-expected inflation data and comments from Federal Reserve officials warning of AI-driven inflation pressures. Meanwhile, geopolitical developments such as extended U.S.-China trade truces and upcoming export controls continue to provide cross-currents for risk sentiment. Major currency pairs like the euro and British pound remain pressured as the greenback maintains its structural firmness.",
   "outlook": [
     {
       "pair": "EUR/USD",
-      "bias": "Neutral",
-      "reason": "While deeply oversold with potential for a rebound, the pair remains constrained by U.S. dollar strength."
+      "bias": "Bearish",
+      "reason": "The pair remains in a clear downtrend with an RSI near oversold levels as the dollar firms."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "The pound continues to slip amidst a firm dollar and softer UK economic growth revisions."
+      "reason": "Sterling slips as a strong U.S. dollar and downbeat domestic growth revisions weigh on the pair."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Firm U.S. rate expectations and an established uptrend support continued strength."
+      "reason": "The pair holds an established uptrend supported by persistent dollar strength and interest rate differentials."
     },
     {
       "pair": "XAU/USD",
-      "bias": "Bullish",
-      "reason": "Strong net-long COT positioning underpins gold despite broader dollar resilience."
+      "bias": "Neutral",
+      "reason": "Gold consolidates near strong net-long positioning as high inflation concerns balance against a robust dollar."
     }
   ],
   "watch": [
-    "U.S. Inflation Data Releases",
-    "BOJ Gov Ueda Speech",
-    "US-China Trade and Chip Restrictions Updates",
-    "Federal Reserve Interest Rate Outlook"
+    "Upcoming U.S. inflation and economic data releases",
+    "Federal Reserve commentary on interest rate outlooks and AI-driven inflation",
+    "U.S.-China trade developments and semiconductor export restriction updates",
+    "Broader shifts in global risk sentiment and commodity trends"
   ],
-  "fundamentals": "Macro drivers are dominated by persistent inflation concerns, with Federal Reserve officials highlighting that AI-driven demand could necessitate higher interest rates. The U.S. dollar remains well-supported near multi-month highs ahead of key inflation metrics. Meanwhile, international trade tensions persist as the US-China trade truce is extended alongside ongoing debates over semiconductor export controls.",
-  "technical_view": "EUR/USD and GBP/USD are both sitting in clear downtrends with RSI indicators near oversold territory around 29.6 and 27.5 respectively, suggesting potential consolidation or a relief bounce. Conversely, USD/JPY remains firmly in an uptrend with an RSI of 66.2, trading near key resistance levels.",
-  "cot_view": "Commitments of Traders data reflects a dominant net-long USD Index position at nearly 70%, reflecting broad institutional dollar backing. EUR and GBP maintain sizable net-short positions, whereas Gold preserves a strong net-long stance with over 81% of open interest on the long side.",
+  "fundamentals": "Macro drivers are heavily influenced by sticky U.S. inflation readings and Federal Reserve commentary suggesting that technology-driven demand may keep interest rates higher for longer. Central bankers have specifically pointed to artificial intelligence as an emerging source of economic demand and price pressure, bolstering the U.S. dollar's appeal. Additionally, geopolitical friction surrounding trade truces and chip restrictions between the U.S. and China continues to shape broader risk appetite across global markets.",
+  "technical_view": "EUR/USD and GBP/USD are trading within well-defined downtrends with low RSI metrics approaching oversold thresholds near key support levels. Conversely, USD/JPY exhibits strong upside momentum in an established uptrend, supported by elevated RSI readings close to resistance boundaries.",
+  "cot_view": "Commitments of Traders data reveals a heavily net-short institutional positioning in major currencies like the euro, British pound, and Canadian dollar, contrasted by strong net-long positions in the USD Index and Gold. This positioning underscores the prevailing macroeconomic preference for the U.S. dollar and safe-haven assets.",
   "market": {
     "strength": {
       "1": {
@@ -205,18 +205,14 @@
         "change": 1256,
         "pct_long": 81.5
       }
-    ],
-    "calendar": [
-      {
-        "date": "2026-12-24T01:05+00:00",
-        "country": "JPY",
-        "title": "BOJ Gov Ueda Speaks",
-        "forecast": "",
-        "previous": ""
-      }
     ]
   },
   "headlines": [
+    {
+      "source": "Investing.com",
+      "title": "Asian currencies mixed as yuan, ringgit gain; dollar holds near 21-month high",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658"
+    },
     {
       "source": "Investing.com",
       "title": "U.S. dollar firms after hotter-than-expected inflation data",
@@ -251,11 +247,6 @@
       "source": "Investing.com",
       "title": "Dollar flat near 21-month high a day ahead of key U.S. inflation data",
       "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Canadian dollar steadies after three-day rally as oil, U.S. rate outlook weigh",
-      "link": "https://www.investing.com/news/forex-news/canadian-dollar-steadies-after-threeday-rally-as-oil-us-rate-outlook-weigh-5100628"
     }
   ],
   "articles": [
