@@ -1,124 +1,124 @@
 {
-  "updated": "2026-12-24T09:49+00:00",
-  "summary": "Global currency markets are currently being driven by a resilient U.S. dollar, which is holding near a 21-month high following hotter-than-expected inflation data and comments from Federal Reserve officials warning of AI-driven inflation pressures. Meanwhile, geopolitical developments such as extended U.S.-China trade truces and upcoming export controls continue to provide cross-currents for risk sentiment. Major currency pairs like the euro and British pound remain pressured as the greenback maintains its structural firmness.",
+  "updated": "2026-12-24T18:17+00:00",
+  "summary": "Global markets are currently driven by a firm U.S. dollar, bolstered by sticky inflation data and elevated U.S. yields hovering above 5%. Federal Reserve officials, including New York Fed President Williams and Chicago Fed's Goolsbee, have highlighted ongoing inflation pressures linked to AI demand and energy costs, keeping higher interest rate expectations in focus. Meanwhile, a six-month trade truce extension between the U.S. and China has provided some relief, even as tensions persist over proposed chip export restrictions.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend with an RSI near oversold levels as the dollar firms."
+      "reason": "Weighed down by a persistently firm U.S. dollar and sticky inflation trends."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling slips as a strong U.S. dollar and downbeat domestic growth revisions weigh on the pair."
+      "reason": "The pound continues to slip against a dominant dollar ahead of U.S. data."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "The pair holds an established uptrend supported by persistent dollar strength and interest rate differentials."
+      "reason": "Supported by firm U.S. yields above 5% and persistent dollar strength."
     },
     {
       "pair": "XAU/USD",
-      "bias": "Neutral",
-      "reason": "Gold consolidates near strong net-long positioning as high inflation concerns balance against a robust dollar."
+      "bias": "Bullish",
+      "reason": "Maintains robust net long positioning despite strong dollar headwinds."
     }
   ],
   "watch": [
-    "Upcoming U.S. inflation and economic data releases",
-    "Federal Reserve commentary on interest rate outlooks and AI-driven inflation",
-    "U.S.-China trade developments and semiconductor export restriction updates",
-    "Broader shifts in global risk sentiment and commodity trends"
+    "U.S. inflation data releases",
+    "Federal Reserve interest rate signals and commentary",
+    "U.S.-China trade and chip restriction developments",
+    "Global bond yield movements"
   ],
-  "fundamentals": "Macro drivers are heavily influenced by sticky U.S. inflation readings and Federal Reserve commentary suggesting that technology-driven demand may keep interest rates higher for longer. Central bankers have specifically pointed to artificial intelligence as an emerging source of economic demand and price pressure, bolstering the U.S. dollar's appeal. Additionally, geopolitical friction surrounding trade truces and chip restrictions between the U.S. and China continues to shape broader risk appetite across global markets.",
-  "technical_view": "EUR/USD and GBP/USD are trading within well-defined downtrends with low RSI metrics approaching oversold thresholds near key support levels. Conversely, USD/JPY exhibits strong upside momentum in an established uptrend, supported by elevated RSI readings close to resistance boundaries.",
-  "cot_view": "Commitments of Traders data reveals a heavily net-short institutional positioning in major currencies like the euro, British pound, and Canadian dollar, contrasted by strong net-long positions in the USD Index and Gold. This positioning underscores the prevailing macroeconomic preference for the U.S. dollar and safe-haven assets.",
+  "fundamentals": "Macro drivers are heavily influenced by resilient U.S. economic data and sticky inflation fears that keep U.S. yields elevated above the 5% threshold. Central bankers are increasingly focused on structural price pressures, such as energy costs and AI-driven economic demand, which complicate the monetary policy outlook. Geopolitical trade updates, notably the six-month extension of the U.S.-China trade truce alongside lingering friction over semiconductor controls, continue to shape broader market sentiment.",
+  "technical_view": "EUR/USD and GBP/USD remain entrenched in daily downtrends with weak RSI readings near oversold territory, while USD/JPY holds an upward bias approaching key resistance near 162.04.",
+  "cot_view": "Commitments of Traders data shows heavily net-short positioning in major currencies like EUR, GBP, and CAD against a strongly net-long U.S. Dollar Index. Gold maintains a substantial net-long position of nearly 170,000 contracts, reflecting sustained investor interest.",
   "market": {
     "strength": {
       "1": {
-        "EUR": -0.02,
-        "GBP": -0.09,
-        "AUD": 0.11,
-        "NZD": -0.02,
-        "JPY": 0.04,
-        "CAD": -0.09,
-        "CHF": -0.04,
-        "USD": 0.09
+        "EUR": 0.04,
+        "GBP": -0.02,
+        "AUD": 0.19,
+        "NZD": 0.11,
+        "JPY": -0.24,
+        "CAD": -0.0,
+        "CHF": 0.04,
+        "USD": -0.12
       },
       "5": {
-        "EUR": -0.64,
-        "GBP": -0.38,
-        "AUD": 1.1,
-        "NZD": 0.31,
-        "JPY": -0.24,
-        "CAD": 0.04,
-        "CHF": 0.19,
-        "USD": -0.39
+        "EUR": -0.46,
+        "GBP": -0.3,
+        "AUD": 0.88,
+        "NZD": 0.63,
+        "JPY": -0.78,
+        "CAD": 0.21,
+        "CHF": 0.12,
+        "USD": -0.31
       },
       "20": {
-        "EUR": -0.64,
-        "GBP": -0.57,
-        "AUD": 0.59,
-        "NZD": 0.23,
-        "JPY": 0.2,
-        "CAD": 0.85,
-        "CHF": -2.37,
-        "USD": 1.71
+        "EUR": -0.72,
+        "GBP": -0.67,
+        "AUD": 0.05,
+        "NZD": 0.15,
+        "JPY": 0.17,
+        "CAD": 0.9,
+        "CHF": -1.73,
+        "USD": 1.84
       }
     },
     "technical": [
       {
         "pair": "EUR/USD",
-        "price": 1.06781,
+        "price": 1.0695,
         "trend": "Downtrend",
-        "rsi": 29.6,
+        "rsi": 35.1,
         "support": 1.06781,
-        "resistance": 1.0975
+        "resistance": 1.0957
       },
       {
         "pair": "GBP/USD",
-        "price": 1.27621,
+        "price": 1.2775,
         "trend": "Downtrend",
-        "rsi": 27.5,
+        "rsi": 31.5,
         "support": 1.27603,
         "resistance": 1.31215
       },
       {
         "pair": "USD/JPY",
-        "price": 161.76,
+        "price": 161.95,
         "trend": "Uptrend",
-        "rsi": 66.2,
-        "support": 159.26,
+        "rsi": 61.7,
+        "support": 159.54,
         "resistance": 162.04
       },
       {
         "pair": "AUD/USD",
-        "price": 0.64965,
+        "price": 0.65168,
         "trend": "Downtrend",
-        "rsi": 34.4,
+        "rsi": 42.8,
         "support": 0.64008,
         "resistance": 0.66684
       },
       {
         "pair": "USD/CAD",
-        "price": 1.4381,
+        "price": 1.4364,
         "trend": "Uptrend",
-        "rsi": 63.4,
+        "rsi": 60.3,
         "support": 1.4217,
         "resistance": 1.4444
       },
       {
         "pair": "USD/CHF",
-        "price": 0.86617,
+        "price": 0.8648,
         "trend": "Uptrend",
-        "rsi": 75.7,
-        "support": 0.83399,
+        "rsi": 68.0,
+        "support": 0.83572,
         "resistance": 0.87126
       },
       {
         "pair": "NZD/USD",
-        "price": 0.5374,
+        "price": 0.53865,
         "trend": "Downtrend",
-        "rsi": 44.0,
+        "rsi": 54.0,
         "support": 0.53365,
         "resistance": 0.54813
       }
@@ -210,7 +210,22 @@
   "headlines": [
     {
       "source": "Investing.com",
-      "title": "Asian currencies mixed as yuan, ringgit gain; dollar holds near 21-month high",
+      "title": "Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve",
+      "link": "https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966"
+    },
+    {
+      "source": "Investing.com",
+      "title": "RBI sells net $23.8B in forex market in October",
+      "link": "https://www.investing.com/news/forex-news/rbi-sells-net-238b-in-forex-market-in-october-93CH-5103862"
+    },
+    {
+      "source": "Investing.com",
+      "title": "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears",
+      "link": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
       "link": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658"
     },
     {
@@ -232,21 +247,6 @@
       "source": "Investing.com",
       "title": "Sterling today: Pound slips as dollar firms before U.S. inflation data",
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data-5102060"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Australia’s Perpetual faces KKR court action over scrapped A$2.18 billion deal",
-      "link": "https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Bitcoin rises 6% to $47,580",
-      "link": "https://www.investing.com/news/forex-news/bitcoin-rises-6-to-47580-5101284"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Dollar flat near 21-month high a day ahead of key U.S. inflation data",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481"
     }
   ],
   "articles": [
