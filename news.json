@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-25T01:03+00:00",
-  "summary": "Global currency markets are currently being driven by a firm U.S. dollar, supported by sticky inflation fears and elevated Treasury yields hovering above 5%. Federal Reserve officials, including New York Fed President Williams and Chicago Fed's Goolsbee, have highlighted AI-driven economic demand as a potential inflationary pressure requiring higher interest rates. Meanwhile, a six-month trade truce extension between the U.S. and China has helped stabilize the Chinese yuan and provided some broader relief to risk sentiment.",
+  "updated": "2026-12-25T18:18+00:00",
+  "summary": "Global markets are currently responding to a combination of sticky U.S. inflation data, renewed trade tensions driven by proposed U.S. chip restrictions on China, and shifting monetary policy expectations. The U.S. dollar has firmed as U.S. yields hover near two-week highs, though a temporary extension of the U.S.-China trade truce has offered some localized relief. Meanwhile, central bank officials are increasingly warning about potential inflation pressures stemming from emerging technological demands, keeping traders cautious.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend with RSI at 35.1, pressured by a firm U.S. dollar and sticky inflation fears."
+      "reason": "Weighed down by a firming U.S. dollar and sticky domestic inflation concerns."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Pound slips toward support near 1.2760 amid a stronger dollar and bearish technical momentum with an RSI of 31.5."
+      "reason": "Sterling continues to slip as the U.S. dollar gains ground ahead of inflation data."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "The pair maintains a strong uptrend testing resistance near 162.04, supported by elevated U.S. yields."
+      "reason": "Driven higher by elevated U.S. yields and persistent interest rate divergence pressures."
     },
     {
       "pair": "XAU/USD",
-      "bias": "Bullish",
-      "reason": "Gold holds strong net long positioning despite a firm dollar, supported by ongoing macro and geopolitical uncertainties."
+      "bias": "Neutral",
+      "reason": "Supported by strong net long positioning but constrained by high yields and a firm greenback."
     }
   ],
   "watch": [
-    "U.S. inflation data releases",
-    "Federal Reserve interest rate signals and commentary",
-    "U.S.-China trade developments and chip restrictions",
-    "U.S. Treasury yield movements"
+    "U.S. inflation data releases and revisions",
+    "U.S. Treasury yield movements around the 5% threshold",
+    "Developments regarding U.S. chip restrictions and U.S.-China trade relations",
+    "Federal Reserve commentary on interest rate paths and the dot plot"
   ],
-  "fundamentals": "Macroeconomic drivers are heavily influenced by sticky U.S. inflation data and elevated Treasury yields staying above 5%. Federal Reserve comments warn that AI-driven economic activity could fuel further price pressures, prompting expectations of higher-for-longer interest rates. At the same time, geopolitical and trade developments, such as the U.S.-China trade truce extension and ongoing chip restriction debates, continue to sway global risk appetite and support the greenback.",
-  "technical_view": "EUR/USD and GBP/USD remain under downward pressure with weak RSI readings near oversold levels, while USD/JPY continues to trade firmly in an uptrend near multi-week highs. Support and resistance levels are holding as expected within established medium-term trends.",
-  "cot_view": "Commitments of Traders data shows the USD Index maintaining a strong net long bias at over 69%. EUR and GBP continue to hold notable net short positions, aligning with their prevailing technical downtrends, while Gold retains a dominant net long positioning.",
+  "fundamentals": "Macro drivers are dominated by persistent inflation risks in the United States, with Federal Reserve officials like New York Fed President Williams noting that new structural demands—such as AI expansion—may require higher interest rates for longer. Consequently, U.S. yields remain elevated above 5%, bolstering the U.S. dollar across the board. On the geopolitical front, trade friction remains a background risk as discussions around U.S. chip controls continue, despite a six-month extension of the U.S.-China trade truce.",
+  "technical_view": "EUR/USD and GBP/USD remain entrenched in clear downtrends with RSI indicators hovering near oversold territory around 35.1 and 31.5 respectively, approaching immediate support levels. Conversely, USD/JPY maintains a firm uptrend trading near its recent resistance boundary with an RSI of 61.7, reflecting ongoing momentum for the greenback.",
+  "cot_view": "Commitments of Traders data shows the U.S. Dollar Index maintaining a strong net long position at roughly 18,371 contracts, supported by leveraged sentiment. EUR and GBP remain heavily net short at -83,079 and -20,938 contracts respectively, aligning with their prevailing bearish price trends. Meanwhile, Gold retains a massive net long position of 169,813 contracts, highlighting underlying structural demand despite near-term currency headwinds.",
   "market": {
     "strength": {
       "1": {
@@ -210,6 +210,11 @@
   "headlines": [
     {
       "source": "Investing.com",
+      "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+      "link": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072"
+    },
+    {
+      "source": "Investing.com",
       "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
       "link": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658"
     },
@@ -242,11 +247,6 @@
       "source": "Investing.com",
       "title": "How Citi sees the U.S. dollar trading next",
       "link": "https://www.investing.com/news/forex-news/how-citi-sees-the-us-dollar-trading-next-5102550"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Sterling today: Pound slips as dollar firms before U.S. inflation data",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data-5102060"
     }
   ],
   "articles": [
