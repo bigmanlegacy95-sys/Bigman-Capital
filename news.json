@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-26T09:25+00:00",
-  "summary": "Markets are reacting to hotter-than-expected US inflation data, sticky yield conditions, and an extended six-month US-China trade truce alongside ongoing debates over semiconductor restrictions. The US dollar has found firm footing as officials warn that AI-driven economic demand may require higher interest rates. Meanwhile, currency pairs navigate these shifting macroeconomic dynamics against a backdrop of subdued year-end liquidity.",
+  "updated": "2026-12-26T17:17+00:00",
+  "summary": "Global markets are reacting to sticky U.S. inflation data, rising Treasury yields, and escalating trade tensions as the U.S. and China extend their trade truce while debating stricter chip controls. Federal Reserve officials are highlighting how AI-driven demand and economic growth are contributing to persistent price pressures. Meanwhile, regional currency dynamics remain mixed against a generally firm U.S. dollar as the year winds down.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend under 1.0700 weighed down by a firm US dollar and sticky yields."
+      "reason": "The pair remains in a downward trend near support with a weak RSI as the dollar firms on sticky U.S. inflation."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling continues to slip as the dollar strengthens ahead of key US economic data releases."
+      "reason": "Sterling slips alongside a firming greenback and negative momentum indicators pointing to continued downside pressure."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "The pair holds a strong uptrend near resistance levels, supported by elevated US yields and robust dollar sentiment."
+      "reason": "Uptrend momentum remains solid with yields staying elevated, though price is pressing up near major resistance."
     },
     {
       "pair": "XAU/USD",
-      "bias": "Bullish",
-      "reason": "Gold maintains a heavily net-long institutional positioning despite broader macroeconomic pressures."
+      "bias": "Neutral",
+      "reason": "Gold holds strong net long positioning from COT data, but faces headwinds from sticky inflation and firming U.S. yields."
     }
   ],
   "watch": [
-    "US inflation and yield developments",
-    "US-China trade truce and chip restriction updates",
-    "Federal Reserve interest rate signaling debates",
-    "Year-end market liquidity and holiday trading conditions"
+    "U.S. inflation releases and yield movements",
+    "U.S.-China trade and chip restriction developments",
+    "Federal Reserve commentary on interest rates and AI-driven inflation",
+    "End-of-year holiday liquidity and positioning shifts"
   ],
-  "fundamentals": "Macro drivers are heavily influenced by sticky US inflation data, elevated yields hovering above 5%, and Federal Reserve officials warning that AI-driven economic expansion could necessitate higher interest rates. Geopolitical tensions persist as the US and China extend a trade truce by six months while navigating contentious semiconductor restrictions. These factors collectively bolster the US dollar while keeping pressure on rival fiat currencies.",
-  "technical_view": "EUR/USD and GBP/USD are both trading in clear downtrends with RSI readings near oversold territory at 35.1 and 31.5 respectively, sitting close to immediate support levels. Conversely, USD/JPY maintains a firm uptrend pressing against resistance near 162.04 with an RSI of 61.7.",
-  "cot_view": "Commitments of Traders data shows continued net-short positioning for EUR (-83,079 contracts) and GBP (-20,938 contracts), reflecting ongoing institutional bearish bias. Meanwhile, Gold maintains a massive net-long position of 169,813 contracts, highlighting strong underlying demand despite dollar strength.",
+  "fundamentals": "Macro drivers are heavily influenced by sticky U.S. inflation, which is keeping Treasury yields above 5% and supporting a resilient dollar. Central bankers are increasingly focused on how structural factors, including energy, tariffs, and AI-induced economic demand, are keeping price pressures alive. Geopolitical friction over U.S. chip restrictions against China continues to threaten global trade stability, even as the temporary trade truce is extended. Consequently, currency markets are navigating a landscape defined by elevated interest rate expectations and cautious consumer behavior.",
+  "technical_view": "EUR/USD and GBP/USD are both trading within established downtrends with RSI readings approaching oversold levels near 35.1 and 31.5 respectively, suggesting potential consolidation near support. Conversely, USD/JPY sits firmly in an uptrend with an RSI of 61.7, testing immediate resistance near 162.04.",
+  "cot_view": "Commitments of Traders data shows EUR and GBP maintaining sizeable net short positions, reflecting ongoing bearish sentiment against the European currencies. Meanwhile, Gold retains a dominant net long position of 169,813 contracts, highlighting persistent underlying investor demand despite recent macroeconomic headwinds.",
   "market": {
     "strength": {
       "1": {
