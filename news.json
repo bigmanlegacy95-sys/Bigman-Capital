@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-25T18:18+00:00",
-  "summary": "Global markets are currently responding to a combination of sticky U.S. inflation data, renewed trade tensions driven by proposed U.S. chip restrictions on China, and shifting monetary policy expectations. The U.S. dollar has firmed as U.S. yields hover near two-week highs, though a temporary extension of the U.S.-China trade truce has offered some localized relief. Meanwhile, central bank officials are increasingly warning about potential inflation pressures stemming from emerging technological demands, keeping traders cautious.",
+  "updated": "2026-12-26T00:53+00:00",
+  "summary": "Global markets are currently navigating persistent inflation fears and ongoing geopolitical tensions surrounding U.S. chip restrictions on China, despite a recent six-month extension of their trade truce. Federal Reserve officials, including New York Fed President Williams, have highlighted that AI-driven economic demand may necessitate higher interest rates, keeping U.S. yields elevated. Meanwhile, the U.S. dollar has firmed following hotter-than-expected inflation data, putting pressure on major currencies and commodities.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "Weighed down by a firming U.S. dollar and sticky domestic inflation concerns."
+      "reason": "The pair remains in a clear downtrend under firm dollar pressure and sticky U.S. inflation."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling continues to slip as the U.S. dollar gains ground ahead of inflation data."
+      "reason": "Sterling continues to slip as a strong U.S. dollar and local downside momentum weigh heavily."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Driven higher by elevated U.S. yields and persistent interest rate divergence pressures."
+      "reason": "Uptrend momentum stays intact as elevated U.S. yields support the pair near resistance levels."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Supported by strong net long positioning but constrained by high yields and a firm greenback."
+      "reason": "Gold faces crosscurrents from sticky U.S. yields and a firm dollar despite strong structural net long positioning."
     }
   ],
   "watch": [
-    "U.S. inflation data releases and revisions",
-    "U.S. Treasury yield movements around the 5% threshold",
-    "Developments regarding U.S. chip restrictions and U.S.-China trade relations",
-    "Federal Reserve commentary on interest rate paths and the dot plot"
+    "U.S. inflation data releases",
+    "Federal Reserve interest rate commentary",
+    "US-China trade and chip restriction developments",
+    "Global bond yield movements"
   ],
-  "fundamentals": "Macro drivers are dominated by persistent inflation risks in the United States, with Federal Reserve officials like New York Fed President Williams noting that new structural demands—such as AI expansion—may require higher interest rates for longer. Consequently, U.S. yields remain elevated above 5%, bolstering the U.S. dollar across the board. On the geopolitical front, trade friction remains a background risk as discussions around U.S. chip controls continue, despite a six-month extension of the U.S.-China trade truce.",
-  "technical_view": "EUR/USD and GBP/USD remain entrenched in clear downtrends with RSI indicators hovering near oversold territory around 35.1 and 31.5 respectively, approaching immediate support levels. Conversely, USD/JPY maintains a firm uptrend trading near its recent resistance boundary with an RSI of 61.7, reflecting ongoing momentum for the greenback.",
-  "cot_view": "Commitments of Traders data shows the U.S. Dollar Index maintaining a strong net long position at roughly 18,371 contracts, supported by leveraged sentiment. EUR and GBP remain heavily net short at -83,079 and -20,938 contracts respectively, aligning with their prevailing bearish price trends. Meanwhile, Gold retains a massive net long position of 169,813 contracts, highlighting underlying structural demand despite near-term currency headwinds.",
+  "fundamentals": "Macro drivers are heavily anchored around sticky U.S. inflation prints and elevated Treasury yields hovering above 5%. Federal Reserve policymakers are increasingly vocal about structural price pressures, suggesting that AI-related demand could keep interest rates higher for longer. Geopolitical friction remains high as trade tensions persist between the U.S. and China over semiconductor export controls, despite a temporary six-month truce extension.",
+  "technical_view": "EUR/USD and GBP/USD are both trading in clear downtrends with RSI indicators nearing oversold levels at 35.1 and 31.5 respectively, approaching immediate support. Conversely, USD/JPY sits firmly in an uptrend with an RSI of 61.7, pressing close to key resistance near 162.04.",
+  "cot_view": "Commitments of Traders data shows heavily net-short positioning in major fiat currencies like the Euro and British Pound, reflecting persistent bearish sentiment against the greenback. Meanwhile, Gold maintains a dominant net-long position of 169,813 contracts, highlighting strong underlying investor conviction despite recent macroeconomic pressures.",
   "market": {
     "strength": {
       "1": {
@@ -250,6 +250,29 @@
     }
   ],
   "articles": [
+    {
+      "date": "2026-12-26",
+      "title": "Dollar Supported by Sticky Inflation and High Yields Amid Trade Friction",
+      "intro": "The US dollar maintains a firm footing as persistent inflation concerns keep US Treasury yields elevated above 5%. Although a six-month extension to the US-China trade truce has offered temporary relief, simmering tensions over technology restrictions continue to shape broader market sentiment.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "Market sentiment remains cautious as traders navigate cross-currents between geopolitical friction and sticky price pressures. While the agreement to extend the trade truce between the United States and China by six months provided a brief lift to the yuan, fresh warnings from Beijing regarding US chip restrictions have reignited trade war concerns. Concurrently, growth worries and a resilient greenback are keeping commodity-linked currencies subdued, with the Canadian dollar holding steady on Christmas Eve amid localized cash demand spikes following cyber-attack warnings."
+        },
+        {
+          "h": "Key drivers",
+          "p": "The primary catalyst across global foreign exchange remains hotter-than-expected US inflation data, which pushed US yields above 5% to two-week highs. These persistent price dynamics continue to firm the greenback against major peers, pressuring sterling lower and leaving Latin American currencies mixed. Meanwhile, central bank intervention was highlighted by reports showing the Reserve Bank of India sold a net $23.8 billion in the forex market in October to navigate external volatility."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "Technical momentum continues to favor the greenback. USD/JPY trades in a sustained uptrend at 161.95, just beneath key resistance at 162.04 with an RSI of 61.7, while USD/CAD pushes higher at 1.4364 toward resistance at 1.4444. Conversely, EUR/USD and GBP/USD remain in defined downtrends at 1.0695 and 1.2775, sitting directly above support levels at 1.06781 and 1.27603 respectively. Positioning data reinforces this narrative, with the US Dollar Index showing net long positioning of 18,371 contracts (69.6% long), while speculative positioning remains heavily net short in the euro (-83,079 contracts) and the Canadian dollar (-138,684 contracts)."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Traders will closely monitor whether US yields remain anchored above the 5% threshold, as sustained levels could dictate whether EUR/USD breaks support at 1.06781 or USD/JPY breaches 162.04 resistance. Market participants will also track commentary regarding US chip law enforcement and observe how institutional desks, such as Citi, anticipate the dollar trading next under prolonged inflation pressures."
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "title": "Daily Forex Market Brief: Dollar Firms on Inflation as Trade Truce Lifts Yuan",
@@ -914,29 +937,6 @@
         {
           "h": "What to watch next",
           "p": "Traders should closely monitor upcoming top-tier data releases for potential volatility catalysts. On November 25, Australia releases crucial monthly and yearly CPI figures alongside Trimmed Mean data, followed later in the day by U.S. Prelim GDP q/q forecasted at 3.5% and the Core PCE Price Index m/m expected at 0.3%."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Global Markets Shaken by Tech Rout as Dollar Surges to Fresh Highs",
-      "intro": "Global bond and Treasury yields plunged today as traders fled a sharp technology stock sell-off. Meanwhile, safe-haven demand pushed the dollar index to a 52-week high, setting it up for a fourth consecutive weekly win.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Risk sentiment turned defensive across global financial markets following an Anthropic share slide and broader tech stock sell-off. Treasury yields and global bond yields plunged as traders sought safety. At the same time, Bitcoin managed to rise over 2% to reclaim the $60,000 level after dropping to a two-year low. Safe-haven inflows heavily favoured the greenback, leaving equities under pressure and driving strong demand for defensive assets."
-        },
-        {
-          "h": "Key drivers",
-          "p": "The dollar is sitting at an over 19-month high, driven by surging Federal Reserve rate hike expectations and heavy haven demand. UBS flagged further euro downside as dollar strength keeps EUR/USD under pressure, despite sterling edging up on a UK retail sales beat aided by a 'Be Ready' campaign. Meanwhile, the yen jumped on a safe-haven bid and hot inflation data, while the offshore yuan dip was assessed as a routine liquidity blip rather than a broader trend shift."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "The US Dollar Index sits at a 52-week high with net long positioning at 13,345 contracts (61.1% long). EUR/USD trades in a downtrend at 1.099 with an RSI of 29.4, approaching support at 1.0968 against resistance at 1.1267, while net shorts stand at -142,710. USD/JPY holds an uptrend at 158.64 with an RSI of 56.3, supported at 157.25 and capped at 160.0, backed by a strong net long JPY positioning of 116,317 contracts. GBP/USD moves sideways at 1.31247 with an oversold RSI of 23.1."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should monitor how equity markets digest the ongoing tech sector volatility and whether Treasury yields stabilize after today's sharp plunge. Keep an eye on incoming inflation releases and central bank commentary for clues on upcoming policy shifts. Additionally, watch key technical support and resistance levels across major pairs like EUR/USD and USD/JPY for potential breakout or reversal signals."
         }
       ]
     }
