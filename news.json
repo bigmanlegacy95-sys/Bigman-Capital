@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-26T00:53+00:00",
-  "summary": "Global markets are currently navigating persistent inflation fears and ongoing geopolitical tensions surrounding U.S. chip restrictions on China, despite a recent six-month extension of their trade truce. Federal Reserve officials, including New York Fed President Williams, have highlighted that AI-driven economic demand may necessitate higher interest rates, keeping U.S. yields elevated. Meanwhile, the U.S. dollar has firmed following hotter-than-expected inflation data, putting pressure on major currencies and commodities.",
+  "updated": "2026-12-26T09:25+00:00",
+  "summary": "Markets are reacting to hotter-than-expected US inflation data, sticky yield conditions, and an extended six-month US-China trade truce alongside ongoing debates over semiconductor restrictions. The US dollar has found firm footing as officials warn that AI-driven economic demand may require higher interest rates. Meanwhile, currency pairs navigate these shifting macroeconomic dynamics against a backdrop of subdued year-end liquidity.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend under firm dollar pressure and sticky U.S. inflation."
+      "reason": "The pair remains in a clear downtrend under 1.0700 weighed down by a firm US dollar and sticky yields."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling continues to slip as a strong U.S. dollar and local downside momentum weigh heavily."
+      "reason": "Sterling continues to slip as the dollar strengthens ahead of key US economic data releases."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Uptrend momentum stays intact as elevated U.S. yields support the pair near resistance levels."
+      "reason": "The pair holds a strong uptrend near resistance levels, supported by elevated US yields and robust dollar sentiment."
     },
     {
       "pair": "XAU/USD",
-      "bias": "Neutral",
-      "reason": "Gold faces crosscurrents from sticky U.S. yields and a firm dollar despite strong structural net long positioning."
+      "bias": "Bullish",
+      "reason": "Gold maintains a heavily net-long institutional positioning despite broader macroeconomic pressures."
     }
   ],
   "watch": [
-    "U.S. inflation data releases",
-    "Federal Reserve interest rate commentary",
-    "US-China trade and chip restriction developments",
-    "Global bond yield movements"
+    "US inflation and yield developments",
+    "US-China trade truce and chip restriction updates",
+    "Federal Reserve interest rate signaling debates",
+    "Year-end market liquidity and holiday trading conditions"
   ],
-  "fundamentals": "Macro drivers are heavily anchored around sticky U.S. inflation prints and elevated Treasury yields hovering above 5%. Federal Reserve policymakers are increasingly vocal about structural price pressures, suggesting that AI-related demand could keep interest rates higher for longer. Geopolitical friction remains high as trade tensions persist between the U.S. and China over semiconductor export controls, despite a temporary six-month truce extension.",
-  "technical_view": "EUR/USD and GBP/USD are both trading in clear downtrends with RSI indicators nearing oversold levels at 35.1 and 31.5 respectively, approaching immediate support. Conversely, USD/JPY sits firmly in an uptrend with an RSI of 61.7, pressing close to key resistance near 162.04.",
-  "cot_view": "Commitments of Traders data shows heavily net-short positioning in major fiat currencies like the Euro and British Pound, reflecting persistent bearish sentiment against the greenback. Meanwhile, Gold maintains a dominant net-long position of 169,813 contracts, highlighting strong underlying investor conviction despite recent macroeconomic pressures.",
+  "fundamentals": "Macro drivers are heavily influenced by sticky US inflation data, elevated yields hovering above 5%, and Federal Reserve officials warning that AI-driven economic expansion could necessitate higher interest rates. Geopolitical tensions persist as the US and China extend a trade truce by six months while navigating contentious semiconductor restrictions. These factors collectively bolster the US dollar while keeping pressure on rival fiat currencies.",
+  "technical_view": "EUR/USD and GBP/USD are both trading in clear downtrends with RSI readings near oversold territory at 35.1 and 31.5 respectively, sitting close to immediate support levels. Conversely, USD/JPY maintains a firm uptrend pressing against resistance near 162.04 with an RSI of 61.7.",
+  "cot_view": "Commitments of Traders data shows continued net-short positioning for EUR (-83,079 contracts) and GBP (-20,938 contracts), reflecting ongoing institutional bearish bias. Meanwhile, Gold maintains a massive net-long position of 169,813 contracts, highlighting strong underlying demand despite dollar strength.",
   "market": {
     "strength": {
       "1": {
@@ -210,6 +210,11 @@
   "headlines": [
     {
       "source": "Investing.com",
+      "title": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
+      "link": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134"
+    },
+    {
+      "source": "Investing.com",
       "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
       "link": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072"
     },
@@ -242,11 +247,6 @@
       "source": "Investing.com",
       "title": "Latin American currencies mixed as inflation pressures persist",
       "link": "https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601"
-    },
-    {
-      "source": "Investing.com",
-      "title": "How Citi sees the U.S. dollar trading next",
-      "link": "https://www.investing.com/news/forex-news/how-citi-sees-the-us-dollar-trading-next-5102550"
     }
   ],
   "articles": [
