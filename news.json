@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-28T00:34+00:00",
-  "summary": "Global foreign exchange markets are primarily driven by shifting U.S. monetary policy expectations, sticky inflation, and ongoing geopolitical tensions regarding U.S.-China chip export restrictions. Federal Reserve officials, including New York Fed President Williams, have highlighted that AI-driven economic demand may necessitate higher interest rates, keeping U.S. yields elevated. Meanwhile, the U.S. and China have agreed to extend their trade truce by six months, temporarily easing some trade war fears and providing modest relief to currencies like the Chinese yuan.",
+  "updated": "2026-12-28T10:50+00:00",
+  "summary": "Global foreign exchange markets are currently being driven by sticky U.S. inflation data, shifting interest rate expectations, and commentary surrounding artificial intelligence-driven demand. The U.S. dollar is firming as yields hover above 5%, while the Japanese yen approaches a five-month low following Bank of Japan policy signals regarding inflation risks. Meanwhile, geopolitical concerns and trade war fears sparked by U.S. chip restrictions are adding further volatility to cross-border flows.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "Persistent U.S. inflation and firming dollar pressure the pair within an established downtrend."
+      "reason": "The pair remains in a clear downtrend with RSI indicating weak momentum near oversold levels."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling slips as the U.S. dollar firms and domestic UK retail data points to cautious consumer spending."
+      "reason": "Price action stays constrained in a downtrend backed by persistent greenback strength and subdued technical indicators."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Elevated U.S. yields and strong technical momentum keep the pair pointed toward recent resistance."
+      "reason": "A strong uptrend and firm U.S. yields continue to propel the pair toward multi-month highs despite intervention warnings."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Strong net-long positioning balances against the headwinds of sticky inflation and high U.S. yields."
+      "reason": "Strong net long positioning persists, but high U.S. yields and a firm dollar create near-term headwinds."
     }
   ],
   "watch": [
     "FOMC Meeting Minutes",
-    "U.S. Inflation Data Releases",
-    "U.S.-China Trade and Chip Export Developments",
-    "Global Central Bank Commentary"
+    "U.S. Inflation and Yield Updates",
+    "Bank of Japan Currency Warnings",
+    "U.S.-China Trade and Chip Restriction Developments"
   ],
-  "fundamentals": "Macroeconomic sentiment is currently dominated by concerns over sticky U.S. inflation and the potential for higher interest rates driven by unusual demand dynamics, such as artificial intelligence investments. U.S. Treasury yields remain elevated above 5%, reinforcing the strength of the U.S. dollar across multiple currency pairs. Geopolitical friction surrounding technology exports and trade relations between the U.S. and China continues to inject bouts of volatility into broader risk sentiment.",
-  "technical_view": "EUR/USD and GBP/USD remain entrenched in daily downtrends with RSI indicators showing weak momentum near 35.1 and 31.5 respectively, approaching key support levels. Conversely, USD/JPY trades firmly in an uptrend with an RSI of 61.7, pressing close to resistance around the 162.04 handle.",
-  "cot_view": "Commitments of Traders data shows the U.S. Dollar Index maintaining a strong net-long position at roughly 18,371 contracts with nearly 70% long bias. Meanwhile, Gold retains a heavily skewed net-long position of 169,813 contracts, while major fiat currencies like the Euro and British Pound remain structurally net-short.",
+  "fundamentals": "Sticky U.S. inflation pressures and robust economic demand—partly attributed to AI-related capital expenditures—are keeping U.S. yields elevated above 5%, providing a solid foundation for the U.S. dollar. Federal Reserve officials, including New York Fed President Williams and Chicago Fed's Goolsbee, have highlighted that technology-driven demand could necessitate higher-for-longer interest rates. Conversely, the Bank of Japan continues to grapple with currency-imported inflation risks, while broader trade concerns involving chip restrictions and tariffs weigh on secondary global currencies.",
+  "technical_view": "EUR/USD and GBP/USD are both trading firmly within established downtrends, with RSI readings hovering near 35 and 31 respectively, signaling lingering downside pressure without immediate reversal confirmation. Conversely, USD/JPY maintains a solid uptrend with an RSI of 61.7, pressing against immediate resistance near 162.04 as bulls retain control.",
+  "cot_view": "Commitments of Traders data shows EUR and GBP holding significant net short positions of approximately -83k and -20k contracts, reflecting persistent institutional skepticism toward European currencies. Meanwhile, Gold maintains a dominant net long position of nearly 170k contracts, underscoring strong structural institutional support despite broader U.S. dollar strength.",
   "market": {
     "strength": {
       "1": {
@@ -219,6 +219,16 @@
   "headlines": [
     {
       "source": "Investing.com",
+      "title": "Asia FX: Yen approaches five-month low as BOJ flags inflation risks from currency",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Yen briefly hits 5-month low after BOJ policy signals",
+      "link": "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233"
+    },
+    {
+      "source": "Investing.com",
       "title": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
       "link": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134"
     },
@@ -246,16 +256,6 @@
       "source": "Investing.com",
       "title": "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears",
       "link": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
-    },
-    {
-      "source": "Investing.com",
-      "title": "U.S. dollar firms after hotter-than-expected inflation data",
-      "link": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Latin American currencies mixed as inflation pressures persist",
-      "link": "https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601"
     }
   ],
   "articles": [
