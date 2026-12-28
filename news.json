@@ -1,126 +1,126 @@
 {
-  "updated": "2026-12-28T10:50+00:00",
-  "summary": "Global foreign exchange markets are currently being driven by sticky U.S. inflation data, shifting interest rate expectations, and commentary surrounding artificial intelligence-driven demand. The U.S. dollar is firming as yields hover above 5%, while the Japanese yen approaches a five-month low following Bank of Japan policy signals regarding inflation risks. Meanwhile, geopolitical concerns and trade war fears sparked by U.S. chip restrictions are adding further volatility to cross-border flows.",
+  "updated": "2026-12-28T21:58+00:00",
+  "summary": "The US dollar has strengthened across major pairs, supported by hotter-than-expected inflation data and benchmark Treasury yields holding above 5%. Geopolitical tensions and renewed US chip restrictions have dampened global risk appetite, weighing on trade-sensitive and European currencies. Simultaneously, dovish Bank of Japan policy signals have pushed the yen toward multi-month lows against a resilient greenback.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend with RSI indicating weak momentum near oversold levels."
+      "reason": "Persistent dollar strength driven by sticky US inflation and risk aversion continues to pressure the euro."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Price action stays constrained in a downtrend backed by persistent greenback strength and subdued technical indicators."
+      "reason": "Weak domestic holiday retail footfall and mounting net-short institutional positioning weigh on sterling."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "A strong uptrend and firm U.S. yields continue to propel the pair toward multi-month highs despite intervention warnings."
+      "reason": "Dovish Bank of Japan policy signals and elevated US Treasury yields keep momentum tilted toward dollar gains."
     },
     {
-      "pair": "XAU/USD",
-      "bias": "Neutral",
-      "reason": "Strong net long positioning persists, but high U.S. yields and a firm dollar create near-term headwinds."
+      "pair": "XAU/USD (Gold)",
+      "bias": "Bullish",
+      "reason": "Heightened geopolitical friction and heavily net-long speculative positioning offer underlying support despite elevated bond yields."
     }
   ],
   "watch": [
     "FOMC Meeting Minutes",
-    "U.S. Inflation and Yield Updates",
-    "Bank of Japan Currency Warnings",
-    "U.S.-China Trade and Chip Restriction Developments"
+    "Developments regarding US chip curbs and trade tensions",
+    "Bank of Japan policy and currency commentary",
+    "US Treasury yield movements above the 5% threshold"
   ],
-  "fundamentals": "Sticky U.S. inflation pressures and robust economic demand—partly attributed to AI-related capital expenditures—are keeping U.S. yields elevated above 5%, providing a solid foundation for the U.S. dollar. Federal Reserve officials, including New York Fed President Williams and Chicago Fed's Goolsbee, have highlighted that technology-driven demand could necessitate higher-for-longer interest rates. Conversely, the Bank of Japan continues to grapple with currency-imported inflation risks, while broader trade concerns involving chip restrictions and tariffs weigh on secondary global currencies.",
-  "technical_view": "EUR/USD and GBP/USD are both trading firmly within established downtrends, with RSI readings hovering near 35 and 31 respectively, signaling lingering downside pressure without immediate reversal confirmation. Conversely, USD/JPY maintains a solid uptrend with an RSI of 61.7, pressing against immediate resistance near 162.04 as bulls retain control.",
-  "cot_view": "Commitments of Traders data shows EUR and GBP holding significant net short positions of approximately -83k and -20k contracts, reflecting persistent institutional skepticism toward European currencies. Meanwhile, Gold maintains a dominant net long position of nearly 170k contracts, underscoring strong structural institutional support despite broader U.S. dollar strength.",
+  "fundamentals": "Hotter-than-expected US inflation data has pushed Treasury yields above 5%, reinforcing expectations of restrictive Federal Reserve policy. Federal Reserve officials Williams and Goolsbee recently warned of persistent demand- and AI-driven inflation, countering political calls for lower borrowing costs. Risk appetite has also been curtailed by geopolitical friction, including US chip export restrictions and a strike on Cuba, which has pressured risk-sensitive assets. Meanwhile, recent policy communications from the Bank of Japan have triggered yen weakness, allowing USD/JPY to hit a five-month low.",
+  "technical_view": "EUR/USD and GBP/USD remain entrenched in downtrends, with both pairs registering oversold RSI readings of 19.7 and 26.7 as EUR/USD tests support at 1.0677. Conversely, USD/JPY trades in a strong uptrend at 162.57, testing immediate resistance with an RSI of 77.9 pointing to overbought conditions. Technical price and indicator data for Gold was not provided in the market feed.",
+  "cot_view": "Commitments of Traders data reflects strong institutional positioning in the US Dollar Index, which sits at 69.6% long, and Gold, which commands an 81.5% net-long posture. In contrast, both the euro and the pound exhibit net-short sentiment, with GBP recording a notable net weekly reduction of 10,833 contracts. JPY positioning shows an opposing modest net-long stance of 52.8% after adding 12,688 contracts, diverging noticeably from current spot price action.",
   "market": {
     "strength": {
       "1": {
-        "EUR": 0.04,
-        "GBP": -0.02,
-        "AUD": 0.19,
-        "NZD": 0.11,
-        "JPY": -0.24,
-        "CAD": -0.0,
-        "CHF": 0.04,
-        "USD": -0.12
+        "EUR": -0.06,
+        "GBP": 0.15,
+        "AUD": -0.14,
+        "NZD": -0.05,
+        "JPY": -0.28,
+        "CAD": 0.2,
+        "CHF": 0.07,
+        "USD": 0.11
       },
       "5": {
-        "EUR": -0.46,
-        "GBP": -0.3,
-        "AUD": 0.88,
-        "NZD": 0.63,
-        "JPY": -0.78,
-        "CAD": 0.21,
-        "CHF": 0.12,
-        "USD": -0.31
+        "EUR": -0.36,
+        "GBP": -0.23,
+        "AUD": 0.39,
+        "NZD": 0.32,
+        "JPY": -0.77,
+        "CAD": 0.5,
+        "CHF": 0.25,
+        "USD": -0.11
       },
       "20": {
-        "EUR": -0.72,
-        "GBP": -0.67,
-        "AUD": 0.05,
-        "NZD": 0.15,
-        "JPY": 0.17,
-        "CAD": 0.9,
-        "CHF": -1.73,
-        "USD": 1.84
+        "EUR": -0.61,
+        "GBP": -0.65,
+        "AUD": -0.57,
+        "NZD": 0.06,
+        "JPY": 0.08,
+        "CAD": 1.21,
+        "CHF": -1.46,
+        "USD": 1.94
       }
     },
     "technical": [
       {
         "pair": "EUR/USD",
-        "price": 1.0695,
+        "price": 1.0677,
         "trend": "Downtrend",
-        "rsi": 35.1,
-        "support": 1.06781,
-        "resistance": 1.0957
+        "rsi": 19.7,
+        "support": 1.0677,
+        "resistance": 1.0907
       },
       {
         "pair": "GBP/USD",
-        "price": 1.2775,
+        "price": 1.2781,
         "trend": "Downtrend",
-        "rsi": 31.5,
+        "rsi": 26.7,
         "support": 1.27603,
-        "resistance": 1.31215
+        "resistance": 1.30555
       },
       {
         "pair": "USD/JPY",
-        "price": 161.95,
+        "price": 162.57,
         "trend": "Uptrend",
-        "rsi": 61.7,
-        "support": 159.54,
-        "resistance": 162.04
+        "rsi": 77.9,
+        "support": 159.64,
+        "resistance": 162.57
       },
       {
         "pair": "AUD/USD",
-        "price": 0.65168,
+        "price": 0.65007,
         "trend": "Downtrend",
-        "rsi": 42.8,
+        "rsi": 36.9,
         "support": 0.64008,
-        "resistance": 0.66684
+        "resistance": 0.66494
       },
       {
         "pair": "USD/CAD",
-        "price": 1.4364,
+        "price": 1.435,
         "trend": "Uptrend",
-        "rsi": 60.3,
+        "rsi": 65.8,
         "support": 1.4217,
         "resistance": 1.4444
       },
       {
         "pair": "USD/CHF",
-        "price": 0.8648,
+        "price": 0.86513,
         "trend": "Uptrend",
-        "rsi": 68.0,
-        "support": 0.83572,
+        "rsi": 72.4,
+        "support": 0.84019,
         "resistance": 0.87126
       },
       {
         "pair": "NZD/USD",
-        "price": 0.53865,
+        "price": 0.53781,
         "trend": "Downtrend",
-        "rsi": 54.0,
+        "rsi": 44.2,
         "support": 0.53365,
-        "resistance": 0.54813
+        "resistance": 0.54434
       }
     ],
     "cot": [
@@ -219,7 +219,7 @@
   "headlines": [
     {
       "source": "Investing.com",
-      "title": "Asia FX: Yen approaches five-month low as BOJ flags inflation risks from currency",
+      "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237"
     },
     {
