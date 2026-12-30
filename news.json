@@ -1,209 +1,209 @@
 {
-  "updated": "2026-12-30T13:39+00:00",
-  "summary": "Global markets are heavily influenced by a dominant US dollar tracking toward a decade-best year, driven by persistent inflation worries, anticipated Fed rate expectations, and safe-haven flows. Meanwhile, geopolitical tensions—including US strikes on Cuba and ongoing AI chip disputes—are sapping risk appetite. Regional pressures are also evident, with sterling hitting a 52-week low and the yen touching a 5-month low following recent BOJ signals.",
+  "updated": "2026-12-30T21:02+00:00",
+  "summary": "Global foreign exchange markets are being heavily driven by a strong U.S. dollar, which is holding near 22-month highs following hawkish Federal Reserve meeting minutes that signal more rate hikes ahead. Treasury yields have pushed higher alongside fading haven demand and ongoing inflation worries, compounding pressure on major currencies like the pound and euro. Additionally, geopolitical headlines involving chip disputes, trade tensions, and political friction regarding central bank independence continue to shape broader risk sentiment.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend under intense dollar pressure and weak euro area yields."
+      "reason": "The pair is locked in a firm downtrend with deeply oversold RSI levels as the dollar rallies on hawkish Fed expectations."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Pound sterling trades at yearly lows as broad dollar strength and local economic headwinds weigh heavily."
+      "reason": "Sterling has hit 52-week lows due to broad dollar strength and soft domestic retail metrics."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "The pair maintains a strong upward trajectory amid divergent monetary policy outlooks and a soft yen."
+      "reason": "The pair maintains an uptrend near multi-month highs following soft Bank of Japan policy signals."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Gold faces crosscurrents from heavy safe-haven demand alongside a surging US dollar and rising Treasury yields."
+      "reason": "Gold faces headwinds from rising Treasury yields and a strong dollar despite substantial net-long institutional positioning."
     }
   ],
   "watch": [
     "FOMC Meeting Minutes",
-    "US Treasury Yields",
-    "Geopolitical Developments and Chip Disputes",
-    "BOJ Policy Signals and Yen Flows"
+    "U.S. Treasury Yield Fluctuations",
+    "Geopolitical Chip Dispute Developments",
+    "Global Risk Sentiment and Stock Rally Metrics"
   ],
-  "fundamentals": "Macro drivers are heavily tilted toward US exceptionalism, with strong Treasury yields and safe-haven demand bolstering the dollar as markets digest incoming FOMC minutes. Inflation concerns tied to economic growth and technological shifts continue to complicate central bank outlooks globally. Geopolitical disruptions, such as US actions regarding Cuba and ongoing semiconductor trade tensions, further amplify risk aversion.",
-  "technical_view": "EUR/USD and GBP/USD are both heavily oversold with RSI readings near 19.9 and 25.9 respectively, trading firmly within defined downtrends. Conversely, USD/JPY sits in a firm uptrend near 162.79 with an elevated RSI of 77.8, reflecting sustained momentum.",
-  "cot_view": "COT positioning reveals substantial net-short contracts for EUR (-83,079) and GBP (-20,938), aligning with their bearish price action. The USD Index holds a commanding net-long position of 18,371, while Gold maintains a strong net-long stance of 169,813 supported by high long percentages.",
+  "fundamentals": "The macroeconomic backdrop is dominated by the Federal Reserve's hawkish stance, with recent meeting minutes revealing openness to further rate hikes and even larger moves to combat persistent inflation. Treasury yields have climbed accordingly, boosting the U.S. dollar while creating severe headwinds for competing global currencies and commodities. Concurrently, localized geopolitical tensions, semiconductor export disputes, and cautious consumer spending data are filtering into broader risk sentiment.",
+  "technical_view": "EUR/USD and GBP/USD are both firmly entrenched in severe downtrends with RSI readings dipping to extreme oversold territory below 15, indicating immense downward pressure. Conversely, USD/JPY remains in an established uptrend pressing against immediate resistance levels near 162.79 with strong momentum.",
+  "cot_view": "Commitments of Traders data shows the USD Index boasting a heavy net-long bias of roughly 70 percent, aligning with ongoing dollar strength. Meanwhile, EUR and GBP maintain notable net-short positions, whereas gold retains a strong net-long structural base despite recent macro headwinds.",
   "market": {
     "strength": {
       "1": {
-        "EUR": -0.04,
-        "GBP": 0.11,
-        "AUD": 0.2,
-        "NZD": -0.11,
-        "JPY": -0.03,
-        "CAD": -0.13,
-        "CHF": -0.09,
-        "USD": 0.1
+        "EUR": -0.29,
+        "GBP": -0.33,
+        "AUD": -0.19,
+        "NZD": 0.01,
+        "JPY": 0.48,
+        "CAD": -0.07,
+        "CHF": 0.06,
+        "USD": 0.32
       },
       "5": {
-        "EUR": -0.34,
-        "GBP": 0.05,
-        "AUD": 0.46,
-        "NZD": 0.08,
-        "JPY": -0.64,
-        "CAD": 0.27,
-        "CHF": 0.04,
-        "USD": 0.08
+        "EUR": -0.36,
+        "GBP": -0.17,
+        "AUD": 0.17,
+        "NZD": -0.06,
+        "JPY": -0.02,
+        "CAD": -0.09,
+        "CHF": 0.03,
+        "USD": 0.51
       },
       "20": {
-        "EUR": -0.55,
-        "GBP": -0.46,
-        "AUD": 0.01,
-        "NZD": 0.44,
-        "JPY": -0.36,
-        "CAD": 0.84,
-        "CHF": -1.5,
-        "USD": 1.58
+        "EUR": -0.86,
+        "GBP": -0.75,
+        "AUD": -0.66,
+        "NZD": 0.26,
+        "JPY": 0.35,
+        "CAD": 0.71,
+        "CHF": -1.04,
+        "USD": 1.98
       }
     },
     "technical": [
       {
         "pair": "EUR/USD",
-        "price": 1.0662,
+        "price": 1.0597,
         "trend": "Downtrend",
-        "rsi": 19.9,
-        "support": 1.0662,
-        "resistance": 1.0907
+        "rsi": 8.0,
+        "support": 1.0597,
+        "resistance": 1.088
       },
       {
         "pair": "GBP/USD",
-        "price": 1.27818,
+        "price": 1.26989,
         "trend": "Downtrend",
-        "rsi": 25.9,
-        "support": 1.27603,
-        "resistance": 1.30555
+        "rsi": 12.2,
+        "support": 1.26989,
+        "resistance": 1.30472
       },
       {
         "pair": "USD/JPY",
-        "price": 162.79,
+        "price": 162.53,
         "trend": "Uptrend",
-        "rsi": 77.8,
-        "support": 159.87,
+        "rsi": 68.8,
+        "support": 160.35,
         "resistance": 162.79
       },
       {
         "pair": "AUD/USD",
-        "price": 0.6507,
+        "price": 0.64733,
         "trend": "Downtrend",
-        "rsi": 39.6,
+        "rsi": 33.8,
         "support": 0.64008,
-        "resistance": 0.66494
+        "resistance": 0.66251
       },
       {
         "pair": "USD/CAD",
-        "price": 1.4384,
+        "price": 1.4441,
         "trend": "Uptrend",
-        "rsi": 64.9,
+        "rsi": 72.9,
         "support": 1.4217,
         "resistance": 1.4444
       },
       {
         "pair": "USD/CHF",
-        "price": 0.86682,
+        "price": 0.86911,
         "trend": "Uptrend",
-        "rsi": 70.8,
-        "support": 0.84285,
+        "rsi": 74.0,
+        "support": 0.84853,
         "resistance": 0.87126
       },
       {
         "pair": "NZD/USD",
-        "price": 0.53665,
+        "price": 0.53496,
         "trend": "Downtrend",
-        "rsi": 40.8,
+        "rsi": 29.1,
         "support": 0.53365,
-        "resistance": 0.54434
+        "resistance": 0.54301
       }
     ],
     "cot": [
       {
         "name": "EUR",
-        "date": "2026-12-21",
-        "long": 219442,
-        "short": 302521,
-        "net": -83079,
-        "change": -2785,
-        "pct_long": 42.0
+        "date": "2026-12-28",
+        "long": 223148,
+        "short": 308827,
+        "net": -85679,
+        "change": -2600,
+        "pct_long": 41.9
       },
       {
         "name": "GBP",
-        "date": "2026-12-21",
-        "long": 92699,
-        "short": 113637,
-        "net": -20938,
-        "change": -10833,
-        "pct_long": 44.9
+        "date": "2026-12-28",
+        "long": 92428,
+        "short": 100865,
+        "net": -8437,
+        "change": 12501,
+        "pct_long": 47.8
       },
       {
         "name": "JPY",
-        "date": "2026-12-21",
-        "long": 162988,
-        "short": 145476,
-        "net": 17512,
-        "change": 12688,
-        "pct_long": 52.8
+        "date": "2026-12-28",
+        "long": 154940,
+        "short": 154474,
+        "net": 466,
+        "change": -17046,
+        "pct_long": 50.1
       },
       {
         "name": "AUD",
-        "date": "2026-12-21",
-        "long": 61100,
-        "short": 160627,
-        "net": -99527,
-        "change": -11076,
-        "pct_long": 27.6
+        "date": "2026-12-28",
+        "long": 60810,
+        "short": 160612,
+        "net": -99802,
+        "change": -275,
+        "pct_long": 27.5
       },
       {
         "name": "CAD",
-        "date": "2026-12-21",
-        "long": 41721,
-        "short": 180405,
-        "net": -138684,
-        "change": -12595,
-        "pct_long": 18.8
+        "date": "2026-12-28",
+        "long": 40798,
+        "short": 182271,
+        "net": -141473,
+        "change": -2789,
+        "pct_long": 18.3
       },
       {
         "name": "CHF",
-        "date": "2026-12-21",
-        "long": 10638,
-        "short": 32216,
-        "net": -21578,
-        "change": -738,
-        "pct_long": 24.8
+        "date": "2026-12-28",
+        "long": 10560,
+        "short": 30921,
+        "net": -20361,
+        "change": 1217,
+        "pct_long": 25.5
       },
       {
         "name": "NZD",
-        "date": "2026-12-21",
-        "long": 24425,
-        "short": 69446,
-        "net": -45021,
-        "change": 890,
-        "pct_long": 26.0
+        "date": "2026-12-28",
+        "long": 28477,
+        "short": 72001,
+        "net": -43524,
+        "change": 1497,
+        "pct_long": 28.3
       },
       {
         "name": "USD Index",
-        "date": "2026-12-21",
-        "long": 32635,
-        "short": 14264,
-        "net": 18371,
-        "change": 754,
-        "pct_long": 69.6
+        "date": "2026-12-28",
+        "long": 31381,
+        "short": 13454,
+        "net": 17927,
+        "change": -444,
+        "pct_long": 70.0
       },
       {
         "name": "Gold",
-        "date": "2026-12-21",
-        "long": 219516,
-        "short": 49703,
-        "net": 169813,
-        "change": 1256,
-        "pct_long": 81.5
+        "date": "2026-12-28",
+        "long": 211767,
+        "short": 45708,
+        "net": 166059,
+        "change": -3754,
+        "pct_long": 82.2
       }
     ],
     "calendar": [
@@ -219,18 +219,18 @@
   "headlines": [
     {
       "source": "Investing.com",
-      "title": "Dollar hovers near 22-month high before minutes, on track for decade-best year",
+      "title": "Dollar holds near 22-month high as Fed minutes show more rate hikes likely",
       "link": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Treasury yields rise for second day as investors brace for Fed minutes",
+      "link": "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181"
     },
     {
       "source": "Investing.com",
       "title": "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Euro yields hover near 1-month highs, capping inflation-scarred 2026",
-      "link": "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181"
     },
     {
       "source": "Investing.com",
