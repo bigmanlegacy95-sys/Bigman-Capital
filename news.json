@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-29T21:43+00:00",
-  "summary": "Global foreign exchange markets are currently being driven by a dominant U.S. dollar, which has climbed toward multi-month highs amid shifting Federal Reserve rate expectations and geopolitical tensions surrounding chip trade restrictions. Meanwhile, regional data highlights cautious consumer spending and slowing retail metrics across Europe and the UK, capping gains for currencies like the pound and euro. Traders are also digesting commentary regarding AI-driven inflation pressures that could necessitate higher interest rates ahead of upcoming central bank releases.",
+  "updated": "2026-12-30T04:54+00:00",
+  "summary": "Global markets are currently driven by a firm U.S. dollar, which has reached multi-month highs amid rising Treasury yields and safe-haven demand prompted by geopolitical tensions and chip disputes. Meanwhile, the Japanese Yen nears intervention levels as it sits near multi-month lows following recent Bank of Japan policy signals. Inflation concerns driven by artificial intelligence demand and shifting Federal Reserve rate outlooks are keeping risk sentiment constrained as investors head toward the final stretch of the year.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a clear downtrend with oversold RSI conditions and persistent USD strength."
+      "reason": "The pair remains in a strong downtrend with heavily oversold conditions as the dollar powers ahead."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Downtrend momentum persists alongside soft UK retail indicators and broad dollar resilience."
+      "reason": "Sterling faces downward pressure and remains in a downtrend amid persistent greenback strength and cautious local consumer data."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Upward momentum continues following recent BOJ policy signals and strong upward technical channels."
+      "reason": "The pair continues its firm uptrend as the yen tests intervention levels near multi-month lows."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Data section for gold technicals is missing, though net long positioning remains high amid geopolitical friction."
+      "reason": "Gold balances safe-haven appeal against rising Treasury yields and a robust U.S. dollar environment."
     }
   ],
   "watch": [
     "FOMC Meeting Minutes",
-    "U.S. Chip Export Control Developments",
-    "Global Trade and Tariff Headlines",
-    "Inflation and AI-driven Economic Data"
+    "U.S. Treasury Yield Fluctuations",
+    "Japanese Yen Intervention Levels",
+    "Geopolitical and Chip Dispute Developments"
   ],
-  "fundamentals": "The macroeconomic landscape is heavily influenced by Federal Reserve policy signals, trade restrictions on semiconductor chips involving the U.S. and China, and persistent inflation anxieties. New York Fed President Williams noted that AI-driven economic demand may ultimately require higher interest rates, bolstering dollar demand. Concurrently, softer holiday retail metrics globally highlight cautious consumer behavior amidst broader geopolitical and supply chain risks.",
-  "technical_view": "EUR/USD and GBP/USD are trading in established downtrends with extremely depressed RSI readings near 19.9 and 25.9 respectively, signalling heavy downside momentum. Conversely, USD/JPY sits firmly in an uptrend with an overbought RSI of 77.8, reflecting strong bullish control.",
-  "cot_view": "Commitments of Traders data shows the USD Index holding a dominant net long position of 18,371 contracts with 69.6% long bias. EUR and GBP feature net short positioning of -83,079 and -20,938 contracts respectively, while Gold maintains a strong net long holding of 169,813 contracts.",
+  "fundamentals": "The macroeconomic landscape is heavily influenced by a resilient U.S. dollar supported by rising Treasury yields and haven demand stemming from global trade and geopolitical friction. Federal Reserve officials, including New York Fed President Williams, have highlighted that AI-driven economic demand may sustain inflationary pressures, potentially requiring higher interest rates. Concurrently, international central bank divergences and trade tensions involving chip restrictions continue to dictate capital flows across major currency pairs.",
+  "technical_view": "EUR/USD and GBP/USD are both caught in clear downtrends with deep oversold RSI levels near 19.9 and 25.9 respectively, highlighting severe downside momentum. Conversely, USD/JPY sits in a firm uptrend with an overbought RSI of 77.8 as it presses against immediate resistance near 162.79.",
+  "cot_view": "Commitments of Traders data reflects a dominant net-long position in the USD Index at nearly 70%, matching its recent strength. EUR and GBP continue to hold sizeable net-short positions, whereas Gold maintains a strong net-long stance with over 81% of positions favoring the asset.",
   "market": {
     "strength": {
       "1": {
@@ -219,6 +219,16 @@
   "headlines": [
     {
       "source": "Investing.com",
+      "title": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+      "link": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733"
+    },
+    {
+      "source": "Investing.com",
       "title": "Dollar reaches 22-month high as Fed minutes loom",
       "link": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
     },
@@ -234,11 +244,6 @@
     },
     {
       "source": "Investing.com",
-      "title": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733"
-    },
-    {
-      "source": "Investing.com",
       "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237"
     },
@@ -251,11 +256,6 @@
       "source": "Investing.com",
       "title": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
       "link": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
-      "link": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072"
     }
   ],
   "articles": [
