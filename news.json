@@ -1,124 +1,124 @@
 {
-  "updated": "2026-12-31T13:53+00:00",
-  "summary": "The US dollar closed out its best year since 2015, driven by hawkish Federal Reserve minutes indicating more rate hikes are likely. Meanwhile, the pound hit a 52-week low and the euro suffered amid contrasting monetary policy expectations. Trade policy developments, including new tariffs on refined copper, also kept investors cautious.",
+  "updated": "2026-12-31T21:14+00:00",
+  "summary": "The U.S. dollar is holding near multi-month highs as hawkish Federal Reserve meeting minutes reinforce expectations of further interest rate hikes. These policy bets have pushed the U.S. 10-year Treasury yield toward its first year-end finish above 5% since 2001, weighing heavily on the euro and British pound. Meanwhile, fresh trade frictions have emerged following new U.S. tariffs on refined copper and legislative restrictions on Chinese vehicles.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "Hawkish Fed rate hike bets continue to swamp the euro amid a dominant US dollar."
+      "reason": "The pair remains in a firm downtrend with net-short speculative positioning, though an RSI of 8.3 signals deeply oversold conditions."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Pound heads for its worst year since 2022 as broad dollar strength pushes sterling to a 52-week low."
+      "reason": "Sterling faces pressure near 52-week lows and sits just above support at 1.26989 amid broad dollar dominance."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Firm dollar momentum and rising Treasury yields support ongoing upside for the pair."
+      "reason": "An ongoing technical uptrend and elevated U.S. yields keep the pair testing overhead resistance near 162.79."
     },
     {
-      "pair": "XAU/USD",
-      "bias": "Neutral",
-      "reason": "Gold balances strong net long institutional positioning against headwinds from a rallying US dollar and rising yields."
+      "pair": "XAU/USD (Gold)",
+      "bias": "Bullish",
+      "reason": "Speculative sentiment remains predominantly constructive with institutional positioning sitting at 82.2% net long."
     }
   ],
   "watch": [
-    "US Federal Reserve rate decision and future minutes",
-    "Global trade policy updates and tariff implementations",
-    "US Treasury yield movements",
-    "Upcoming major employment and inflation data releases"
+    "U.S. 10-year Treasury yield year-end close around the 5% level",
+    "Further market reactions to U.S. 15% tariffs on refined copper",
+    "Developments regarding the U.S. ban on Chinese vehicles",
+    "Follow-through expectations from recent Federal Reserve meeting minutes"
   ],
-  "fundamentals": "Macro drivers are heavily tilted toward diverging central bank expectations, with Federal Reserve minutes signaling additional rate hikes contrary to political pressure for lower rates. Safe-haven demand and strong US economic resilience have kept the US dollar dominant across global currency markets. Additionally, trade protectionism, such as new US tariffs on refined copper and restrictions on Chinese cars, continues to introduce cross-asset volatility.",
-  "technical_view": "EUR/USD and GBP/USD remain locked in severe downtrends with extremely low RSI readings near oversold territory at 8.0 and 12.2 respectively, suggesting potential exhaustion but ongoing bearish momentum. Conversely, USD/JPY sits firmly in an uptrend near resistance at 162.79 with a higher RSI of 68.8, reflecting strong dollar strength.",
-  "cot_view": "Commitments of Traders data shows the US Dollar Index maintaining a strong net long position at 17,927 contracts with 70.0% long interest. EUR holds a substantial net short position of -85,679 contracts, while Gold maintains a very large net long positioning of 166,059 contracts, underscoring resilient safe-haven demand despite recent dollar gains.",
+  "fundamentals": "Macro sentiment is largely dictated by hawkish Federal Reserve minutes indicating officials are open to additional rate increases, pushing the greenback toward its strongest yearly performance in years. Higher benchmark yields above 5% continue to sap momentum from European counterparts, where both the euro and pound are struggling against relentless dollar demand. Concurrently, the enactment of a 15% tariff on refined copper and restrictions on Chinese automobile imports reflect renewed trade policy action from Washington. These trade and interest rate dynamics remain in focus despite public friction between political figures and central bank leadership over monetary policy.",
+  "technical_view": "Technical readings reflect strong directional momentum across major pairs, with EUR/USD and GBP/USD printing severe oversold RSI levels of 8.3 and 14.8 as they test key supports at 1.0585 and 1.26989. USD/JPY maintains a persistent uptrend at 162.60, approaching resistance at 162.79 alongside an elevated RSI of 69.3. No technical pricing data was provided for XAU/USD.",
+  "cot_view": "COT figures show institutional sentiment favoring the greenback, with the U.S. Dollar Index holding a 70% long bias. The euro maintains a heavy net-short positioning of -85,679 contracts, while Japanese yen positioning has flattened to a neutral +466 contracts following a sizable weekly decline. Speculators in Gold remain overwhelmingly positioned to the upside, holding an 82.2% net-long posture despite a modest reduction of 3,754 contracts.",
   "market": {
     "strength": {
       "1": {
-        "EUR": -0.29,
-        "GBP": -0.33,
-        "AUD": -0.19,
-        "NZD": 0.01,
-        "JPY": 0.48,
-        "CAD": -0.07,
-        "CHF": 0.06,
-        "USD": 0.32
+        "EUR": -0.09,
+        "GBP": 0.09,
+        "AUD": 0.16,
+        "NZD": -0.16,
+        "JPY": -0.02,
+        "CAD": 0.07,
+        "CHF": -0.08,
+        "USD": 0.02
       },
       "5": {
-        "EUR": -0.36,
-        "GBP": -0.17,
-        "AUD": 0.17,
-        "NZD": -0.06,
-        "JPY": -0.02,
-        "CAD": -0.09,
-        "CHF": 0.03,
-        "USD": 0.51
+        "EUR": -0.44,
+        "GBP": 0.01,
+        "AUD": 0.22,
+        "NZD": -0.2,
+        "JPY": -0.08,
+        "CAD": 0.07,
+        "CHF": -0.0,
+        "USD": 0.44
       },
       "20": {
-        "EUR": -0.86,
-        "GBP": -0.75,
-        "AUD": -0.66,
-        "NZD": 0.26,
-        "JPY": 0.35,
-        "CAD": 0.71,
-        "CHF": -1.04,
-        "USD": 1.98
+        "EUR": -0.88,
+        "GBP": -0.78,
+        "AUD": -0.54,
+        "NZD": 0.09,
+        "JPY": 0.85,
+        "CAD": 0.39,
+        "CHF": -0.73,
+        "USD": 1.61
       }
     },
     "technical": [
       {
         "pair": "EUR/USD",
-        "price": 1.0597,
+        "price": 1.0585,
         "trend": "Downtrend",
-        "rsi": 8.0,
-        "support": 1.0597,
+        "rsi": 8.3,
+        "support": 1.0585,
         "resistance": 1.088
       },
       {
         "pair": "GBP/USD",
-        "price": 1.26989,
+        "price": 1.27071,
         "trend": "Downtrend",
-        "rsi": 12.2,
+        "rsi": 14.8,
         "support": 1.26989,
         "resistance": 1.30472
       },
       {
         "pair": "USD/JPY",
-        "price": 162.53,
+        "price": 162.6,
         "trend": "Uptrend",
-        "rsi": 68.8,
+        "rsi": 69.3,
         "support": 160.35,
         "resistance": 162.79
       },
       {
         "pair": "AUD/USD",
-        "price": 0.64733,
+        "price": 0.64821,
         "trend": "Downtrend",
-        "rsi": 33.8,
+        "rsi": 36.0,
         "support": 0.64008,
-        "resistance": 0.66251
+        "resistance": 0.66168
       },
       {
         "pair": "USD/CAD",
-        "price": 1.4441,
+        "price": 1.4434,
         "trend": "Uptrend",
-        "rsi": 72.9,
+        "rsi": 66.7,
         "support": 1.4217,
         "resistance": 1.4444
       },
       {
         "pair": "USD/CHF",
-        "price": 0.86911,
+        "price": 0.87,
         "trend": "Uptrend",
-        "rsi": 74.0,
+        "rsi": 71.0,
         "support": 0.84853,
         "resistance": 0.87126
       },
       {
         "pair": "NZD/USD",
-        "price": 0.53496,
+        "price": 0.53396,
         "trend": "Downtrend",
-        "rsi": 29.1,
+        "rsi": 30.8,
         "support": 0.53365,
         "resistance": 0.54301
       }
@@ -215,6 +215,11 @@
     },
     {
       "source": "Investing.com",
+      "title": "U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots",
+      "link": "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771"
+    },
+    {
+      "source": "Investing.com",
       "title": "Breaking down the dollar’s future as the world’s leading currency",
       "link": "https://www.investing.com/news/forex-news/breaking-down-the-dollars-future-as-the-worlds-leading-currency-5108670"
     },
@@ -242,11 +247,6 @@
       "source": "Investing.com",
       "title": "Dollar holds near 22-month high as Fed minutes show more rate hikes likely",
       "link": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Treasury yields rise for second day as investors brace for Fed minutes",
-      "link": "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181"
     }
   ],
   "articles": [
