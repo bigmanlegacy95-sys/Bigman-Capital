@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-30T21:02+00:00",
-  "summary": "Global foreign exchange markets are being heavily driven by a strong U.S. dollar, which is holding near 22-month highs following hawkish Federal Reserve meeting minutes that signal more rate hikes ahead. Treasury yields have pushed higher alongside fading haven demand and ongoing inflation worries, compounding pressure on major currencies like the pound and euro. Additionally, geopolitical headlines involving chip disputes, trade tensions, and political friction regarding central bank independence continue to shape broader risk sentiment.",
+  "updated": "2026-12-31T04:58+00:00",
+  "summary": "Global foreign exchange markets are currently driven by a firm U.S. dollar, which is holding near a 22-month high following hawkish Federal Reserve minutes pointing toward potential future rate hikes. Geopolitical tensions, including chip disputes, international trade tariffs, and political friction surrounding central bank independence, have further dampened broader risk appetite. Meanwhile, individual currencies like the British pound and Canadian dollar are struggling under domestic economic headwinds and the surging greenback.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair is locked in a firm downtrend with deeply oversold RSI levels as the dollar rallies on hawkish Fed expectations."
+      "reason": "The pair faces persistent downward pressure as the U.S. dollar rallies on hawkish Fed expectations."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling has hit 52-week lows due to broad dollar strength and soft domestic retail metrics."
+      "reason": "Sterling hits a 52-week low pressured by a strengthening dollar and domestic energy and economic concerns."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "The pair maintains an uptrend near multi-month highs following soft Bank of Japan policy signals."
+      "reason": "The pair maintains a clear uptrend supported by elevated Treasury yields and strong dollar demand."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Gold faces headwinds from rising Treasury yields and a strong dollar despite substantial net-long institutional positioning."
+      "reason": "Gold balances strong net long institutional positioning against headwinds from rising U.S. Treasury yields and a robust dollar."
     }
   ],
   "watch": [
-    "FOMC Meeting Minutes",
-    "U.S. Treasury Yield Fluctuations",
-    "Geopolitical Chip Dispute Developments",
-    "Global Risk Sentiment and Stock Rally Metrics"
+    "U.S. Federal Reserve rate hike expectations and policy outlook",
+    "Global geopolitical developments regarding trade tariffs and chip disputes",
+    "U.S. Treasury yield movements",
+    "UK energy security and domestic economic data"
   ],
-  "fundamentals": "The macroeconomic backdrop is dominated by the Federal Reserve's hawkish stance, with recent meeting minutes revealing openness to further rate hikes and even larger moves to combat persistent inflation. Treasury yields have climbed accordingly, boosting the U.S. dollar while creating severe headwinds for competing global currencies and commodities. Concurrently, localized geopolitical tensions, semiconductor export disputes, and cautious consumer spending data are filtering into broader risk sentiment.",
-  "technical_view": "EUR/USD and GBP/USD are both firmly entrenched in severe downtrends with RSI readings dipping to extreme oversold territory below 15, indicating immense downward pressure. Conversely, USD/JPY remains in an established uptrend pressing against immediate resistance levels near 162.79 with strong momentum.",
-  "cot_view": "Commitments of Traders data shows the USD Index boasting a heavy net-long bias of roughly 70 percent, aligning with ongoing dollar strength. Meanwhile, EUR and GBP maintain notable net-short positions, whereas gold retains a strong net-long structural base despite recent macro headwinds.",
+  "fundamentals": "Macroeconomic direction is heavily dictated by the Federal Reserve's signaling of potential further rate hikes, which has pushed Treasury yields higher and underpinned broad U.S. dollar strength. Concurrently, international trade policies—such as proposed tariffs on refined copper and restrictions on AI chip exports—along with localized geopolitical friction, are weighing on global risk sentiment. Domestically, regions like the UK are grappling with distinct cost and energy challenges, further exacerbating currency divergences against the greenback.",
+  "technical_view": "Both EUR/USD and GBP/USD reside firmly in active downtrends with severely oversold RSI readings below 15, signaling intense near-term selling pressure. Conversely, USD/JPY sits in a strong uptrend testing key resistance near 162.79 with an RSI approaching overbought territory at 68.8.",
+  "cot_view": "Commitments of Traders data reflects a strong net long bias for the USD Index at 70 percent, aligning with the dominant greenback rally. Gold maintains a substantial net long positioning of over 166,000 contracts, highlighting resilient institutional backing despite recent yield pressures, while major pairs like EUR/USD and USD/CAD show heavy net short positioning.",
   "market": {
     "strength": {
       "1": {
@@ -205,18 +205,19 @@
         "change": -3754,
         "pct_long": 82.2
       }
-    ],
-    "calendar": [
-      {
-        "date": "2026-12-30T19:00+00:00",
-        "country": "USD",
-        "title": "FOMC Meeting Minutes",
-        "forecast": "",
-        "previous": ""
-      }
     ]
   },
   "headlines": [
+    {
+      "source": "Investing.com",
+      "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+      "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
+      "link": "https://www.investing.com/news/forex-news/loonie-weakens-slightly-amid-climb-in-the-us-dollar-after-hawkish-fed-minutes-5108007"
+    },
     {
       "source": "Investing.com",
       "title": "Dollar holds near 22-month high as Fed minutes show more rate hikes likely",
@@ -246,16 +247,6 @@
       "source": "Investing.com",
       "title": "Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
       "link": "https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237"
     }
   ],
   "articles": [
