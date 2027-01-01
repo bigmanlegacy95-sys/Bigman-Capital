@@ -1,37 +1,37 @@
 {
-  "updated": "2027-01-01T05:20+00:00",
-  "summary": "The US dollar closed out its best year since 2014, supported by hawkish Federal Reserve minutes pointing towards further rate hikes and U.S. 10-year yields holding above 5%. Meanwhile, global currencies such as the euro, pound, and loonie weakened significantly against the rampant greenback amid shifting monetary policy dynamics. Trade tensions also simmered as the US implemented new tariffs on refined copper and escalated auto tariffs against Canada.",
+  "updated": "2027-01-01T21:34+00:00",
+  "summary": "Global foreign exchange markets are currently driven by broad US dollar strength, supported by hawkish Federal Reserve minutes and elevated Treasury yields that closed above 5%. Meanwhile, trade tensions are escalating as the US implements tariffs on refined copper and Chinese automobiles, putting pressure on major trading partners like Canada and Europe. Fed rate hike expectations and political friction between the White House and the central bank continue to dominate macroeconomic sentiment at year-end.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "Hawkish Fed expectations and dollar dominance are pressuring the euro."
+      "reason": "The euro remains weighed down by aggressive US dollar dominance and hawkish Fed rate expectations."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "The pound is heading for its worst year since 2022 amid strong US currency momentum."
+      "reason": "Sterling heads toward its worst year since 2022 amid persistent US dollar strength and domestic headwinds."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Rising US Treasury yields and a strong dollar continue to push the pair higher."
+      "reason": "The pair maintains a strong upward trend driven by surging US Treasury yields and a robust greenback."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "No direct data or headlines provided for gold."
+      "reason": "Gold sentiment remains mixed as strong net long positioning battles high US yields and a dominant dollar."
     }
   ],
   "watch": [
-    "Upcoming Federal Reserve interest rate decisions and 2027 rate path",
-    "U.S. Treasury yield movements, specifically the 10-year benchmark",
-    "Developments in U.S. trade policy and tariffs on copper and autos",
-    "Global macroeconomic data releases and central bank commentary"
+    "US Federal Reserve monetary policy announcements and rate path projections",
+    "Global trade policy updates regarding US tariffs on copper and autos",
+    "US Treasury yield movements, specifically the 10-year yield trajectory",
+    "Key macroeconomic data releases impacting Fed rate hike probabilities"
   ],
-  "fundamentals": "The macroeconomic landscape is heavily dictated by a resilient US economy, hawkish Federal Reserve signaling, and elevated Treasury yields that have driven the US dollar to multi-month highs. Expectations of additional rate hikes have swamped peer currencies like the euro and British pound, while trade measures, including new US tariffs on refined copper and Canadian autos, add geopolitical friction. Despite political friction and calls from the administration for lower rates, the Fed's recent meeting minutes emphasize continued vigilance against inflation.",
-  "technical_view": "EUR/USD and GBP/USD remain in clear downtrends with extremely oversold RSI readings near 8.3 and 14.8 respectively, hovering near immediate support levels. Conversely, USD/JPY is maintaining a steady uptrend, trading near 162.6 with an RSI of 69.3 approaching key resistance at 162.79.",
-  "cot_view": "",
+  "fundamentals": "The macroeconomic landscape is heavily dictated by a hawkish Federal Reserve leaning toward further rate hikes, pushing U.S. 10-year yields above 5% for the first time since 2001. Escalating trade protectionism, highlighted by new U.S. tariffs on refined copper and Chinese cars, is disrupting global supply chains and straining relations with major economies like Canada and Europe. Political friction has also intensified as the administration openly criticizes the Fed's policy path, creating additional volatility across foreign exchange markets.",
+  "technical_view": "EUR/USD and GBP/USD are firmly entrenched in downtrends with extremely oversold RSI readings near 8.3 and 14.8 respectively, signaling potential exhaustion despite ongoing downside momentum. Conversely, USD/JPY sits in a solid uptrend approaching immediate resistance near 162.79, supported by an elevated RSI of 69.3.",
+  "cot_view": "Commitments of Traders data shows massive net short positioning for EUR at -85,679 contracts and CAD at -141,473 contracts, reinforcing the prevailing strength of the US dollar index which holds a heavy net long stance of 17,927 contracts. Meanwhile, Gold maintains a dominant net long position of 166,059 contracts, reflecting resilient institutional support despite macro headwinds.",
   "market": {
     "strength": {
       "1": {
@@ -121,6 +121,89 @@
         "rsi": 30.8,
         "support": 0.53365,
         "resistance": 0.54301
+      }
+    ],
+    "cot": [
+      {
+        "name": "EUR",
+        "date": "2026-12-28",
+        "long": 223148,
+        "short": 308827,
+        "net": -85679,
+        "change": -2600,
+        "pct_long": 41.9
+      },
+      {
+        "name": "GBP",
+        "date": "2026-12-28",
+        "long": 92428,
+        "short": 100865,
+        "net": -8437,
+        "change": 12501,
+        "pct_long": 47.8
+      },
+      {
+        "name": "JPY",
+        "date": "2026-12-28",
+        "long": 154940,
+        "short": 154474,
+        "net": 466,
+        "change": -17046,
+        "pct_long": 50.1
+      },
+      {
+        "name": "AUD",
+        "date": "2026-12-28",
+        "long": 60810,
+        "short": 160612,
+        "net": -99802,
+        "change": -275,
+        "pct_long": 27.5
+      },
+      {
+        "name": "CAD",
+        "date": "2026-12-28",
+        "long": 40798,
+        "short": 182271,
+        "net": -141473,
+        "change": -2789,
+        "pct_long": 18.3
+      },
+      {
+        "name": "CHF",
+        "date": "2026-12-28",
+        "long": 10560,
+        "short": 30921,
+        "net": -20361,
+        "change": 1217,
+        "pct_long": 25.5
+      },
+      {
+        "name": "NZD",
+        "date": "2026-12-28",
+        "long": 28477,
+        "short": 72001,
+        "net": -43524,
+        "change": 1497,
+        "pct_long": 28.3
+      },
+      {
+        "name": "USD Index",
+        "date": "2026-12-28",
+        "long": 31381,
+        "short": 13454,
+        "net": 17927,
+        "change": -444,
+        "pct_long": 70.0
+      },
+      {
+        "name": "Gold",
+        "date": "2026-12-28",
+        "long": 211767,
+        "short": 45708,
+        "net": 166059,
+        "change": -3754,
+        "pct_long": 82.2
       }
     ]
   },
