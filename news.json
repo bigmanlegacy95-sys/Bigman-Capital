@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-31T21:14+00:00",
-  "summary": "The U.S. dollar is holding near multi-month highs as hawkish Federal Reserve meeting minutes reinforce expectations of further interest rate hikes. These policy bets have pushed the U.S. 10-year Treasury yield toward its first year-end finish above 5% since 2001, weighing heavily on the euro and British pound. Meanwhile, fresh trade frictions have emerged following new U.S. tariffs on refined copper and legislative restrictions on Chinese vehicles.",
+  "updated": "2027-01-01T05:20+00:00",
+  "summary": "The US dollar closed out its best year since 2014, supported by hawkish Federal Reserve minutes pointing towards further rate hikes and U.S. 10-year yields holding above 5%. Meanwhile, global currencies such as the euro, pound, and loonie weakened significantly against the rampant greenback amid shifting monetary policy dynamics. Trade tensions also simmered as the US implemented new tariffs on refined copper and escalated auto tariffs against Canada.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The pair remains in a firm downtrend with net-short speculative positioning, though an RSI of 8.3 signals deeply oversold conditions."
+      "reason": "Hawkish Fed expectations and dollar dominance are pressuring the euro."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling faces pressure near 52-week lows and sits just above support at 1.26989 amid broad dollar dominance."
+      "reason": "The pound is heading for its worst year since 2022 amid strong US currency momentum."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "An ongoing technical uptrend and elevated U.S. yields keep the pair testing overhead resistance near 162.79."
+      "reason": "Rising US Treasury yields and a strong dollar continue to push the pair higher."
     },
     {
-      "pair": "XAU/USD (Gold)",
-      "bias": "Bullish",
-      "reason": "Speculative sentiment remains predominantly constructive with institutional positioning sitting at 82.2% net long."
+      "pair": "XAU/USD",
+      "bias": "Neutral",
+      "reason": "No direct data or headlines provided for gold."
     }
   ],
   "watch": [
-    "U.S. 10-year Treasury yield year-end close around the 5% level",
-    "Further market reactions to U.S. 15% tariffs on refined copper",
-    "Developments regarding the U.S. ban on Chinese vehicles",
-    "Follow-through expectations from recent Federal Reserve meeting minutes"
+    "Upcoming Federal Reserve interest rate decisions and 2027 rate path",
+    "U.S. Treasury yield movements, specifically the 10-year benchmark",
+    "Developments in U.S. trade policy and tariffs on copper and autos",
+    "Global macroeconomic data releases and central bank commentary"
   ],
-  "fundamentals": "Macro sentiment is largely dictated by hawkish Federal Reserve minutes indicating officials are open to additional rate increases, pushing the greenback toward its strongest yearly performance in years. Higher benchmark yields above 5% continue to sap momentum from European counterparts, where both the euro and pound are struggling against relentless dollar demand. Concurrently, the enactment of a 15% tariff on refined copper and restrictions on Chinese automobile imports reflect renewed trade policy action from Washington. These trade and interest rate dynamics remain in focus despite public friction between political figures and central bank leadership over monetary policy.",
-  "technical_view": "Technical readings reflect strong directional momentum across major pairs, with EUR/USD and GBP/USD printing severe oversold RSI levels of 8.3 and 14.8 as they test key supports at 1.0585 and 1.26989. USD/JPY maintains a persistent uptrend at 162.60, approaching resistance at 162.79 alongside an elevated RSI of 69.3. No technical pricing data was provided for XAU/USD.",
-  "cot_view": "COT figures show institutional sentiment favoring the greenback, with the U.S. Dollar Index holding a 70% long bias. The euro maintains a heavy net-short positioning of -85,679 contracts, while Japanese yen positioning has flattened to a neutral +466 contracts following a sizable weekly decline. Speculators in Gold remain overwhelmingly positioned to the upside, holding an 82.2% net-long posture despite a modest reduction of 3,754 contracts.",
+  "fundamentals": "The macroeconomic landscape is heavily dictated by a resilient US economy, hawkish Federal Reserve signaling, and elevated Treasury yields that have driven the US dollar to multi-month highs. Expectations of additional rate hikes have swamped peer currencies like the euro and British pound, while trade measures, including new US tariffs on refined copper and Canadian autos, add geopolitical friction. Despite political friction and calls from the administration for lower rates, the Fed's recent meeting minutes emphasize continued vigilance against inflation.",
+  "technical_view": "EUR/USD and GBP/USD remain in clear downtrends with extremely oversold RSI readings near 8.3 and 14.8 respectively, hovering near immediate support levels. Conversely, USD/JPY is maintaining a steady uptrend, trading near 162.6 with an RSI of 69.3 approaching key resistance at 162.79.",
+  "cot_view": "",
   "market": {
     "strength": {
       "1": {
@@ -122,92 +122,19 @@
         "support": 0.53365,
         "resistance": 0.54301
       }
-    ],
-    "cot": [
-      {
-        "name": "EUR",
-        "date": "2026-12-28",
-        "long": 223148,
-        "short": 308827,
-        "net": -85679,
-        "change": -2600,
-        "pct_long": 41.9
-      },
-      {
-        "name": "GBP",
-        "date": "2026-12-28",
-        "long": 92428,
-        "short": 100865,
-        "net": -8437,
-        "change": 12501,
-        "pct_long": 47.8
-      },
-      {
-        "name": "JPY",
-        "date": "2026-12-28",
-        "long": 154940,
-        "short": 154474,
-        "net": 466,
-        "change": -17046,
-        "pct_long": 50.1
-      },
-      {
-        "name": "AUD",
-        "date": "2026-12-28",
-        "long": 60810,
-        "short": 160612,
-        "net": -99802,
-        "change": -275,
-        "pct_long": 27.5
-      },
-      {
-        "name": "CAD",
-        "date": "2026-12-28",
-        "long": 40798,
-        "short": 182271,
-        "net": -141473,
-        "change": -2789,
-        "pct_long": 18.3
-      },
-      {
-        "name": "CHF",
-        "date": "2026-12-28",
-        "long": 10560,
-        "short": 30921,
-        "net": -20361,
-        "change": 1217,
-        "pct_long": 25.5
-      },
-      {
-        "name": "NZD",
-        "date": "2026-12-28",
-        "long": 28477,
-        "short": 72001,
-        "net": -43524,
-        "change": 1497,
-        "pct_long": 28.3
-      },
-      {
-        "name": "USD Index",
-        "date": "2026-12-28",
-        "long": 31381,
-        "short": 13454,
-        "net": 17927,
-        "change": -444,
-        "pct_long": 70.0
-      },
-      {
-        "name": "Gold",
-        "date": "2026-12-28",
-        "long": 211767,
-        "short": 45708,
-        "net": 166059,
-        "change": -3754,
-        "pct_long": 82.2
-      }
     ]
   },
   "headlines": [
+    {
+      "source": "Investing.com",
+      "title": "Loonie ends 2026 on a sour note, drops about 5% for the year",
+      "link": "https://www.investing.com/news/forex-news/loonie-ends-2026-on-a-sour-note-drops-about-5-for-the-year-5109495"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458"
+    },
     {
       "source": "Investing.com",
       "title": "Trump hits refined copper imports with 15% tariff",
@@ -225,11 +152,6 @@
     },
     {
       "source": "Investing.com",
-      "title": "Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458"
-    },
-    {
-      "source": "Investing.com",
       "title": "Reaction to US imposing import tariffs on refined copper",
       "link": "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465"
     },
@@ -242,14 +164,32 @@
       "source": "Investing.com",
       "title": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
       "link": "https://www.investing.com/news/forex-news/loonie-weakens-slightly-amid-climb-in-the-us-dollar-after-hawkish-fed-minutes-5108007"
-    },
-    {
-      "source": "Investing.com",
-      "title": "Dollar holds near 22-month high as Fed minutes show more rate hikes likely",
-      "link": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083"
     }
   ],
   "articles": [
+    {
+      "date": "2027-01-01",
+      "title": "Dollar Dominates as 2026 Closes on Hawkish Fed Notes and Trade Tariffs",
+      "intro": "The US dollar is closing out its best year since 2014, supported by hawkish Federal Reserve minutes and surging Treasury yields. Meanwhile, major currencies like the pound and the loonie face significant annual losses amid shifting trade policies and rising import tariffs.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "Global currency markets are finishing the year with strong US dollar momentum as investors digest fresh signals of monetary tightening. Hawkish Fed minutes have kept the greenback hovering near a 22-month high, while the euro and the pound struggle under the weight of shifting interest rate expectations and broader macroeconomic pressures."
+        },
+        {
+          "h": "Key drivers",
+          "p": "Federal Reserve policy remains the dominant market catalyst, with the U.S. 10-year yield heading for its first year-end close above 5% since 2001. Currency performance is also reacting to trade policy developments, including new U.S. tariffs on refined copper and escalating auto tariffs affecting Canada, which have contributed to the loonie dropping about 5% for the year."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "Major dollar pairs reflect firm upward momentum for the greenback, with USD/JPY trading in an uptrend at 162.60 and USD/CAD pushing higher to 1.4434. Conversely, EUR/USD and GBP/USD remain entrenched in downtrends trading at 1.0585 and 1.2707 respectively, accompanied by severely depressed RSI levels that signal persistent downward pressure."
+        },
+        {
+          "h": "What to watch next",
+          "p": "As traders look ahead, attention will remain fixed on upcoming macroeconomic data releases and evolving trade tensions involving U.S. tariffs. Market participants should monitor key technical levels, including the 1.4444 resistance for USD/CAD and the 1.0585 support for EUR/USD, for potential volatility as liquidity shifts into the new year."
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "title": "Dollar Dominates as Fed Hike Bets Drive Markets Higher",
@@ -914,29 +854,6 @@
         {
           "h": "What to watch next",
           "p": "Traders should monitor incoming labor and inflation releases for further clues on central bank policy paths as liquidity returns following the holiday lull. Key technical support and resistance levels across major pairs will dictate whether current downtrends accelerate or experience meaningful mean-reversion bounces."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Dollar Takes Thanksgiving Breather as Bond Markets Pause",
-      "intro": "Major currency pairs experience measured price action during holiday-thinned trade as U.S. Treasury yields snap their recent rally. Traders monitor shifting macroeconomic drivers and positioning data closely as key technical levels come into focus.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Global financial markets reflect a cautious sentiment as the dollar takes a Thanksgiving breather below recent peaks, and the global bond rally eases. The greenback is currently set to snap a four-week winning streak, drifting lower in holiday-thinned trade following a reversal from earlier gains driven by hot U.S. data and an AI rout. Meanwhile, the Loonie has weakened amid the Thanksgiving holiday lull and Canadian labor market data, while the pound holds steady as the dollar maintains a narrow range on the U.S. holiday."
-        },
-        {
-          "h": "Key drivers",
-          "p": "Fundamental cross-currents continue to shape foreign exchange dynamics. Sticky personal consumption expenditures (PCE) data locks in expectations for a December Federal Reserve rate hike, influencing recent Fed repricing. Despite these hawkish policy expectations, a broader risk rebound has offered some support to currencies like sterling. Elsewhere, longer-term institutional outlooks remain active, with Goldman Sachs seeing EUR/USD recovering toward 1.12 by year-end, even as near-term macroeconomic pressures persist."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "Current technical indicators highlight oversold conditions across several major pairs. EUR/USD trades at 1.0957 in a downtrend with an RSI of 24.0, holding near support at 1.09351 and resistance at 1.1267. GBP/USD prints at 1.31215 in a downtrend with a deeply depressed RSI of 19.3, supported at 1.30598 and capped by resistance at 1.34998. USD/JPY remains in an uptrend at 159.54 with an RSI of 63.8, while USD/CHF registers an elevated RSI of 70.3 at a price of 0.83572. Commitment of Traders data shows net short positioning persisting in major currencies like EUR at -142,710 contracts and AUD at -182,060 contracts, contrasted by net long positioning in JPY at 116,317 contracts and Gold at 166,132 contracts."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Market participants should observe upcoming macroeconomic data releases and liquidity normalization following the Thanksgiving holiday break. Key focus areas include how currency pairs interact with their defined technical support and resistance boundaries, alongside any shifting central bank communications regarding upcoming rate decisions. Monitoring institutional positioning shifts will also help gauge whether current extreme RSI levels prompt mean reversion in the sessions ahead."
         }
       ]
     }
