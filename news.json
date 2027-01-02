@@ -1,37 +1,37 @@
 {
-  "updated": "2027-01-01T21:34+00:00",
-  "summary": "Global foreign exchange markets are currently driven by broad US dollar strength, supported by hawkish Federal Reserve minutes and elevated Treasury yields that closed above 5%. Meanwhile, trade tensions are escalating as the US implements tariffs on refined copper and Chinese automobiles, putting pressure on major trading partners like Canada and Europe. Fed rate hike expectations and political friction between the White House and the central bank continue to dominate macroeconomic sentiment at year-end.",
+  "updated": "2027-01-02T04:49+00:00",
+  "summary": "Global foreign exchange markets are currently being driven by broad U.S. dollar strength, bolstered by hawkish Federal Reserve minutes and elevated Treasury yields heading into year-end. Meanwhile, escalating trade tensions, including new U.S. tariffs on refined copper and Canadian autos, are weighing on currencies like the Canadian dollar and sterling. Central bank policy outlooks and political friction, particularly Donald Trump's criticism of the Fed, continue to dictate macro sentiment.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "The euro remains weighed down by aggressive US dollar dominance and hawkish Fed rate expectations."
+      "reason": "Hawkish Fed minutes and strong dollar momentum keep the pair under persistent downside pressure."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling heads toward its worst year since 2022 amid persistent US dollar strength and domestic headwinds."
+      "reason": "Sterling faces broad weakness and heads for its worst year since 2022 amid dollar dominance."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "The pair maintains a strong upward trend driven by surging US Treasury yields and a robust greenback."
+      "reason": "Rising U.S. yields and continued dollar strength maintain upward pressure on the pair."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Gold sentiment remains mixed as strong net long positioning battles high US yields and a dominant dollar."
+      "reason": "Gold holds strong net long positioning, but faces headwinds from a surging U.S. dollar and high yields."
     }
   ],
   "watch": [
-    "US Federal Reserve monetary policy announcements and rate path projections",
-    "Global trade policy updates regarding US tariffs on copper and autos",
-    "US Treasury yield movements, specifically the 10-year yield trajectory",
-    "Key macroeconomic data releases impacting Fed rate hike probabilities"
+    "U.S. Federal Reserve rate expectations and 2027 monetary policy path",
+    "U.S. trade policy developments and tariff implementations",
+    "Global treasury yield movements",
+    "Upcoming macroeconomic data releases entering the new year"
   ],
-  "fundamentals": "The macroeconomic landscape is heavily dictated by a hawkish Federal Reserve leaning toward further rate hikes, pushing U.S. 10-year yields above 5% for the first time since 2001. Escalating trade protectionism, highlighted by new U.S. tariffs on refined copper and Chinese cars, is disrupting global supply chains and straining relations with major economies like Canada and Europe. Political friction has also intensified as the administration openly criticizes the Fed's policy path, creating additional volatility across foreign exchange markets.",
-  "technical_view": "EUR/USD and GBP/USD are firmly entrenched in downtrends with extremely oversold RSI readings near 8.3 and 14.8 respectively, signaling potential exhaustion despite ongoing downside momentum. Conversely, USD/JPY sits in a solid uptrend approaching immediate resistance near 162.79, supported by an elevated RSI of 69.3.",
-  "cot_view": "Commitments of Traders data shows massive net short positioning for EUR at -85,679 contracts and CAD at -141,473 contracts, reinforcing the prevailing strength of the US dollar index which holds a heavy net long stance of 17,927 contracts. Meanwhile, Gold maintains a dominant net long position of 166,059 contracts, reflecting resilient institutional support despite macro headwinds.",
+  "fundamentals": "The macroeconomic landscape is heavily influenced by a resilient U.S. economy, elevated Treasury yields above 5%, and a Federal Reserve signaling that additional rate hikes remain possible. This hawkish stance has propelled the U.S. dollar to its strongest year since 2014, heavily pressuring major counterparts like the euro and the pound. Concurrently, geopolitical and trade tensions, highlighted by new tariffs on refined copper and automobiles, are introducing localized economic strain and shifting risk dynamics globally.",
+  "technical_view": "EUR/USD and GBP/USD remain entrenched in clear downtrends with severely oversold RSI readings near 8.3 and 14.8 respectively, signaling extreme short-term momentum. Conversely, USD/JPY trades strongly in an uptrend near 162.6 with an elevated RSI of 69.3, testing immediate resistance.",
+  "cot_view": "Commitments of Traders data reveals a dominant net long position for the U.S. Dollar Index at 70%, reflecting strong institutional backing for the greenback. Major currencies like the euro, Canadian dollar, and Australian dollar carry substantial net short positions, while gold maintains a robust net long standing of over 166,000 contracts despite recent reductions.",
   "market": {
     "strength": {
       "1": {
@@ -250,6 +250,29 @@
     }
   ],
   "articles": [
+    {
+      "date": "2027-01-02",
+      "title": "Dollar Dominates as 2026 Closes on Hawkish Fed Notes",
+      "intro": "The US dollar is closing out its best year since 2014, holding near a 22-month high as hawkish Federal Reserve minutes show more rate hikes likely. Meanwhile, geopolitical and trade tensions escalate as tariffs on refined copper and Canadian autos enter the spotlight.",
+      "sections": [
+        {
+          "h": "Market mood",
+          "p": "Global currency markets are navigating a dominant greenback environment alongside rising treasury yields. The U.S. 10-year yield is heading for its first year-end close above 5% since 2001 driven by Fed rate pivots and expectations of further tightening."
+        },
+        {
+          "h": "Key drivers",
+          "p": "Hawkish Fed minutes have heavily swamped both the euro and the pound, driving sterling toward its worst year since 2022. Trade policy continues to dictate momentum as Trump hits refined copper imports with a 15% tariff and raises U.S. auto tariffs on Canada. Concurrently, the loonie ends 2026 on a sour note, dropping about 5% for the year amid persistent weakness against the climbing U.S. dollar."
+        },
+        {
+          "h": "Technical and positioning",
+          "p": "The USD Index commands a heavy net long positioning at 70.0 percent. Major pairs reflect this greenback strength, with EUR/USD trading at 1.0585 in a downtrend showing deeply oversold RSI conditions at 8.3, and USD/JPY pressing higher to 162.60 in an uptrend with an RSI of 69.3. CAD bears remain firmly in control as USD/CAD trades at 1.4434, backed by a net short institutional positioning of 141,473 contracts."
+        },
+        {
+          "h": "What to watch next",
+          "p": "Traders should monitor incoming economic data and further developments regarding trade escalation policies, including refined copper and auto tariffs. Continued shifts in Treasury yields and upcoming central bank commentary will remain critical for sustaining current forex trends."
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "title": "Dollar Dominates as 2026 Closes on Hawkish Fed Notes and Trade Tariffs",
@@ -914,29 +937,6 @@
         {
           "h": "What to watch next",
           "p": "Traders are gearing up for a busy start to the upcoming week on the economic calendar. Key events include BOJ Governor Ueda speaking on November 30, Canadian monthly GDP printing on November 30 with a -0.1% forecast, and RBA Governor Bullock speaking on December 1. Later in the week, markets will focus heavily on U.S. labor data releases on December 4, including Non-Farm Employment Change forecasted at 92K and the unemployment rate holding at 4.1%."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Dollar Takes Thanksgiving Breather as Bond Markets Pause",
-      "intro": "Major currency pairs drift lower in holiday-thinned trade as the U.S. dollar pauses its recent rally. Meanwhile, global bond markets steady following sticky personal consumption expenditures data.",
-      "sections": [
-        {
-          "h": "Market mood",
-          "p": "Market sentiment remains cautious yet subdued as traders navigate a holiday-thinned session. The U.S. dollar is drifting lower and is currently set to snap its four-week winning streak, taking a breather below recent 2026 peaks while a risk rebound offers some offset to earlier repricing."
-        },
-        {
-          "h": "Key drivers",
-          "p": "The broader macroeconomic landscape is heavily influenced by recent U.S. data releases and shifting central bank expectations. A global bond rally eased somewhat as sticky PCE data locked in expectations for a December Federal Reserve rate hike. Concurrently, the Loonie weakened amid the Thanksgiving holiday lull and domestic Canadian labor market releases, while the pound edged higher as risk appetite stabilized."
-        },
-        {
-          "h": "Technical and positioning",
-          "p": "Looking at the technical landscape, several major pairs are displaying extreme momentum readings. EUR/USD trades at 1.0957 in a downtrend with an RSI of 24.0, holding support near 1.09351 and resistance at 1.1267, while Goldman Sachs forecasts a recovery toward 1.12 by year-end. GBP/USD sits at 1.31215 with an RSI of 19.3. USD/JPY maintains an uptrend at 159.54 with an RSI of 63.8. Commitment of Traders data shows net short positions remain dominant in EUR at -142,710 contracts and AUD at -182,060 contracts, whereas JPY maintains a net long posture of 116,317 contracts."
-        },
-        {
-          "h": "What to watch next",
-          "p": "Traders should monitor incoming labor and inflation releases for further clues on central bank policy paths as liquidity returns following the holiday lull. Key technical support and resistance levels across major pairs will dictate whether current downtrends accelerate or experience meaningful mean-reversion bounces."
         }
       ]
     }
