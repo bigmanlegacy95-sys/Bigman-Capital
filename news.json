@@ -1,37 +1,37 @@
 {
-  "updated": "2027-01-02T04:49+00:00",
-  "summary": "Global foreign exchange markets are currently being driven by broad U.S. dollar strength, bolstered by hawkish Federal Reserve minutes and elevated Treasury yields heading into year-end. Meanwhile, escalating trade tensions, including new U.S. tariffs on refined copper and Canadian autos, are weighing on currencies like the Canadian dollar and sterling. Central bank policy outlooks and political friction, particularly Donald Trump's criticism of the Fed, continue to dictate macro sentiment.",
+  "updated": "2027-01-02T13:00+00:00",
+  "summary": "The US dollar continues to exhibit broad strength near multi-month highs, fueled by hawkish Federal Reserve meeting minutes indicating that further interest rate hikes remain likely. Higher policy expectations have driven the US 10-year Treasury yield above the 5% threshold, placing considerable pressure on European currencies like the euro and the British pound. Meanwhile, market risk sentiment is challenged by escalating US trade measures, including new tariffs on refined copper and imported automobiles. These macroeconomic dynamics leave the greenback firmly in control across foreign exchange markets as trading draws to a close for the year.",
   "outlook": [
     {
       "pair": "EUR/USD",
       "bias": "Bearish",
-      "reason": "Hawkish Fed minutes and strong dollar momentum keep the pair under persistent downside pressure."
+      "reason": "The pair remains under pressure in a downtrend driven by broad dollar demand, even as momentum indicators reach deeply oversold territory."
     },
     {
       "pair": "GBP/USD",
       "bias": "Bearish",
-      "reason": "Sterling faces broad weakness and heads for its worst year since 2022 amid dollar dominance."
+      "reason": "Surging US yields and domestic headwinds from sharp UK energy price increases continue to weigh on the pound."
     },
     {
       "pair": "USD/JPY",
       "bias": "Bullish",
-      "reason": "Rising U.S. yields and continued dollar strength maintain upward pressure on the pair."
+      "reason": "Firm upward momentum and yields near multi-year highs keep the pair testing resistance near 162.79."
     },
     {
       "pair": "XAU/USD",
       "bias": "Neutral",
-      "reason": "Gold holds strong net long positioning, but faces headwinds from a surging U.S. dollar and high yields."
+      "reason": "Heavy speculative net-long exposure provides underlying interest, but a robust dollar and elevated yields act as counterweights."
     }
   ],
   "watch": [
-    "U.S. Federal Reserve rate expectations and 2027 monetary policy path",
-    "U.S. trade policy developments and tariff implementations",
-    "Global treasury yield movements",
-    "Upcoming macroeconomic data releases entering the new year"
+    "Federal Reserve monetary policy guidance and interest rate trajectories",
+    "US 10-year Treasury yield behavior around the 5% benchmark",
+    "Developments regarding newly announced US trade tariffs on copper and autos",
+    "UK energy cost increases and subsequent consumer spending data"
   ],
-  "fundamentals": "The macroeconomic landscape is heavily influenced by a resilient U.S. economy, elevated Treasury yields above 5%, and a Federal Reserve signaling that additional rate hikes remain possible. This hawkish stance has propelled the U.S. dollar to its strongest year since 2014, heavily pressuring major counterparts like the euro and the pound. Concurrently, geopolitical and trade tensions, highlighted by new tariffs on refined copper and automobiles, are introducing localized economic strain and shifting risk dynamics globally.",
-  "technical_view": "EUR/USD and GBP/USD remain entrenched in clear downtrends with severely oversold RSI readings near 8.3 and 14.8 respectively, signaling extreme short-term momentum. Conversely, USD/JPY trades strongly in an uptrend near 162.6 with an elevated RSI of 69.3, testing immediate resistance.",
-  "cot_view": "Commitments of Traders data reveals a dominant net long position for the U.S. Dollar Index at 70%, reflecting strong institutional backing for the greenback. Major currencies like the euro, Canadian dollar, and Australian dollar carry substantial net short positions, while gold maintains a robust net long standing of over 166,000 contracts despite recent reductions.",
+  "fundamentals": "Hawkish Federal Reserve meeting minutes have renewed expectations for additional rate hikes, reinforcing the US dollar's multi-year peak. This policy direction has propelled the benchmark US 10-year Treasury yield above 5%, dampening demand for foreign currencies. In addition, expanded US tariffs on Canadian autos and refined copper imports point to escalating trade friction and supply chain disruptions. Concurrently, British consumers face a 26% increase in the domestic energy price cap, highlighting persistent cost-of-living constraints in the UK economy.",
+  "technical_view": "Major dollar pairs display pronounced directional momentum, with EUR/USD and GBP/USD locked in persistent downtrends tested against key support levels. Extreme oversold readings on EUR/USD (RSI 8.3) and GBP/USD (RSI 14.8) suggest stretched conditions, while USD/JPY tests resistance at 162.79 with an RSI of 69.3. The divergence across these levels highlights sustained dollar momentum alongside the potential for near-term technical consolidation at established boundaries.",
+  "cot_view": "The latest COT data underscores strong dollar sentiment, with the US Dollar Index showing 70.0% net-long positioning. Speculative accounts hold net-short postures in the euro (-85,679 contracts) and Canadian dollar, while net positioning in the yen diminished significantly to near flat. Gold positioning remains heavily net-long at 82.2%, despite modest liquidations as traders contend with rising global sovereign yields.",
   "market": {
     "strength": {
       "1": {
